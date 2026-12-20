@@ -61,6 +61,8 @@ input[type='number']:focus { border-color: var(--coral); background: rgba(255,25
 .button-icon { display: inline-block; margin-right: 4px; font-size: 16px; vertical-align: -1px; }
 .secondary-button { margin-top: 9px; border: 1px solid var(--line); background: transparent; color: var(--paper-muted); }
 .secondary-button:hover { background: rgba(255,255,255,.06); color: var(--paper); }
+.download-button { width: 100%; margin-top: 9px; padding: 10px 12px; border: 1px solid rgba(126, 212, 193, .25); border-radius: 5px; background: rgba(126, 212, 193, .05); color: var(--mint); font-size: 10px; font-weight: 700; transition: background .2s, border-color .2s; }
+.download-button:hover { border-color: rgba(126, 212, 193, .55); background: rgba(126, 212, 193, .12); }
 .data-badge { color: var(--mint); border: 1px solid rgba(126, 212, 193, .25); padding: 6px 7px; border-radius: 3px; }
 .error-badge { color: var(--danger); border-color: rgba(255, 157, 134, .35); }
 .upload-box { min-height: 57px; display: flex; align-items: center; gap: 11px; padding: 10px; border: 1px dashed rgba(195, 199, 189, .28); border-radius: 5px; color: var(--paper-muted); cursor: pointer; transition: border-color .2s, background .2s; }

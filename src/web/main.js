@@ -14,6 +14,7 @@ const state = {
   mode: 'saved',
   imageUrl: '',
   imageLoaded: false,
+  imageSize: { ...SOURCE_DEFAULT },
 };
 
 const ui = {
@@ -55,6 +56,7 @@ ui.app.innerHTML = `
           </div>
           <button class="primary-button" id="run-algorithm" type="button"><span class="button-icon">↗</span> Ejecutar algoritmo</button>
           <button class="secondary-button" id="show-saved" type="button">Mostrar ruta.csv</button>
+          <button class="download-button" id="download-adapted" type="button">Descargar coordenadas adaptadas</button>
         </section>
 
         <section class="panel-section">
@@ -74,7 +76,7 @@ ui.app.innerHTML = `
             <label>Ancho origen <input id="source-width" type="number" min="1" step="1" value="1728" /></label>
             <label>Alto origen <input id="source-height" type="number" min="1" step="1" value="1728" /></label>
           </div>
-          <p class="helper-text">Las coordenadas del CSV se convierten a porcentaje con esta escala para encajar en cualquier tamaño de imagen.</p>
+          <p class="helper-text">Las coordenadas originales se convierten a píxeles de la imagen sin deformarla. Puedes descargar la ruta adaptada cuando quieras.</p>
         </section>
 
         <section class="legend-section">
@@ -145,6 +147,7 @@ const elements = {
   crosshair: document.querySelector('#map-crosshair'),
   run: document.querySelector('#run-algorithm'),
   saved: document.querySelector('#show-saved'),
+  download: document.querySelector('#download-adapted'),
   status: document.querySelector('#data-status'),
   mapMeta: document.querySelector('#map-meta'),
   routeTitle: document.querySelector('#route-title'),
@@ -174,10 +177,53 @@ function distance(a, b) {
   return Math.hypot(a.x - b.x, a.y - b.y);
 }
 
-function coordinateStyle(point) {
+function imageBox(width, height) {
+  const imageWidth = state.imageLoaded ? state.imageSize.width : state.source.width;
+  const imageHeight = state.imageLoaded ? state.imageSize.height : state.source.height;
+  const scale = Math.min(width / imageWidth, height / imageHeight);
+  const renderWidth = imageWidth * scale;
+  const renderHeight = imageHeight * scale;
   return {
-    left: `${(point.x / state.source.width) * 100}%`,
-    top: `${(point.y / state.source.height) * 100}%`,
+    offsetX: (width - renderWidth) / 2,
+    offsetY: (height - renderHeight) / 2,
+    renderWidth,
+    renderHeight,
+  };
+}
+
+function projectPoint(point, width, height) {
+  const box = imageBox(width, height);
+  return {
+    x: box.offsetX + (point.x / state.source.width) * box.renderWidth,
+    y: box.offsetY + (point.y / state.source.height) * box.renderHeight,
+  };
+}
+
+function coordinateStyle(point) {
+  const rect = elements.stage.getBoundingClientRect();
+  const projected = projectPoint(point, rect.width, rect.height);
+  return {
+    left: `${(projected.x / rect.width) * 100}%`,
+    top: `${(projected.y / rect.height) * 100}%`,
+  };
+}
+
+function adaptedPoint(point) {
+  const imageWidth = state.imageLoaded ? state.imageSize.width : state.source.width;
+  const imageHeight = state.imageLoaded ? state.imageSize.height : state.source.height;
+  return {
+    x: Math.round((point.x / state.source.width) * imageWidth),
+    y: Math.round((point.y / state.source.height) * imageHeight),
+  };
+}
+
+function sourceCoordinates(clientX, clientY, rect) {
+  const box = imageBox(rect.width, rect.height);
+  const x = ((clientX - rect.left - box.offsetX) / box.renderWidth) * state.source.width;
+  const y = ((clientY - rect.top - box.offsetY) / box.renderHeight) * state.source.height;
+  return {
+    x: Math.max(0, Math.min(state.source.width, x)),
+    y: Math.max(0, Math.min(state.source.height, y)),
   };
 }
 
@@ -276,7 +322,7 @@ function drawMap() {
   context.setTransform(ratio, 0, 0, ratio, 0, 0);
   context.clearRect(0, 0, rect.width, rect.height);
 
-  const toCanvas = (point) => ({ x: (point.x / state.source.width) * rect.width, y: (point.y / state.source.height) * rect.height });
+  const toCanvas = (point) => projectPoint(point, rect.width, rect.height);
   const routePoints = state.route.map(toCanvas);
 
   if (routePoints.length > 1) {
@@ -328,12 +374,14 @@ function updateStart(nextX, nextY, recalculate = false) {
 function updateSourceSize() {
   state.source.width = Math.max(1, Number(elements.sourceWidth.value) || SOURCE_DEFAULT.width);
   state.source.height = Math.max(1, Number(elements.sourceHeight.value) || SOURCE_DEFAULT.height);
+  if (!state.imageLoaded) state.imageSize = { ...state.source };
   updateStart(state.start.x, state.start.y, false);
   drawMap();
 }
 
 function showLoadedImage() {
   state.imageLoaded = true;
+  state.imageSize = { width: elements.mapImage.naturalWidth, height: elements.mapImage.naturalHeight };
   elements.mapImage.classList.add('visible');
   elements.mapFallback.classList.add('hidden');
   elements.mapMeta.textContent = `${elements.mapImage.naturalWidth} × ${elements.mapImage.naturalHeight} px · mapa activo`;
@@ -351,11 +399,32 @@ function loadImage(file) {
 function loadDefaultImage() {
   elements.mapImage.onload = showLoadedImage;
   elements.mapImage.onerror = () => {
+    state.imageLoaded = false;
+    state.imageSize = { ...state.source };
     elements.mapImage.classList.remove('visible');
     elements.mapFallback.classList.remove('hidden');
     elements.mapMeta.textContent = 'Mapa listo para cargar';
   };
   elements.mapImage.src = DEFAULT_MAP_URL;
+}
+
+function csvField(value) {
+  return `"${String(value ?? '').replaceAll('"', '""')}"`;
+}
+
+function downloadAdaptedRoute() {
+  const rows = ['orden,id,x,y,tipo,zona'];
+  state.route.slice(1).forEach((point, index) => {
+    const projected = adaptedPoint(point);
+    rows.push([index + 1, point.id, projected.x, projected.y, point.type, point.zone].map(csvField).join(','));
+  });
+  const blob = new Blob([rows.join('\n')], { type: 'text/csv;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'ruta_adaptada.csv';
+  link.click();
+  URL.revokeObjectURL(url);
 }
 
 function setLoadingError(message) {
@@ -382,6 +451,7 @@ async function loadData() {
 
 elements.run.addEventListener('click', () => setRoute('algorithm'));
 elements.saved.addEventListener('click', () => setRoute('saved'));
+elements.download.addEventListener('click', downloadAdaptedRoute);
 elements.upload.addEventListener('change', (event) => loadImage(event.target.files?.[0]));
 elements.sourceWidth.addEventListener('change', updateSourceSize);
 elements.sourceHeight.addEventListener('change', updateSourceSize);
@@ -390,7 +460,8 @@ elements.startY.addEventListener('change', () => updateStart(state.start.x, elem
 elements.stage.addEventListener('click', (event) => {
   if (event.target === elements.marker) return;
   const rect = elements.stage.getBoundingClientRect();
-  updateStart((event.clientX - rect.left) / rect.width * state.source.width, (event.clientY - rect.top) / rect.height * state.source.height, true);
+  const point = sourceCoordinates(event.clientX, event.clientY, rect);
+  updateStart(point.x, point.y, true);
 });
 
 new ResizeObserver(drawMap).observe(elements.stage);

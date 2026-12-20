@@ -3,6 +3,7 @@ import positionsCsv from '../../datos/posiciones.csv?raw';
 import routeCsv from '../../ruta.csv?raw';
 
 const SOURCE_DEFAULT = { width: 1728, height: 1728 };
+const DEFAULT_MAP_URL = '/image.png';
 
 const state = {
   points: [],
@@ -331,18 +332,30 @@ function updateSourceSize() {
   drawMap();
 }
 
+function showLoadedImage() {
+  state.imageLoaded = true;
+  elements.mapImage.classList.add('visible');
+  elements.mapFallback.classList.add('hidden');
+  elements.mapMeta.textContent = `${elements.mapImage.naturalWidth} × ${elements.mapImage.naturalHeight} px · mapa activo`;
+  drawMap();
+}
+
 function loadImage(file) {
   if (!file) return;
   if (state.imageUrl) URL.revokeObjectURL(state.imageUrl);
   state.imageUrl = URL.createObjectURL(file);
-  elements.mapImage.onload = () => {
-    state.imageLoaded = true;
-    elements.mapImage.classList.add('visible');
-    elements.mapFallback.classList.add('hidden');
-    elements.mapMeta.textContent = `${elements.mapImage.naturalWidth} × ${elements.mapImage.naturalHeight} px · mapa activo`;
-    drawMap();
-  };
+  elements.mapImage.onload = showLoadedImage;
   elements.mapImage.src = state.imageUrl;
+}
+
+function loadDefaultImage() {
+  elements.mapImage.onload = showLoadedImage;
+  elements.mapImage.onerror = () => {
+    elements.mapImage.classList.remove('visible');
+    elements.mapFallback.classList.remove('hidden');
+    elements.mapMeta.textContent = 'Mapa listo para cargar';
+  };
+  elements.mapImage.src = DEFAULT_MAP_URL;
 }
 
 function setLoadingError(message) {
@@ -382,4 +395,5 @@ elements.stage.addEventListener('click', (event) => {
 
 new ResizeObserver(drawMap).observe(elements.stage);
 window.addEventListener('beforeunload', () => state.imageUrl && URL.revokeObjectURL(state.imageUrl));
+loadDefaultImage();
 loadData();

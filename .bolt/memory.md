@@ -4,29 +4,29 @@
 
 - Web app wrapping an existing C++ repository that implements a Prim + DFS route algorithm (route-ordering over ~1,042 chests/points).
 - Audience: users of the original algorithm who want to run/visualize it in a browser without touching the C++ source.
-- Core requirement: adapt CSV coordinates to the size of a user-supplied map image (image is not bundled; loaded at runtime).
+- Core requirement: adapt CSV coordinates to a map image; user communicates in Spanish.
 
 ## Brand personality & voice
 
-- Technical, functional tool; not inferred as brand-driven. Neutral utilitarian UI.
+- Technical, functional tool; neutral utilitarian UI, not brand-driven.
 
 ## Visual design & UX direction
 
-- Map-centric interface: interactive map image with points overlaid; user picks the route start by clicking on the map.
-- Outputs: route visualization (ordered visit sequence), point markers, and stats panel.
-- Image loader/selector so any map image size works; coordinates scaled to actual image dimensions.
-- Prioritize legibility with many overlapping points (~1k) on the map.
+- Map-centric interface: interactive map image with overlaid points; user picks the route start by clicking on the map.
+- Outputs: route visualization (ordered visit sequence), point markers, stats panel.
+- Map panel includes an image loader as fallback; prioritize legibility with ~1k overlapping points.
 
 ## Decisions, constraints & rationale
 
 - Hard constraint: never edit the repository's `.cpp` / `.hpp` files; web layer only consumes them.
-- Data sources: read `ruta.csv` (final route order) and `datos/posiciones.csv` (original coordinates) directly — no duplicated/stale CSV copies in the web app.
-- Algorithm flow used: Prim builds the tree, DFS gives visit order; `ruta.csv` is the resulting order.
-- Coordinate adaptation uses a configurable scale so coordinates map onto arbitrary image dimensions.
+- Data sources: read `ruta.csv` (final route order) and `datos/posiciones.csv` (original coordinates) directly — no duplicated/stale CSV copies.
+- Algorithm flow: Prim builds the tree, DFS gives visit order; `ruta.csv` is the resulting order.
+- Map image: the user's attached image is visible in conversation but not available as a project file, so it can't be bundled yet. The app is set up to auto-load the map as `image.png` when it becomes available in the project, auto-scaling coordinates to its dimensions; manual upload remains as fallback, and a placeholder/backup map is shown meanwhile.
+- Coordinate adaptation uses a configurable scale mapping onto arbitrary image dimensions.
 - Web build compiles successfully; original C++ project verified unmodified.
 
 ## Open questions & assumptions
 
-- Assumed the attached map image lives outside the project (loaded by user at runtime) — confirm if it should be bundled.
+- Pending: user must add the map image into the project (as `image.png`) so it can be bundled and auto-loaded; confirm once done.
 - Assumed CSV formats/columns are stable; confirm parsing if the repo changes.
 - Start-point selection via map click: assumed any point is valid as start — confirm any constraints.

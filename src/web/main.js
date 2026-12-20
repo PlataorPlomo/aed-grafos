@@ -1,0 +1,385 @@
+import './styles.css';
+import positionsCsv from '../../datos/posiciones.csv?raw';
+import routeCsv from '../../ruta.csv?raw';
+
+const SOURCE_DEFAULT = { width: 1728, height: 1728 };
+
+const state = {
+  points: [],
+  savedRoute: [],
+  route: [],
+  start: { x: 864, y: 1150 },
+  source: { ...SOURCE_DEFAULT },
+  mode: 'saved',
+  imageUrl: '',
+  imageLoaded: false,
+};
+
+const ui = {
+  app: document.querySelector('#app'),
+};
+
+ui.app.innerHTML = `
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark"><span></span><span></span><span></span></div>
+        <div>
+          <p class="eyebrow">NAVEGACIÓN DE COFRES</p>
+          <h1>Ruta de cofres</h1>
+        </div>
+      </div>
+      <div class="algorithm-chip"><span class="chip-dot"></span>Prim + DFS</div>
+    </header>
+
+    <main class="workspace">
+      <aside class="control-panel">
+        <section class="intro-block">
+          <p class="eyebrow">PLANIFICADOR DE RUTA</p>
+          <h2>Encuentra el camino más limpio.</h2>
+          <p class="intro-copy">Selecciona un punto de partida y deja que el árbol de Prim conecte todos los cofres. DFS convierte esa red en un orden de visita.</p>
+        </section>
+
+        <section class="panel-section start-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">01 · PUNTO DE INICIO</p>
+              <h3>¿Dónde empieza la expedición?</h3>
+            </div>
+            <span class="click-hint">Haz clic en el mapa</span>
+          </div>
+          <div class="coordinate-grid">
+            <label>X <input id="start-x" type="number" min="0" step="1" /></label>
+            <label>Y <input id="start-y" type="number" min="0" step="1" /></label>
+          </div>
+          <button class="primary-button" id="run-algorithm" type="button"><span class="button-icon">↗</span> Ejecutar algoritmo</button>
+          <button class="secondary-button" id="show-saved" type="button">Mostrar ruta.csv</button>
+        </section>
+
+        <section class="panel-section">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">02 · MAPA</p>
+              <h3>Imagen y escala</h3>
+            </div>
+            <span class="data-badge" id="data-status">Cargando</span>
+          </div>
+          <label class="upload-box" for="map-upload">
+            <span class="upload-icon">＋</span>
+            <span><strong>Usar imagen del mapa</strong><small>PNG, JPG o WEBP</small></span>
+            <input id="map-upload" type="file" accept="image/png,image/jpeg,image/webp" />
+          </label>
+          <div class="coordinate-grid scale-grid">
+            <label>Ancho origen <input id="source-width" type="number" min="1" step="1" value="1728" /></label>
+            <label>Alto origen <input id="source-height" type="number" min="1" step="1" value="1728" /></label>
+          </div>
+          <p class="helper-text">Las coordenadas del CSV se convierten a porcentaje con esta escala para encajar en cualquier tamaño de imagen.</p>
+        </section>
+
+        <section class="legend-section">
+          <div class="legend-row"><span class="legend-dot normal"></span><span>Normal</span><span class="legend-dot buried"></span><span>Enterrado</span></div>
+          <div class="legend-row"><span class="legend-dot rare"></span><span>Raro</span><span class="legend-dot sprite"></span><span>Sprite</span></div>
+        </section>
+      </aside>
+
+      <section class="map-column">
+        <div class="map-toolbar">
+          <div>
+            <p class="eyebrow">VISTA DEL TERRENO</p>
+            <h2 id="route-title">Ruta guardada</h2>
+          </div>
+          <div class="toolbar-meta"><span class="live-dot"></span><span id="map-meta">Preparando datos…</span></div>
+        </div>
+
+        <div class="map-card">
+          <div class="map-stage" id="map-stage">
+            <div class="map-fallback" id="map-fallback">
+              <div class="fallback-orbit orbit-one"></div><div class="fallback-orbit orbit-two"></div>
+              <div class="fallback-land land-one"></div><div class="fallback-land land-two"></div><div class="fallback-land land-three"></div>
+              <span class="fallback-label label-one">SUBE UNA IMAGEN DEL MAPA</span>
+              <span class="fallback-label label-two">COORDENADAS LISTAS</span>
+            </div>
+            <img id="map-image" alt="Mapa utilizado para visualizar la ruta" />
+            <canvas id="route-canvas"></canvas>
+            <div class="start-marker" id="start-marker"><span></span><b>INICIO</b></div>
+            <div class="map-crosshair" id="map-crosshair"></div>
+          </div>
+          <div class="map-footer">
+            <div class="map-instruction"><span class="crosshair-icon">⌖</span> Haz clic en cualquier punto del mapa para mover el inicio</div>
+            <div class="route-tag" id="route-tag">RUTA CSV</div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card accent-card"><span class="stat-label">COFRES VISITADOS</span><strong id="visited-stat">—</strong><span class="stat-foot">sin contar el inicio</span></article>
+          <article class="stat-card"><span class="stat-label">LONGITUD DE RUTA</span><strong id="route-stat">—</strong><span class="stat-foot">píxeles</span></article>
+          <article class="stat-card"><span class="stat-label">CABLE DE PRIM</span><strong id="tree-stat">—</strong><span class="stat-foot">árbol mínimo</span></article>
+          <article class="stat-card"><span class="stat-label">PUNTOS CARGADOS</span><strong id="points-stat">—</strong><span class="stat-foot">desde posiciones.csv</span></article>
+        </div>
+      </section>
+
+      <aside class="route-panel">
+        <div class="route-panel-head">
+          <div><p class="eyebrow">ORDEN DE VISITA</p><h2>Próximos cofres</h2></div>
+          <span class="route-count" id="route-count">—</span>
+        </div>
+        <div class="route-list" id="route-list"><div class="loading-state">Cargando la ruta…</div></div>
+        <div class="route-panel-foot"><span class="mini-line"></span><span id="route-source-label">Ruta generada desde ruta.csv</span></div>
+      </aside>
+    </main>
+  </div>
+`;
+
+const elements = {
+  startX: document.querySelector('#start-x'),
+  startY: document.querySelector('#start-y'),
+  sourceWidth: document.querySelector('#source-width'),
+  sourceHeight: document.querySelector('#source-height'),
+  upload: document.querySelector('#map-upload'),
+  mapImage: document.querySelector('#map-image'),
+  mapFallback: document.querySelector('#map-fallback'),
+  stage: document.querySelector('#map-stage'),
+  canvas: document.querySelector('#route-canvas'),
+  marker: document.querySelector('#start-marker'),
+  crosshair: document.querySelector('#map-crosshair'),
+  run: document.querySelector('#run-algorithm'),
+  saved: document.querySelector('#show-saved'),
+  status: document.querySelector('#data-status'),
+  mapMeta: document.querySelector('#map-meta'),
+  routeTitle: document.querySelector('#route-title'),
+  routeTag: document.querySelector('#route-tag'),
+  routeList: document.querySelector('#route-list'),
+  routeCount: document.querySelector('#route-count'),
+  routeSourceLabel: document.querySelector('#route-source-label'),
+  visited: document.querySelector('#visited-stat'),
+  routeLength: document.querySelector('#route-stat'),
+  treeTotal: document.querySelector('#tree-stat'),
+  pointTotal: document.querySelector('#points-stat'),
+};
+
+function parseCsv(text) {
+  return text.trim().split(/\r?\n/).slice(1).filter(Boolean).map((line) => line.split(',').map((value) => value.trim()));
+}
+
+function formatNumber(value) {
+  return new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0 }).format(Math.round(value));
+}
+
+function formatDecimal(value) {
+  return new Intl.NumberFormat('es-ES', { maximumFractionDigits: 1 }).format(value);
+}
+
+function distance(a, b) {
+  return Math.hypot(a.x - b.x, a.y - b.y);
+}
+
+function coordinateStyle(point) {
+  return {
+    left: `${(point.x / state.source.width) * 100}%`,
+    top: `${(point.y / state.source.height) * 100}%`,
+  };
+}
+
+function calculateRoute() {
+  const all = [{ id: 0, x: state.start.x, y: state.start.y, type: 'inicio', zone: 'Punto de inicio' }, ...state.points];
+  const connected = new Array(all.length).fill(false);
+  const best = new Array(all.length).fill(Number.POSITIVE_INFINITY);
+  const parent = new Array(all.length).fill(-1);
+  best[0] = 0;
+  let treeTotal = 0;
+
+  for (let turn = 0; turn < all.length; turn += 1) {
+    let selected = -1;
+    for (let i = 0; i < all.length; i += 1) {
+      if (!connected[i] && (selected === -1 || best[i] < best[selected])) selected = i;
+    }
+    connected[selected] = true;
+    treeTotal += best[selected];
+    for (let i = 0; i < all.length; i += 1) {
+      if (connected[i]) continue;
+      const currentDistance = distance(all[selected], all[i]);
+      if (currentDistance < best[i]) {
+        best[i] = currentDistance;
+        parent[i] = selected;
+      }
+    }
+  }
+
+  const children = all.map(() => []);
+  parent.forEach((parentIndex, index) => {
+    if (parentIndex !== -1) children[parentIndex].push(index);
+  });
+  const order = [];
+  const visit = (index) => {
+    order.push(index);
+    children[index].sort((a, b) => distance(all[index], all[a]) - distance(all[index], all[b]) || a - b);
+    children[index].forEach(visit);
+  };
+  visit(0);
+
+  const route = order.map((index) => all[index]);
+  const routeLength = route.slice(0, -1).reduce((total, point, index) => total + distance(point, route[index + 1]), 0);
+  return { route, routeLength, treeTotal };
+}
+
+function savedRouteData() {
+  const pointById = new Map(state.points.map((point) => [point.id, point]));
+  const route = [
+    { id: 0, x: state.start.x, y: state.start.y, type: 'inicio', zone: 'Punto de inicio' },
+    ...state.savedRoute.map((id) => pointById.get(id)).filter(Boolean),
+  ];
+  const routeLength = route.slice(0, -1).reduce((total, point, index) => total + distance(point, route[index + 1]), 0);
+  return { route, routeLength, treeTotal: null };
+}
+
+function setRoute(mode) {
+  state.mode = mode;
+  const result = mode === 'algorithm' ? calculateRoute() : savedRouteData();
+  state.route = result.route;
+  elements.routeTitle.textContent = mode === 'algorithm' ? 'Ruta calculada' : 'Ruta guardada';
+  elements.routeTag.textContent = mode === 'algorithm' ? 'PRIM + DFS' : 'RUTA CSV';
+  elements.routeSourceLabel.textContent = mode === 'algorithm' ? 'Ruta calculada en el navegador' : 'Ruta generada desde ruta.csv';
+  elements.visited.textContent = formatNumber(Math.max(0, result.route.length - 1));
+  elements.routeLength.textContent = formatNumber(result.routeLength);
+  elements.treeTotal.textContent = result.treeTotal === null ? '—' : formatNumber(result.treeTotal);
+  elements.routeCount.textContent = `${Math.max(0, result.route.length - 1)} cofres`;
+  renderRouteList();
+  drawMap();
+}
+
+function renderRouteList() {
+  const visiblePoints = state.route.slice(1, 11);
+  if (!visiblePoints.length) {
+    elements.routeList.innerHTML = '<div class="empty-state">No hay puntos para mostrar.</div>';
+    return;
+  }
+  elements.routeList.innerHTML = visiblePoints.map((point, index) => `
+    <div class="route-item">
+      <span class="route-index">${String(index + 1).padStart(2, '0')}</span>
+      <span class="route-item-dot ${point.type}"></span>
+      <div class="route-item-copy"><strong> cofre ${point.id}</strong><small>${point.zone || 'Zona sin nombre'}</small></div>
+      <span class="route-item-type">${point.type}</span>
+    </div>
+  `).join('');
+}
+
+function drawMap() {
+  const rect = elements.stage.getBoundingClientRect();
+  if (!rect.width || !rect.height) return;
+  const ratio = window.devicePixelRatio || 1;
+  elements.canvas.width = Math.round(rect.width * ratio);
+  elements.canvas.height = Math.round(rect.height * ratio);
+  elements.canvas.style.width = `${rect.width}px`;
+  elements.canvas.style.height = `${rect.height}px`;
+  const context = elements.canvas.getContext('2d');
+  context.setTransform(ratio, 0, 0, ratio, 0, 0);
+  context.clearRect(0, 0, rect.width, rect.height);
+
+  const toCanvas = (point) => ({ x: (point.x / state.source.width) * rect.width, y: (point.y / state.source.height) * rect.height });
+  const routePoints = state.route.map(toCanvas);
+
+  if (routePoints.length > 1) {
+    context.beginPath();
+    context.moveTo(routePoints[0].x, routePoints[0].y);
+    routePoints.slice(1).forEach((point) => context.lineTo(point.x, point.y));
+    context.strokeStyle = '#ef6c54';
+    context.lineWidth = 2.2;
+    context.lineJoin = 'round';
+    context.lineCap = 'round';
+    context.shadowColor = 'rgba(239, 108, 84, .45)';
+    context.shadowBlur = 8;
+    context.stroke();
+    context.shadowBlur = 0;
+  }
+
+  state.points.forEach((point) => {
+    const position = toCanvas(point);
+    context.beginPath();
+    context.arc(position.x, position.y, point.type === 'raro' ? 2.5 : 1.75, 0, Math.PI * 2);
+    context.fillStyle = point.type === 'enterrado' ? '#f28c70' : point.type === 'raro' ? '#ffd166' : point.type === 'sprite' ? '#80e0d0' : 'rgba(255, 244, 214, .7)';
+    context.fill();
+  });
+  const startPosition = toCanvas(state.start);
+  context.beginPath();
+  context.arc(startPosition.x, startPosition.y, 7, 0, Math.PI * 2);
+  context.fillStyle = '#071821';
+  context.fill();
+  context.lineWidth = 2;
+  context.strokeStyle = '#f5c86b';
+  context.stroke();
+
+  const style = coordinateStyle(state.start);
+  elements.marker.style.left = style.left;
+  elements.marker.style.top = style.top;
+  elements.crosshair.style.left = style.left;
+  elements.crosshair.style.top = style.top;
+}
+
+function updateStart(nextX, nextY, recalculate = false) {
+  state.start = { x: Math.max(0, Math.min(state.source.width, Number(nextX) || 0)), y: Math.max(0, Math.min(state.source.height, Number(nextY) || 0)) };
+  elements.startX.value = Math.round(state.start.x);
+  elements.startY.value = Math.round(state.start.y);
+  if (recalculate && state.mode === 'algorithm') setRoute('algorithm');
+  else if (state.mode === 'saved') setRoute('saved');
+  else drawMap();
+}
+
+function updateSourceSize() {
+  state.source.width = Math.max(1, Number(elements.sourceWidth.value) || SOURCE_DEFAULT.width);
+  state.source.height = Math.max(1, Number(elements.sourceHeight.value) || SOURCE_DEFAULT.height);
+  updateStart(state.start.x, state.start.y, false);
+  drawMap();
+}
+
+function loadImage(file) {
+  if (!file) return;
+  if (state.imageUrl) URL.revokeObjectURL(state.imageUrl);
+  state.imageUrl = URL.createObjectURL(file);
+  elements.mapImage.onload = () => {
+    state.imageLoaded = true;
+    elements.mapImage.classList.add('visible');
+    elements.mapFallback.classList.add('hidden');
+    elements.mapMeta.textContent = `${elements.mapImage.naturalWidth} × ${elements.mapImage.naturalHeight} px · mapa activo`;
+    drawMap();
+  };
+  elements.mapImage.src = state.imageUrl;
+}
+
+function setLoadingError(message) {
+  elements.status.textContent = 'Error';
+  elements.status.classList.add('error-badge');
+  elements.mapMeta.textContent = message;
+  elements.routeList.innerHTML = `<div class="empty-state">${message}</div>`;
+}
+
+async function loadData() {
+  try {
+    state.points = parseCsv(positionsCsv).map(([id, x, y, type, zone]) => ({ id: Number(id), x: Number(x), y: Number(y), type: type || 'normal', zone: zone || '' })).filter((point) => Number.isFinite(point.x) && Number.isFinite(point.y));
+    state.savedRoute = parseCsv(routeCsv).map(([, id]) => Number(id)).filter(Number.isFinite);
+    elements.status.textContent = 'Listo';
+    elements.mapMeta.textContent = `${state.points.length} cofres · ${state.savedRoute.length} pasos en ruta.csv`;
+    elements.pointTotal.textContent = formatNumber(state.points.length);
+    elements.startX.value = state.start.x;
+    elements.startY.value = state.start.y;
+    setRoute('saved');
+  } catch (error) {
+    setLoadingError(error instanceof Error ? error.message : 'No se pudieron cargar los datos');
+  }
+}
+
+elements.run.addEventListener('click', () => setRoute('algorithm'));
+elements.saved.addEventListener('click', () => setRoute('saved'));
+elements.upload.addEventListener('change', (event) => loadImage(event.target.files?.[0]));
+elements.sourceWidth.addEventListener('change', updateSourceSize);
+elements.sourceHeight.addEventListener('change', updateSourceSize);
+elements.startX.addEventListener('change', () => updateStart(elements.startX.value, state.start.y, true));
+elements.startY.addEventListener('change', () => updateStart(state.start.x, elements.startY.value, true));
+elements.stage.addEventListener('click', (event) => {
+  if (event.target === elements.marker) return;
+  const rect = elements.stage.getBoundingClientRect();
+  updateStart((event.clientX - rect.left) / rect.width * state.source.width, (event.clientY - rect.top) / rect.height * state.source.height, true);
+});
+
+new ResizeObserver(drawMap).observe(elements.stage);
+window.addEventListener('beforeunload', () => state.imageUrl && URL.revokeObjectURL(state.imageUrl));
+loadData();

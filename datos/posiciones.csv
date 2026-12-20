@@ -1,0 +1,1043 @@
+id,x,y,tipo,zona
+1,556,1214,normal,
+2,560,1468,normal,
+3,563,1460,normal,
+4,573,1367,normal,
+5,575,1074,normal,Arlong Park
+6,577,1169,enterrado,Arlong Park
+7,578,1168,enterrado,Arlong Park
+8,580,1351,normal,
+9,587,1140,normal,Arlong Park
+10,588,1161,normal,Arlong Park
+11,592,1158,normal,Arlong Park
+12,593,1162,normal,Arlong Park
+13,594,1325,normal,
+14,598,1109,normal,Arlong Park
+15,598,1246,normal,
+16,599,1147,normal,Arlong Park
+17,601,1345,normal,
+18,603,1244,normal,
+19,604,798,normal,
+20,604,1125,normal,Arlong Park
+21,604,1125,normal,Arlong Park
+22,604,1351,normal,
+23,605,1137,normal,Arlong Park
+24,605,1249,normal,
+25,606,1066,normal,Arlong Park
+26,607,1057,normal,Arlong Park
+27,608,1121,normal,Arlong Park
+28,608,1132,normal,Arlong Park
+29,608,1137,normal,Arlong Park
+30,609,1068,normal,Arlong Park
+31,610,1120,normal,Arlong Park
+32,611,1124,normal,Arlong Park
+33,611,1142,normal,Arlong Park
+34,611,1145,normal,Arlong Park
+35,612,782,normal,
+36,613,1129,normal,Arlong Park
+37,614,1113,normal,Arlong Park
+38,614,1115,normal,Arlong Park
+39,614,1121,normal,Arlong Park
+40,615,1137,normal,Arlong Park
+41,616,1137,normal,Arlong Park
+42,616,1138,normal,Arlong Park
+43,620,1125,normal,Arlong Park
+44,622,1068,normal,Arlong Park
+45,624,798,normal,
+46,626,784,normal,
+47,632,949,normal,
+48,633,782,normal,
+49,633,915,normal,
+50,634,784,normal,
+51,636,1359,normal,
+52,638,922,normal,
+53,638,991,normal,
+54,638,1151,normal,Arlong Park
+55,639,896,normal,
+56,639,1102,normal,Arlong Park
+57,639,1526,normal,
+58,640,784,normal,
+59,641,990,normal,
+60,643,1417,raro,
+61,643,1420,raro,
+62,644,991,normal,
+63,644,1448,normal,
+64,645,1416,raro,
+65,645,1420,raro,
+66,646,985,normal,
+67,647,1149,normal,Arlong Park
+68,647,1162,normal,Arlong Park
+69,647,1373,normal,
+70,648,1150,normal,Arlong Park
+71,649,1442,normal,
+72,650,1113,normal,Arlong Park
+73,650,1152,normal,Arlong Park
+74,651,1442,normal,
+75,660,746,normal,
+76,661,1468,normal,
+77,661,1471,normal,
+78,662,733,normal,
+79,662,759,normal,
+80,666,1469,normal,Windmill Village
+81,672,1124,normal,Arlong Park
+82,673,1102,normal,Arlong Park
+83,673,1313,normal,
+84,676,1162,normal,Arlong Park
+85,678,1139,normal,Arlong Park
+86,679,743,normal,
+87,683,1588,normal,Nami's Tangerine Grove
+88,684,1379,normal,
+89,684,1602,normal,Nami's Tangerine Grove
+90,689,1269,normal,
+91,690,1634,normal,
+92,696,1377,normal,
+93,701,1290,normal,
+94,709,1580,normal,Nami's Tangerine Grove
+95,711,1602,normal,Nami's Tangerine Grove
+96,713,704,normal,
+97,713,1436,normal,Windmill Village
+98,713,1539,normal,
+99,714,1436,normal,Windmill Village
+100,714,1589,normal,Nami's Tangerine Grove
+101,715,1595,normal,Nami's Tangerine Grove
+102,716,1436,normal,Windmill Village
+103,716,1491,normal,Windmill Village
+104,716,1565,normal,Nami's Tangerine Grove
+105,717,1492,normal,Windmill Village
+106,718,896,enterrado,The Chest
+107,718,1488,normal,Windmill Village
+108,719,1573,enterrado,Nami's Tangerine Grove
+109,720,1375,normal,
+110,722,1223,normal,
+111,723,894,enterrado,The Chest
+112,723,977,normal,
+113,724,1577,normal,Nami's Tangerine Grove
+114,725,894,enterrado,The Chest
+115,725,957,normal,
+116,725,1043,normal,
+117,727,769,raro,
+118,727,772,raro,
+119,727,1313,normal,
+120,727,1333,normal,
+121,728,1351,normal,
+122,729,768,raro,
+123,729,772,raro,
+124,729,957,normal,
+125,731,881,enterrado,The Chest
+126,732,681,normal,
+127,732,841,enterrado,The Chest
+128,732,888,enterrado,The Chest
+129,733,1005,normal,
+130,734,854,enterrado,The Chest
+131,734,957,normal,
+132,735,848,enterrado,The Chest
+133,736,864,enterrado,The Chest
+134,736,913,normal,The Chest
+135,736,1380,normal,
+136,737,871,enterrado,The Chest
+137,737,881,enterrado,The Chest
+138,737,891,enterrado,The Chest
+139,738,855,enterrado,The Chest
+140,740,862,enterrado,The Chest
+141,740,1022,normal,
+142,741,682,normal,Rubber Resort
+143,741,1197,normal,
+144,741,1336,normal,
+145,742,1470,normal,Windmill Village
+146,747,852,enterrado,The Chest
+147,747,891,enterrado,The Chest
+148,747,988,normal,
+149,748,621,normal,
+150,748,1411,normal,Windmill Village
+151,748,1480,normal,Windmill Village
+152,751,874,raro,The Chest
+153,752,778,normal,
+154,752,856,enterrado,The Chest
+155,752,1246,normal,
+156,752,1437,normal,Windmill Village
+157,754,1267,normal,
+158,754,1471,normal,Windmill Village
+159,754,1490,normal,Windmill Village
+160,755,894,enterrado,The Chest
+161,756,797,normal,
+162,756,1460,normal,Windmill Village
+163,758,1320,normal,
+164,758,1501,normal,Windmill Village
+165,759,1237,normal,
+166,759,1242,normal,
+167,760,856,enterrado,The Chest
+168,760,894,enterrado,The Chest
+169,760,1108,normal,
+170,763,837,normal,The Chest
+171,763,881,enterrado,The Chest
+172,764,1030,normal,
+173,764,1238,normal,
+174,766,874,enterrado,The Chest
+175,766,886,enterrado,The Chest
+176,766,1024,normal,
+177,767,723,normal,Rubber Resort
+178,768,721,normal,Rubber Resort
+179,768,855,enterrado,The Chest
+180,768,1251,normal,
+181,768,1473,normal,Windmill Village
+182,769,724,normal,Rubber Resort
+183,769,859,enterrado,The Chest
+184,769,869,enterrado,The Chest
+185,769,892,enterrado,The Chest
+186,769,1441,normal,Windmill Village
+187,770,879,enterrado,The Chest
+188,771,893,enterrado,The Chest
+189,772,1475,normal,Windmill Village
+190,773,901,enterrado,The Chest
+191,773,1105,normal,
+192,773,1116,normal,
+193,773,1129,normal,
+194,774,721,normal,Rubber Resort
+195,774,864,enterrado,The Chest
+196,774,1040,normal,
+197,775,718,normal,Rubber Resort
+198,775,1122,normal,
+199,776,853,enterrado,The Chest
+200,778,714,normal,Rubber Resort
+201,778,717,normal,Rubber Resort
+202,778,1428,normal,Windmill Village
+203,779,856,enterrado,The Chest
+204,779,1459,normal,Windmill Village
+205,781,1462,normal,Windmill Village
+206,783,1436,normal,Windmill Village
+207,784,849,enterrado,The Chest
+208,785,725,normal,Rubber Resort
+209,786,1553,normal,
+210,788,1197,normal,
+211,788,1437,normal,Windmill Village
+212,790,829,normal,The Chest
+213,791,1192,sprite,
+214,791,1559,normal,
+215,792,1555,normal,
+216,792,1562,normal,
+217,795,897,normal,The Chest
+218,797,728,normal,Rubber Resort
+219,798,1385,normal,
+220,801,1338,normal,
+221,803,1145,normal,
+222,804,1157,normal,
+223,804,1254,normal,
+224,806,679,normal,Rubber Resort
+225,807,697,normal,Rubber Resort
+226,808,625,normal,
+227,811,701,normal,Rubber Resort
+228,811,719,normal,Rubber Resort
+229,811,728,normal,Rubber Resort
+230,812,729,normal,Rubber Resort
+231,815,870,normal,The Chest
+232,816,1147,normal,
+233,817,728,normal,Rubber Resort
+234,817,1168,normal,
+235,819,718,normal,Rubber Resort
+236,820,691,normal,Rubber Resort
+237,821,693,normal,Rubber Resort
+238,822,725,normal,Rubber Resort
+239,824,1157,normal,
+240,826,609,normal,
+241,826,692,normal,Rubber Resort
+242,826,695,normal,Rubber Resort
+243,828,778,enterrado,Rubber Resort
+244,830,696,normal,Rubber Resort
+245,830,704,normal,Rubber Resort
+246,831,779,normal,Rubber Resort
+247,831,1317,normal,
+248,831,1322,normal,
+249,832,1228,normal,
+250,836,1500,normal,
+251,837,784,normal,
+252,837,1065,raro,Lantern Landing
+253,837,1321,normal,
+254,838,775,normal,Rubber Resort
+255,838,776,normal,Rubber Resort
+256,838,776,raro,Rubber Resort
+257,838,778,normal,Rubber Resort
+258,838,1067,raro,Lantern Landing
+259,838,1262,normal,
+260,838,1335,normal,
+261,839,698,normal,Rubber Resort
+262,839,776,normal,Rubber Resort
+263,839,777,raro,Rubber Resort
+264,839,778,normal,
+265,839,778,normal,
+266,840,775,normal,Rubber Resort
+267,840,1066,raro,Lantern Landing
+268,841,711,normal,Rubber Resort
+269,841,1068,raro,Lantern Landing
+270,841,1317,normal,
+271,841,1399,normal,
+272,842,778,normal,
+273,842,778,normal,
+274,842,943,normal,
+275,842,1058,normal,Lantern Landing
+276,842,1313,normal,
+277,843,775,normal,
+278,843,776,normal,
+279,843,777,normal,
+280,844,778,normal,
+281,845,942,normal,
+282,847,1398,sprite,
+283,847,1599,normal,
+284,848,942,normal,
+285,850,1324,normal,
+286,852,859,normal,
+287,852,865,normal,
+288,853,1507,normal,
+289,853,1603,normal,
+290,854,751,normal,Rubber Resort
+291,854,962,normal,
+292,855,714,normal,Rubber Resort
+293,857,1502,normal,
+294,858,712,normal,Rubber Resort
+295,859,718,normal,Rubber Resort
+296,859,1480,enterrado,
+297,860,722,normal,Rubber Resort
+298,860,959,normal,
+299,860,1479,enterrado,
+300,862,943,normal,
+301,863,719,normal,Rubber Resort
+302,863,1062,normal,Lantern Landing
+303,863,1589,normal,
+304,864,721,normal,Rubber Resort
+305,865,713,normal,Rubber Resort
+306,866,717,normal,Rubber Resort
+307,870,1539,normal,
+308,872,1073,normal,Lantern Landing
+309,872,1331,normal,
+310,873,1051,normal,Lantern Landing
+311,874,1054,normal,Lantern Landing
+312,876,1572,normal,
+313,876,1595,normal,
+314,877,1197,normal,
+315,878,1085,normal,Lantern Landing
+316,880,1064,normal,Lantern Landing
+317,880,1068,normal,Lantern Landing
+318,883,1589,normal,
+319,884,1083,normal,Lantern Landing
+320,885,1450,normal,
+321,887,1061,normal,Lantern Landing
+322,887,1065,normal,Lantern Landing
+323,887,1194,normal,
+324,889,988,normal,Lantern Landing
+325,889,1054,normal,Lantern Landing
+326,889,1070,normal,Lantern Landing
+327,889,1186,normal,
+328,890,1075,normal,Lantern Landing
+329,890,1190,normal,
+330,891,1046,normal,Lantern Landing
+331,891,1091,normal,Lantern Landing
+332,893,1062,normal,Lantern Landing
+333,893,1185,normal,
+334,895,1388,normal,
+335,897,852,sprite,
+336,898,808,normal,
+337,899,1053,normal,Lantern Landing
+338,900,848,normal,
+339,902,1317,normal,
+340,912,833,normal,
+341,912,1076,normal,Lantern Landing
+342,912,1078,normal,Lantern Landing
+343,914,1085,normal,Lantern Landing
+344,916,924,normal,
+345,917,1052,normal,Lantern Landing
+346,918,1055,normal,Lantern Landing
+347,918,1083,normal,Lantern Landing
+348,919,1048,normal,Lantern Landing
+349,922,1095,normal,Lantern Landing
+350,925,1057,normal,Lantern Landing
+351,926,1068,normal,Lantern Landing
+352,926,1090,normal,Lantern Landing
+353,927,900,normal,
+354,928,1039,normal,Lantern Landing
+355,929,1156,normal,
+356,930,1044,normal,Lantern Landing
+357,932,1082,normal,Lantern Landing
+358,932,1086,normal,Lantern Landing
+359,933,880,normal,
+360,933,1062,normal,Lantern Landing
+361,935,1068,normal,Lantern Landing
+362,936,890,normal,
+363,936,893,normal,
+364,937,1251,normal,Giant's Battlefield
+365,937,1263,normal,Giant's Battlefield
+366,938,1041,normal,Lantern Landing
+367,940,1067,normal,Lantern Landing
+368,942,893,normal,
+369,942,1058,normal,Lantern Landing
+370,942,1064,normal,Lantern Landing
+371,944,1629,normal,
+372,945,1085,normal,Lantern Landing
+373,948,1256,normal,Giant's Battlefield
+374,949,1440,normal,Loguetown
+375,950,770,normal,
+376,950,777,normal,
+377,950,1413,normal,Loguetown
+378,951,773,normal,
+379,952,1184,normal,
+380,952,1185,normal,
+381,953,1060,normal,Lantern Landing
+382,953,1403,normal,Loguetown
+383,954,1413,normal,Loguetown
+384,954,1430,normal,Loguetown
+385,955,1630,normal,
+386,956,779,normal,
+387,956,1186,normal,
+388,956,1411,normal,Loguetown
+389,957,1389,normal,Loguetown
+390,958,1397,normal,Loguetown
+391,959,1532,normal,
+392,960,1190,normal,
+393,960,1410,normal,Loguetown
+394,962,981,normal,
+395,964,1021,normal,
+396,964,1506,normal,
+397,965,989,normal,
+398,966,969,normal,
+399,969,977,normal,
+400,969,1447,normal,Loguetown
+401,970,1024,normal,
+402,973,1379,normal,Loguetown
+403,974,1026,normal,
+404,974,1320,normal,
+405,974,1400,normal,Loguetown
+406,975,1431,normal,Loguetown
+407,975,1432,normal,Loguetown
+408,975,1459,normal,Loguetown
+409,975,1516,normal,
+410,976,1535,normal,
+411,977,821,normal,Buggy's Beachhead
+412,977,1031,normal,
+413,977,1410,normal,Loguetown
+414,978,928,normal,
+415,978,1369,normal,Loguetown
+416,978,1376,normal,Loguetown
+417,980,925,normal,
+418,980,1200,normal,
+419,981,807,normal,Buggy's Beachhead
+420,983,1426,normal,Loguetown
+421,984,863,normal,Buggy's Beachhead
+422,984,1525,normal,
+423,986,1426,normal,Loguetown
+424,988,1374,normal,Loguetown
+425,989,875,normal,Buggy's Beachhead
+426,990,1084,normal,
+427,990,1192,normal,
+428,991,901,normal,Buggy's Beachhead
+429,991,1132,normal,
+430,991,1450,normal,Loguetown
+431,992,882,normal,Buggy's Beachhead
+432,992,941,normal,
+433,992,1380,normal,Loguetown
+434,993,890,normal,Buggy's Beachhead
+435,994,1448,normal,Loguetown
+436,995,1374,normal,Loguetown
+437,995,1394,normal,Loguetown
+438,997,857,normal,Buggy's Beachhead
+439,998,1154,normal,
+440,998,1455,normal,Loguetown
+441,999,1270,normal,
+442,1000,1201,normal,
+443,1001,1432,raro,Loguetown
+444,1001,1511,normal,
+445,1002,1434,raro,Loguetown
+446,1003,880,normal,Buggy's Beachhead
+447,1003,1376,normal,Loguetown
+448,1003,1644,normal,
+449,1003,1665,normal,
+450,1005,1432,raro,Loguetown
+451,1005,1434,raro,Loguetown
+452,1006,889,normal,Buggy's Beachhead
+453,1007,1423,normal,Loguetown
+454,1008,1428,normal,Loguetown
+455,1008,1634,normal,
+456,1008,1644,normal,
+457,1010,1431,normal,Loguetown
+458,1010,1565,normal,
+459,1012,1379,normal,Loguetown
+460,1012,1575,normal,
+461,1012,1645,normal,
+462,1013,1422,normal,Loguetown
+463,1015,850,normal,Buggy's Beachhead
+464,1015,1562,normal,
+465,1019,871,normal,Buggy's Beachhead
+466,1021,864,normal,Buggy's Beachhead
+467,1021,1377,normal,Loguetown
+468,1022,860,normal,Buggy's Beachhead
+469,1022,1406,normal,Loguetown
+470,1023,1399,normal,Loguetown
+471,1023,1574,normal,
+472,1025,1376,normal,Loguetown
+473,1025,1379,normal,Loguetown
+474,1026,1640,normal,
+475,1027,1427,normal,Loguetown
+476,1028,1019,sprite,
+477,1030,790,normal,Buggy's Beachhead
+478,1031,846,normal,Buggy's Beachhead
+479,1031,1133,normal,
+480,1034,835,normal,Buggy's Beachhead
+481,1034,1108,normal,
+482,1034,1653,normal,
+483,1035,883,normal,Buggy's Beachhead
+484,1035,1015,normal,
+485,1038,842,normal,Buggy's Beachhead
+486,1038,867,normal,Buggy's Beachhead
+487,1038,871,normal,Buggy's Beachhead
+488,1038,1181,normal,
+489,1039,824,normal,Buggy's Beachhead
+490,1039,836,normal,Buggy's Beachhead
+491,1039,838,normal,Buggy's Beachhead
+492,1039,862,normal,Buggy's Beachhead
+493,1039,886,normal,Buggy's Beachhead
+494,1040,827,normal,Buggy's Beachhead
+495,1040,910,normal,Buggy's Beachhead
+496,1041,893,normal,Buggy's Beachhead
+497,1042,816,normal,Buggy's Beachhead
+498,1042,843,normal,Buggy's Beachhead
+499,1042,845,normal,Buggy's Beachhead
+500,1042,867,normal,Buggy's Beachhead
+501,1042,903,normal,Buggy's Beachhead
+502,1042,917,normal,Buggy's Beachhead
+503,1043,817,normal,Buggy's Beachhead
+504,1043,834,normal,Buggy's Beachhead
+505,1044,859,normal,Buggy's Beachhead
+506,1044,1407,normal,Loguetown
+507,1045,835,normal,Buggy's Beachhead
+508,1045,850,normal,Buggy's Beachhead
+509,1045,1190,normal,
+510,1046,824,normal,Buggy's Beachhead
+511,1046,838,normal,Buggy's Beachhead
+512,1046,842,normal,Buggy's Beachhead
+513,1046,843,normal,Buggy's Beachhead
+514,1046,859,normal,Buggy's Beachhead
+515,1046,870,normal,Buggy's Beachhead
+516,1046,873,normal,Buggy's Beachhead
+517,1046,884,normal,Buggy's Beachhead
+518,1046,1180,raro,
+519,1046,1512,normal,
+520,1047,1183,raro,
+521,1048,882,normal,Buggy's Beachhead
+522,1049,1515,normal,
+523,1050,1181,normal,
+524,1050,1181,raro,
+525,1050,1183,raro,
+526,1052,968,normal,
+527,1052,973,normal,
+528,1052,1495,normal,
+529,1053,1186,normal,
+530,1054,842,normal,Buggy's Beachhead
+531,1054,1634,normal,
+532,1059,1173,normal,
+533,1065,1421,normal,
+534,1066,1104,normal,
+535,1068,1101,normal,
+536,1072,1033,normal,
+537,1074,846,normal,Buggy's Beachhead
+538,1076,1566,enterrado,
+539,1077,1566,enterrado,
+540,1079,1431,normal,
+541,1081,1057,normal,
+542,1081,1063,normal,
+543,1081,1299,normal,
+544,1081,1304,normal,
+545,1088,1183,normal,
+546,1088,1542,normal,
+547,1088,1600,normal,Plunder Port
+548,1090,911,raro,
+549,1090,914,raro,
+550,1090,1049,normal,
+551,1090,1489,normal,
+552,1092,910,raro,
+553,1092,913,raro,
+554,1094,1209,normal,
+555,1095,1041,normal,
+556,1095,1184,normal,
+557,1099,1054,normal,
+558,1101,1032,normal,
+559,1102,1032,normal,
+560,1105,1044,normal,
+561,1107,1133,normal,
+562,1108,983,enterrado,
+563,1108,984,normal,
+564,1109,892,normal,
+565,1110,978,normal,
+566,1111,898,normal,
+567,1112,1060,normal,
+568,1113,1539,normal,
+569,1114,782,normal,
+570,1114,788,normal,
+571,1114,852,normal,
+572,1114,865,normal,
+573,1116,943,normal,
+574,1118,1436,normal,
+575,1120,852,normal,
+576,1120,1451,normal,
+577,1122,1442,normal,
+578,1126,1327,normal,
+579,1127,1239,normal,
+580,1128,880,normal,
+581,1128,883,normal,
+582,1128,886,normal,
+583,1128,900,normal,
+584,1129,1526,normal,
+585,1130,861,normal,
+586,1131,1093,normal,
+587,1131,1314,normal,
+588,1135,1555,normal,
+589,1138,1550,sprite,
+590,1142,1648,normal,Plunder Port
+591,1143,1181,normal,Cursed Cavern
+592,1143,1525,normal,
+593,1146,1618,normal,Plunder Port
+594,1147,806,normal,
+595,1148,1027,normal,
+596,1149,1624,normal,Plunder Port
+597,1150,1675,normal,Plunder Port
+598,1151,1652,normal,Plunder Port
+599,1151,1672,normal,Plunder Port
+600,1153,1663,normal,Plunder Port
+601,1154,1626,normal,Plunder Port
+602,1155,1659,normal,Plunder Port
+603,1155,1665,normal,Plunder Port
+604,1156,735,normal,
+605,1156,1182,normal,Cursed Cavern
+606,1157,1675,normal,Plunder Port
+607,1158,1653,normal,Plunder Port
+608,1159,738,normal,
+609,1159,1672,normal,Plunder Port
+610,1160,1206,normal,Cursed Cavern
+611,1162,1531,normal,Henry
+612,1164,1171,normal,Cursed Cavern
+613,1164,1653,normal,Plunder Port
+614,1165,756,normal,
+615,1165,758,normal,
+616,1165,770,normal,
+617,1165,1601,normal,Plunder Port
+618,1166,744,normal,
+619,1171,1599,normal,Plunder Port
+620,1174,1166,normal,Cursed Cavern
+621,1175,1193,normal,Cursed Cavern
+622,1175,1668,normal,Plunder Port
+623,1175,1677,normal,Plunder Port
+624,1176,733,normal,
+625,1176,1658,normal,Plunder Port
+626,1176,1677,normal,Plunder Port
+627,1177,1156,normal,Cursed Cavern
+628,1177,1164,normal,Cursed Cavern
+629,1177,1169,normal,Cursed Cavern
+630,1177,1657,normal,Plunder Port
+631,1178,1004,normal,
+632,1178,1664,normal,Plunder Port
+633,1179,1625,normal,Plunder Port
+634,1179,1685,normal,Plunder Port
+635,1180,775,normal,
+636,1180,1008,normal,
+637,1180,1651,normal,Plunder Port
+638,1181,1653,normal,Plunder Port
+639,1182,751,normal,
+640,1183,1011,normal,
+641,1183,1098,normal,Cursed Cavern
+642,1183,1675,normal,Plunder Port
+643,1183,1678,normal,Plunder Port
+644,1184,1132,normal,Cursed Cavern
+645,1184,1183,normal,Cursed Cavern
+646,1186,944,normal,
+647,1188,1191,normal,Cursed Cavern
+648,1188,1646,normal,Plunder Port
+649,1190,1118,normal,Cursed Cavern
+650,1191,1200,normal,The Salty Skull
+651,1192,1013,normal,
+652,1192,1144,normal,Cursed Cavern
+653,1192,1234,normal,The Salty Skull
+654,1193,1272,sprite,The Salty Skull
+655,1194,1162,normal,Cursed Cavern
+656,1194,1516,normal,Henry
+657,1194,1627,normal,Plunder Port
+658,1195,1172,normal,Cursed Cavern
+659,1195,1439,normal,
+660,1195,1443,normal,
+661,1195,1628,normal,Plunder Port
+662,1196,1523,normal,Henry
+663,1197,1224,normal,The Salty Skull
+664,1197,1276,normal,The Salty Skull
+665,1197,1530,normal,Henry
+666,1198,1187,normal,Cursed Cavern
+667,1198,1216,normal,The Salty Skull
+668,1198,1229,normal,The Salty Skull
+669,1199,894,normal,
+670,1200,1331,normal,
+671,1201,1206,normal,The Salty Skull
+672,1201,1504,normal,Henry
+673,1202,1132,normal,Cursed Cavern
+674,1202,1155,normal,Cursed Cavern
+675,1203,1168,normal,Cursed Cavern
+676,1203,1178,normal,Cursed Cavern
+677,1204,897,normal,
+678,1205,1190,normal,Cursed Cavern
+679,1206,1215,normal,The Salty Skull
+680,1207,1212,normal,The Salty Skull
+681,1207,1523,normal,Henry
+682,1208,831,normal,
+683,1208,1157,normal,Cursed Cavern
+684,1209,1015,normal,
+685,1209,1056,enterrado,
+686,1209,1152,normal,Cursed Cavern
+687,1209,1327,normal,
+688,1210,1055,enterrado,
+689,1210,1057,enterrado,
+690,1211,1056,enterrado,
+691,1211,1234,normal,The Salty Skull
+692,1211,1324,normal,
+693,1212,975,normal,
+694,1212,1198,normal,The Salty Skull
+695,1214,1178,normal,Cursed Cavern
+696,1216,966,normal,
+697,1216,1318,normal,
+698,1218,898,normal,
+699,1218,966,normal,
+700,1218,1210,normal,The Salty Skull
+701,1218,1388,normal,
+702,1220,1172,normal,Cursed Cavern
+703,1224,836,normal,
+704,1224,1168,normal,Cursed Cavern
+705,1225,1165,normal,Cursed Cavern
+706,1227,1196,normal,Cursed Cavern
+707,1228,1163,normal,Cursed Cavern
+708,1228,1331,normal,
+709,1229,1172,normal,Cursed Cavern
+710,1230,1183,normal,Cursed Cavern
+711,1239,811,normal,
+712,1239,1004,normal,
+713,1247,910,normal,
+714,1248,870,normal,
+715,1249,1159,normal,Cursed Cavern
+716,1251,1146,normal,Cursed Cavern
+717,1252,1201,normal,
+718,1252,1620,normal,
+719,1255,1164,normal,
+720,1256,1310,normal,
+721,1258,1614,normal,
+722,1261,1217,normal,
+723,1262,1518,normal,
+724,1264,1123,normal,
+725,1265,1169,normal,
+726,1265,1508,normal,
+727,1265,1509,normal,
+728,1265,1509,normal,
+729,1267,1317,normal,
+730,1267,1508,normal,
+731,1270,1504,normal,
+732,1273,839,normal,
+733,1273,848,normal,
+734,1275,1064,normal,
+735,1275,1236,normal,
+736,1275,1237,normal,
+737,1276,829,normal,
+738,1277,1048,normal,
+739,1278,1162,normal,
+740,1278,1590,normal,
+741,1279,771,normal,
+742,1279,808,normal,
+743,1280,824,normal,
+744,1280,848,normal,
+745,1281,829,normal,
+746,1283,803,normal,
+747,1283,1407,normal,
+748,1285,1242,normal,
+749,1285,1253,normal,
+750,1286,828,normal,
+751,1286,1063,normal,
+752,1286,1090,normal,
+753,1289,1060,normal,
+754,1289,1064,normal,
+755,1289,1407,normal,
+756,1290,797,normal,
+757,1291,1055,normal,
+758,1292,802,normal,
+759,1292,817,normal,
+760,1293,1634,normal,
+761,1294,1319,normal,
+762,1295,797,normal,
+763,1295,817,normal,
+764,1295,837,normal,
+765,1299,987,normal,
+766,1300,836,normal,
+767,1301,705,normal,
+768,1301,809,normal,
+769,1301,821,normal,
+770,1302,788,normal,
+771,1302,825,normal,
+772,1305,804,normal,
+773,1305,831,raro,
+774,1306,800,normal,
+775,1306,833,raro,
+776,1306,913,normal,
+777,1307,816,normal,
+778,1307,1343,normal,
+779,1307,1598,normal,
+780,1309,832,raro,
+781,1309,833,raro,
+782,1309,1332,normal,
+783,1310,665,normal,
+784,1312,829,normal,
+785,1312,835,normal,
+786,1312,1604,normal,
+787,1313,824,normal,
+788,1313,848,normal,
+789,1313,1601,normal,
+790,1313,1607,normal,
+791,1314,835,normal,
+792,1315,831,normal,
+793,1315,1013,sprite,
+794,1316,828,normal,
+795,1316,828,normal,
+796,1316,842,normal,
+797,1317,1327,normal,
+798,1319,836,normal,
+799,1319,1015,normal,
+800,1320,806,normal,
+801,1321,842,normal,
+802,1323,820,normal,
+803,1323,829,normal,
+804,1324,683,normal,
+805,1324,813,normal,
+806,1325,1333,normal,
+807,1328,848,normal,
+808,1332,842,normal,
+809,1333,1152,normal,
+810,1333,1160,normal,
+811,1335,1255,normal,
+812,1336,853,normal,
+813,1337,846,normal,
+814,1338,862,normal,
+815,1342,838,normal,
+816,1349,1111,normal,
+817,1350,1101,normal,
+818,1352,1254,normal,The $.$. Rocky
+819,1354,1564,normal,Busy Bay
+820,1354,1568,normal,
+821,1356,1105,normal,
+822,1357,1372,normal,
+823,1358,1368,normal,
+824,1359,1296,normal,
+825,1361,1101,normal,
+826,1362,1290,normal,
+827,1365,1355,normal,
+828,1366,813,normal,
+829,1368,1123,normal,
+830,1369,681,normal,
+831,1369,684,normal,
+832,1370,667,normal,
+833,1370,687,normal,
+834,1371,643,normal,
+835,1371,1295,normal,
+836,1375,892,normal,
+837,1377,795,normal,
+838,1378,800,normal,
+839,1378,887,normal,
+840,1379,800,raro,
+841,1379,1447,normal,Busy Bay
+842,1381,888,normal,
+843,1382,1568,raro,Busy Bay
+844,1383,1459,normal,Busy Bay
+845,1383,1570,raro,Busy Bay
+846,1384,887,normal,
+847,1386,669,normal,
+848,1386,1569,raro,Busy Bay
+849,1386,1570,raro,Busy Bay
+850,1387,800,normal,
+851,1387,1417,normal,
+852,1387,1453,normal,Busy Bay
+853,1389,674,normal,
+854,1390,1476,normal,Busy Bay
+855,1396,1018,normal,
+856,1396,1532,normal,Busy Bay
+857,1400,846,normal,
+858,1401,1198,normal,The $.$. Rocky
+859,1401,1234,normal,The $.$. Rocky
+860,1401,1235,normal,The $.$. Rocky
+861,1401,1253,normal,The $.$. Rocky
+862,1401,1496,normal,Busy Bay
+863,1402,851,normal,
+864,1402,1211,normal,The $.$. Rocky
+865,1402,1240,normal,The $.$. Rocky
+866,1402,1516,normal,Busy Bay
+867,1403,1195,normal,The $.$. Rocky
+868,1404,862,normal,
+869,1404,1048,normal,
+870,1404,1195,normal,The $.$. Rocky
+871,1404,1216,normal,The $.$. Rocky
+872,1404,1245,normal,The $.$. Rocky
+873,1404,1459,normal,Baratie
+874,1404,1576,normal,
+875,1405,1195,normal,The $.$. Rocky
+876,1405,1242,raro,The $.$. Rocky
+877,1405,1246,raro,The $.$. Rocky
+878,1406,1221,normal,The $.$. Rocky
+879,1406,1222,normal,The $.$. Rocky
+880,1406,1226,normal,The $.$. Rocky
+881,1406,1247,normal,The $.$. Rocky
+882,1406,1503,normal,Baratie
+883,1406,1525,normal,Busy Bay
+884,1407,1217,normal,The $.$. Rocky
+885,1407,1242,raro,The $.$. Rocky
+886,1407,1245,raro,The $.$. Rocky
+887,1407,1570,normal,Busy Bay
+888,1408,1495,normal,Baratie
+889,1408,1584,normal,
+890,1409,1218,normal,The $.$. Rocky
+891,1409,1490,normal,Baratie
+892,1410,1193,normal,The $.$. Rocky
+893,1410,1208,normal,The $.$. Rocky
+894,1410,1237,normal,The $.$. Rocky
+895,1410,1252,normal,The $.$. Rocky
+896,1410,1516,normal,Baratie
+897,1411,1488,normal,Baratie
+898,1411,1500,normal,Baratie
+899,1411,1566,normal,Busy Bay
+900,1412,1202,normal,The $.$. Rocky
+901,1412,1216,normal,The $.$. Rocky
+902,1413,1664,normal,
+903,1414,670,normal,
+904,1414,945,normal,
+905,1416,948,normal,
+906,1417,949,normal,
+907,1419,1456,normal,Baratie
+908,1422,1464,normal,Baratie
+909,1422,1516,normal,Baratie
+910,1423,1496,normal,Baratie
+911,1424,1116,normal,
+912,1424,1466,normal,Baratie
+913,1426,1453,normal,Busy Bay
+914,1426,1453,normal,Busy Bay
+915,1426,1453,normal,Busy Bay
+916,1427,1111,normal,
+917,1427,1690,normal,
+918,1430,1112,normal,
+919,1431,1349,normal,
+920,1431,1358,normal,
+921,1431,1496,normal,Baratie
+922,1433,1110,normal,
+923,1433,1216,normal,The $.$. Rocky
+924,1434,1144,enterrado,
+925,1434,1146,enterrado,
+926,1434,1455,normal,Busy Bay
+927,1435,1453,normal,Busy Bay
+928,1435,1466,normal,Baratie
+929,1436,1219,normal,The $.$. Rocky
+930,1437,706,normal,
+931,1437,1610,normal,
+932,1438,844,normal,
+933,1438,1357,normal,
+934,1439,1229,normal,The $.$. Rocky
+935,1440,878,normal,
+936,1440,1509,normal,Baratie
+937,1441,1171,sprite,The $.$. Rocky
+938,1441,1175,normal,The $.$. Rocky
+939,1442,1195,normal,The $.$. Rocky
+940,1443,1616,normal,
+941,1447,1547,normal,Busy Bay
+942,1449,993,normal,
+943,1450,836,normal,
+944,1451,997,normal,
+945,1452,993,normal,
+946,1452,997,normal,
+947,1452,1302,normal,
+948,1455,1487,normal,Busy Bay
+949,1456,1017,normal,
+950,1456,1487,normal,Busy Bay
+951,1456,1487,normal,Busy Bay
+952,1458,988,normal,
+953,1459,1000,normal,
+954,1460,993,normal,
+955,1460,995,normal,
+956,1461,772,normal,
+957,1461,998,normal,
+958,1461,1003,normal,
+959,1464,988,normal,
+960,1466,992,normal,
+961,1468,776,normal,
+962,1468,938,normal,
+963,1470,805,normal,
+964,1470,983,normal,
+965,1472,1153,normal,
+966,1473,777,normal,
+967,1474,1306,normal,
+968,1476,788,normal,
+969,1477,997,normal,
+970,1477,1033,normal,
+971,1479,965,normal,
+972,1481,1233,normal,The $.$. Rocky
+973,1482,991,normal,
+974,1482,991,normal,
+975,1482,998,normal,
+976,1482,1267,normal,The $.$. Rocky
+977,1483,989,normal,
+978,1484,997,normal,
+979,1489,1656,normal,
+980,1491,1267,normal,
+981,1492,1371,normal,
+982,1494,1656,normal,
+983,1497,1248,normal,
+984,1498,1250,normal,
+985,1502,1448,normal,
+986,1502,1668,normal,
+987,1503,1645,normal,
+988,1504,1670,normal,
+989,1506,1418,normal,
+990,1508,789,normal,
+991,1509,1538,normal,
+992,1509,1539,normal,
+993,1512,1314,normal,
+994,1515,1409,normal,
+995,1517,1534,normal,
+996,1520,1514,normal,
+997,1522,1429,normal,
+998,1522,1513,normal,
+999,1525,1232,normal,
+1000,1525,1492,normal,
+1001,1528,1251,normal,
+1002,1528,1303,normal,
+1003,1528,1418,normal,
+1004,1528,1490,normal,
+1005,1543,1497,normal,
+1006,1551,908,normal,
+1007,1551,1502,normal,
+1008,1552,607,enterrado,
+1009,1554,620,enterrado,
+1010,1554,631,enterrado,
+1011,1554,1538,normal,
+1012,1556,646,enterrado,
+1013,1558,898,normal,
+1014,1559,606,enterrado,
+1015,1559,639,enterrado,
+1016,1559,907,normal,
+1017,1561,898,normal,
+1018,1561,902,normal,
+1019,1561,907,normal,
+1020,1562,1571,normal,
+1021,1563,1508,normal,
+1022,1564,1493,normal,
+1023,1567,650,enterrado,
+1024,1569,1498,normal,
+1025,1570,601,enterrado,
+1026,1574,1502,normal,
+1027,1574,1562,normal,
+1028,1575,598,enterrado,
+1029,1577,888,normal,
+1030,1578,1581,normal,
+1031,1580,650,enterrado,
+1032,1582,599,enterrado,
+1033,1590,601,enterrado,
+1034,1594,654,enterrado,
+1035,1595,602,enterrado,
+1036,1598,1591,enterrado,
+1037,1600,642,enterrado,
+1038,1601,1592,normal,
+1039,1602,625,enterrado,
+1040,1603,637,enterrado,
+1041,1604,610,enterrado,
+1042,1606,624,enterrado,

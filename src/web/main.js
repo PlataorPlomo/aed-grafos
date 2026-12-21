@@ -56,7 +56,7 @@ ui.app.innerHTML = `
           </div>
           <button class="primary-button" id="run-algorithm" type="button"><span class="button-icon">↗</span> Ejecutar algoritmo</button>
           <button class="secondary-button" id="show-saved" type="button">Mostrar ruta.csv</button>
-          <button class="download-button" id="download-adapted" type="button">Descargar ruta 2048 × 2048</button>
+          <button class="download-button" id="download-adapted" type="button">Generar salida de ruta</button>
         </section>
 
         <section class="panel-section">
@@ -76,7 +76,7 @@ ui.app.innerHTML = `
             <label>Ancho base <input id="source-width" type="number" min="1" step="1" value="2048" readonly /></label>
             <label>Alto base <input id="source-height" type="number" min="1" step="1" value="2048" readonly /></label>
           </div>
-          <p class="helper-text">La ruta usa un lienzo base de 2048 × 2048. La imagen subida se adapta visualmente a esa referencia sin recortarse ni deformarse.</p>
+          <p class="helper-text">La ruta parte de coordenadas 2048 × 2048. Al subir una imagen, se usan su ancho y alto reales para generar la salida adaptada.</p>
         </section>
 
         <section class="legend-section">
@@ -208,10 +208,29 @@ function coordinateStyle(point) {
   };
 }
 
+function outputDimensions() {
+  return state.imageLoaded ? state.imageSize : SOURCE_DEFAULT;
+}
+
+function updateDownloadLabel() {
+  const dimensions = outputDimensions();
+  elements.download.textContent = `Generar ruta ${dimensions.width} × ${dimensions.height}`;
+}
+
+function updateRouteSourceLabel() {
+  const dimensions = outputDimensions();
+  elements.routeSourceLabel.textContent = state.mode === 'algorithm'
+    ? 'Ruta calculada en el navegador'
+    : state.imageLoaded
+      ? `Salida de transponer: ${dimensions.width} × ${dimensions.height}`
+      : 'Ruta generada desde ruta.csv';
+}
+
 function adaptedPoint(point) {
+  const dimensions = outputDimensions();
   return {
-    x: Math.round((point.x / state.source.width) * SOURCE_DEFAULT.width),
-    y: Math.round((point.y / state.source.height) * SOURCE_DEFAULT.height),
+    x: Math.round((point.x / state.source.width) * dimensions.width),
+    y: Math.round((point.y / state.source.height) * dimensions.height),
   };
 }
 
@@ -283,7 +302,7 @@ function setRoute(mode) {
   state.route = result.route;
   elements.routeTitle.textContent = mode === 'algorithm' ? 'Ruta calculada' : 'Ruta guardada';
   elements.routeTag.textContent = mode === 'algorithm' ? 'PRIM + DFS' : 'RUTA CSV';
-  elements.routeSourceLabel.textContent = mode === 'algorithm' ? 'Ruta calculada en el navegador' : 'Ruta generada desde ruta.csv';
+  updateRouteSourceLabel();
   elements.visited.textContent = formatNumber(Math.max(0, result.route.length - 1));
   elements.routeLength.textContent = formatNumber(result.routeLength);
   elements.treeTotal.textContent = result.treeTotal === null ? '—' : formatNumber(result.treeTotal);
@@ -298,14 +317,17 @@ function renderRouteList() {
     elements.routeList.innerHTML = '<div class="empty-state">No hay puntos para mostrar.</div>';
     return;
   }
-  elements.routeList.innerHTML = visiblePoints.map((point, index) => `
-    <div class="route-item">
-      <span class="route-index">${String(index + 1).padStart(2, '0')}</span>
-      <span class="route-item-dot ${point.type}"></span>
-      <div class="route-item-copy"><strong> cofre ${point.id}</strong><small>${point.zone || 'Zona sin nombre'}</small></div>
-      <span class="route-item-type">${point.type}</span>
-    </div>
-  `).join('');
+  elements.routeList.innerHTML = visiblePoints.map((point, index) => {
+    const projected = adaptedPoint(point);
+    return `
+      <div class="route-item">
+        <span class="route-index">${String(index + 1).padStart(2, '0')}</span>
+        <span class="route-item-dot ${point.type}"></span>
+        <div class="route-item-copy"><strong> cofre ${point.id}</strong><small>${point.zone || 'Zona sin nombre'} · X ${projected.x} · Y ${projected.y}</small></div>
+        <span class="route-item-type">${point.type}</span>
+      </div>
+    `;
+  }).join('');
 }
 
 function syncImageLayout(width, height) {
@@ -391,7 +413,10 @@ function showLoadedImage() {
   state.imageSize = { width: elements.mapImage.naturalWidth, height: elements.mapImage.naturalHeight };
   elements.mapImage.classList.add('visible');
   elements.mapFallback.classList.add('hidden');
-  elements.mapMeta.textContent = `${elements.mapImage.naturalWidth} × ${elements.mapImage.naturalHeight} px · referencia 2048 × 2048`;
+  elements.mapMeta.textContent = `${elements.mapImage.naturalWidth} × ${elements.mapImage.naturalHeight} px · salida transpuesta lista`;
+  updateDownloadLabel();
+  updateRouteSourceLabel();
+  renderRouteList();
   drawMap();
 }
 
@@ -411,6 +436,9 @@ function loadDefaultImage() {
     elements.mapImage.classList.remove('visible');
     elements.mapFallback.classList.remove('hidden');
     elements.mapMeta.textContent = 'Mapa listo para cargar';
+    updateDownloadLabel();
+    updateRouteSourceLabel();
+    renderRouteList();
   };
   elements.mapImage.src = DEFAULT_MAP_URL;
 }
@@ -446,8 +474,11 @@ async function loadData() {
     state.points = parseCsv(positionsCsv).map(([id, x, y, type, zone]) => ({ id: Number(id), x: Number(x), y: Number(y), type: type || 'normal', zone: zone || '' })).filter((point) => Number.isFinite(point.x) && Number.isFinite(point.y));
     state.savedRoute = parseCsv(routeCsv).map(([, id]) => Number(id)).filter(Number.isFinite);
     elements.status.textContent = 'Listo';
-    elements.mapMeta.textContent = `${state.points.length} cofres · ruta en referencia 2048 × 2048`;
+    elements.mapMeta.textContent = state.imageLoaded
+      ? `${state.points.length} cofres · salida transpuesta ${state.imageSize.width} × ${state.imageSize.height}`
+      : `${state.points.length} cofres · ruta base 2048 × 2048`;
     elements.pointTotal.textContent = formatNumber(state.points.length);
+    updateDownloadLabel();
     elements.startX.value = state.start.x;
     elements.startY.value = state.start.y;
     setRoute('saved');

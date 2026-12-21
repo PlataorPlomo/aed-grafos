@@ -22,8 +22,8 @@
 - Hard constraint: never edit the repository's `.cpp` / `.hpp` files; web layer only consumes them.
 - Data sources: read `ruta.csv` (final route order) and `datos/posiciones.csv` (original coordinates) directly — no duplicated/stale CSV copies.
 - Algorithm flow: Prim builds the tree, DFS gives visit order; `ruta.csv` is the resulting order.
-- Coordinate projection: uses the image's real rendered box (width/height + margins), scales `ruta.csv` coordinates to image pixels preserving aspect ratio; no cropping/distortion.
-- Export: downloadable `ruta_adaptada.csv` with columns `orden, id, x, y, tipo, zona`; original CSVs remain untouched.
+- Coordinate reference (user-specified): `ruta.csv` coordinates are calculated for a logical 2048×2048 map. Any uploaded image of different resolution is adapted/scaled to that 2048×2048 logical canvas, preserving aspect ratio without cropping or distortion.
+- Export: downloadable `ruta_adaptada.csv` with columns `orden, id, x, y, tipo, zona`, generated in the 2048×2048 reference; original CSVs remain untouched.
 - Map click converts visual position back to original coordinate space before running Prim + DFS.
 - Map image: app auto-loads `image.png` by default when present; manual upload remains as fallback, placeholder shown meanwhile.
 - Web build compiles successfully; original C++ project verified unmodified.

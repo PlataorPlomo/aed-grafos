@@ -2,7 +2,7 @@ import './styles.css';
 import positionsCsv from '../../datos/posiciones.csv?raw';
 import routeCsv from '../../ruta.csv?raw';
 
-const SOURCE_DEFAULT = { width: 1728, height: 1728 };
+const SOURCE_DEFAULT = { width: 2048, height: 2048 };
 const DEFAULT_MAP_URL = '/image.png';
 
 const state = {
@@ -56,7 +56,7 @@ ui.app.innerHTML = `
           </div>
           <button class="primary-button" id="run-algorithm" type="button"><span class="button-icon">↗</span> Ejecutar algoritmo</button>
           <button class="secondary-button" id="show-saved" type="button">Mostrar ruta.csv</button>
-          <button class="download-button" id="download-adapted" type="button">Descargar coordenadas adaptadas</button>
+          <button class="download-button" id="download-adapted" type="button">Descargar ruta 2048 × 2048</button>
         </section>
 
         <section class="panel-section">
@@ -73,10 +73,10 @@ ui.app.innerHTML = `
             <input id="map-upload" type="file" accept="image/png,image/jpeg,image/webp" />
           </label>
           <div class="coordinate-grid scale-grid">
-            <label>Ancho origen <input id="source-width" type="number" min="1" step="1" value="1728" /></label>
-            <label>Alto origen <input id="source-height" type="number" min="1" step="1" value="1728" /></label>
+            <label>Ancho base <input id="source-width" type="number" min="1" step="1" value="2048" readonly /></label>
+            <label>Alto base <input id="source-height" type="number" min="1" step="1" value="2048" readonly /></label>
           </div>
-          <p class="helper-text">Las coordenadas originales se convierten a píxeles de la imagen sin deformarla. Puedes descargar la ruta adaptada cuando quieras.</p>
+          <p class="helper-text">La ruta usa un lienzo base de 2048 × 2048. La imagen subida se adapta visualmente a esa referencia sin recortarse ni deformarse.</p>
         </section>
 
         <section class="legend-section">
@@ -209,11 +209,9 @@ function coordinateStyle(point) {
 }
 
 function adaptedPoint(point) {
-  const imageWidth = state.imageLoaded ? state.imageSize.width : state.source.width;
-  const imageHeight = state.imageLoaded ? state.imageSize.height : state.source.height;
   return {
-    x: Math.round((point.x / state.source.width) * imageWidth),
-    y: Math.round((point.y / state.source.height) * imageHeight),
+    x: Math.round((point.x / state.source.width) * SOURCE_DEFAULT.width),
+    y: Math.round((point.y / state.source.height) * SOURCE_DEFAULT.height),
   };
 }
 
@@ -384,7 +382,7 @@ function showLoadedImage() {
   state.imageSize = { width: elements.mapImage.naturalWidth, height: elements.mapImage.naturalHeight };
   elements.mapImage.classList.add('visible');
   elements.mapFallback.classList.add('hidden');
-  elements.mapMeta.textContent = `${elements.mapImage.naturalWidth} × ${elements.mapImage.naturalHeight} px · mapa activo`;
+  elements.mapMeta.textContent = `${elements.mapImage.naturalWidth} × ${elements.mapImage.naturalHeight} px · referencia 2048 × 2048`;
   drawMap();
 }
 
@@ -439,7 +437,7 @@ async function loadData() {
     state.points = parseCsv(positionsCsv).map(([id, x, y, type, zone]) => ({ id: Number(id), x: Number(x), y: Number(y), type: type || 'normal', zone: zone || '' })).filter((point) => Number.isFinite(point.x) && Number.isFinite(point.y));
     state.savedRoute = parseCsv(routeCsv).map(([, id]) => Number(id)).filter(Number.isFinite);
     elements.status.textContent = 'Listo';
-    elements.mapMeta.textContent = `${state.points.length} cofres · ${state.savedRoute.length} pasos en ruta.csv`;
+    elements.mapMeta.textContent = `${state.points.length} cofres · ruta en referencia 2048 × 2048`;
     elements.pointTotal.textContent = formatNumber(state.points.length);
     elements.startX.value = state.start.x;
     elements.startY.value = state.start.y;

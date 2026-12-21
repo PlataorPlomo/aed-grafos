@@ -1,1043 +1,1311 @@
 id,x,y,tipo,zona
-1,556,1214,normal,
-2,560,1468,normal,
-3,563,1460,normal,
-4,573,1367,normal,
-5,575,1074,normal,Arlong Park
-6,577,1169,enterrado,Arlong Park
-7,578,1168,enterrado,Arlong Park
-8,580,1351,normal,
-9,587,1140,normal,Arlong Park
-10,588,1161,normal,Arlong Park
-11,592,1158,normal,Arlong Park
-12,593,1162,normal,Arlong Park
-13,594,1325,normal,
-14,598,1109,normal,Arlong Park
-15,598,1246,normal,
-16,599,1147,normal,Arlong Park
-17,601,1345,normal,
-18,603,1244,normal,
-19,604,798,normal,
-20,604,1125,normal,Arlong Park
-21,604,1125,normal,Arlong Park
-22,604,1351,normal,
-23,605,1137,normal,Arlong Park
-24,605,1249,normal,
-25,606,1066,normal,Arlong Park
-26,607,1057,normal,Arlong Park
-27,608,1121,normal,Arlong Park
-28,608,1132,normal,Arlong Park
-29,608,1137,normal,Arlong Park
-30,609,1068,normal,Arlong Park
-31,610,1120,normal,Arlong Park
-32,611,1124,normal,Arlong Park
-33,611,1142,normal,Arlong Park
-34,611,1145,normal,Arlong Park
-35,612,782,normal,
-36,613,1129,normal,Arlong Park
-37,614,1113,normal,Arlong Park
-38,614,1115,normal,Arlong Park
-39,614,1121,normal,Arlong Park
-40,615,1137,normal,Arlong Park
-41,616,1137,normal,Arlong Park
-42,616,1138,normal,Arlong Park
-43,620,1125,normal,Arlong Park
-44,622,1068,normal,Arlong Park
-45,624,798,normal,
-46,626,784,normal,
-47,632,949,normal,
-48,633,782,normal,
-49,633,915,normal,
-50,634,784,normal,
-51,636,1359,normal,
-52,638,922,normal,
-53,638,991,normal,
-54,638,1151,normal,Arlong Park
-55,639,896,normal,
-56,639,1102,normal,Arlong Park
-57,639,1526,normal,
-58,640,784,normal,
-59,641,990,normal,
-60,643,1417,raro,
-61,643,1420,raro,
-62,644,991,normal,
-63,644,1448,normal,
-64,645,1416,raro,
-65,645,1420,raro,
-66,646,985,normal,
-67,647,1149,normal,Arlong Park
-68,647,1162,normal,Arlong Park
-69,647,1373,normal,
-70,648,1150,normal,Arlong Park
-71,649,1442,normal,
-72,650,1113,normal,Arlong Park
-73,650,1152,normal,Arlong Park
-74,651,1442,normal,
-75,660,746,normal,
-76,661,1468,normal,
-77,661,1471,normal,
-78,662,733,normal,
-79,662,759,normal,
-80,666,1469,normal,Windmill Village
-81,672,1124,normal,Arlong Park
-82,673,1102,normal,Arlong Park
-83,673,1313,normal,
-84,676,1162,normal,Arlong Park
-85,678,1139,normal,Arlong Park
-86,679,743,normal,
-87,683,1588,normal,Nami's Tangerine Grove
-88,684,1379,normal,
-89,684,1602,normal,Nami's Tangerine Grove
-90,689,1269,normal,
-91,690,1634,normal,
-92,696,1377,normal,
-93,701,1290,normal,
-94,709,1580,normal,Nami's Tangerine Grove
-95,711,1602,normal,Nami's Tangerine Grove
-96,713,704,normal,
-97,713,1436,normal,Windmill Village
-98,713,1539,normal,
-99,714,1436,normal,Windmill Village
-100,714,1589,normal,Nami's Tangerine Grove
-101,715,1595,normal,Nami's Tangerine Grove
-102,716,1436,normal,Windmill Village
-103,716,1491,normal,Windmill Village
-104,716,1565,normal,Nami's Tangerine Grove
-105,717,1492,normal,Windmill Village
-106,718,896,enterrado,The Chest
-107,718,1488,normal,Windmill Village
-108,719,1573,enterrado,Nami's Tangerine Grove
-109,720,1375,normal,
-110,722,1223,normal,
-111,723,894,enterrado,The Chest
-112,723,977,normal,
-113,724,1577,normal,Nami's Tangerine Grove
-114,725,894,enterrado,The Chest
-115,725,957,normal,
-116,725,1043,normal,
-117,727,769,raro,
-118,727,772,raro,
-119,727,1313,normal,
-120,727,1333,normal,
-121,728,1351,normal,
-122,729,768,raro,
-123,729,772,raro,
-124,729,957,normal,
-125,731,881,enterrado,The Chest
-126,732,681,normal,
-127,732,841,enterrado,The Chest
-128,732,888,enterrado,The Chest
-129,733,1005,normal,
-130,734,854,enterrado,The Chest
-131,734,957,normal,
-132,735,848,enterrado,The Chest
-133,736,864,enterrado,The Chest
-134,736,913,normal,The Chest
-135,736,1380,normal,
-136,737,871,enterrado,The Chest
-137,737,881,enterrado,The Chest
-138,737,891,enterrado,The Chest
-139,738,855,enterrado,The Chest
-140,740,862,enterrado,The Chest
-141,740,1022,normal,
-142,741,682,normal,Rubber Resort
-143,741,1197,normal,
-144,741,1336,normal,
-145,742,1470,normal,Windmill Village
-146,747,852,enterrado,The Chest
-147,747,891,enterrado,The Chest
-148,747,988,normal,
-149,748,621,normal,
-150,748,1411,normal,Windmill Village
-151,748,1480,normal,Windmill Village
-152,751,874,raro,The Chest
-153,752,778,normal,
-154,752,856,enterrado,The Chest
-155,752,1246,normal,
-156,752,1437,normal,Windmill Village
-157,754,1267,normal,
-158,754,1471,normal,Windmill Village
-159,754,1490,normal,Windmill Village
-160,755,894,enterrado,The Chest
-161,756,797,normal,
-162,756,1460,normal,Windmill Village
-163,758,1320,normal,
-164,758,1501,normal,Windmill Village
-165,759,1237,normal,
-166,759,1242,normal,
-167,760,856,enterrado,The Chest
-168,760,894,enterrado,The Chest
-169,760,1108,normal,
-170,763,837,normal,The Chest
-171,763,881,enterrado,The Chest
-172,764,1030,normal,
-173,764,1238,normal,
-174,766,874,enterrado,The Chest
-175,766,886,enterrado,The Chest
-176,766,1024,normal,
-177,767,723,normal,Rubber Resort
-178,768,721,normal,Rubber Resort
-179,768,855,enterrado,The Chest
-180,768,1251,normal,
-181,768,1473,normal,Windmill Village
-182,769,724,normal,Rubber Resort
-183,769,859,enterrado,The Chest
-184,769,869,enterrado,The Chest
-185,769,892,enterrado,The Chest
-186,769,1441,normal,Windmill Village
-187,770,879,enterrado,The Chest
-188,771,893,enterrado,The Chest
-189,772,1475,normal,Windmill Village
-190,773,901,enterrado,The Chest
-191,773,1105,normal,
-192,773,1116,normal,
-193,773,1129,normal,
-194,774,721,normal,Rubber Resort
-195,774,864,enterrado,The Chest
-196,774,1040,normal,
-197,775,718,normal,Rubber Resort
-198,775,1122,normal,
-199,776,853,enterrado,The Chest
-200,778,714,normal,Rubber Resort
-201,778,717,normal,Rubber Resort
-202,778,1428,normal,Windmill Village
-203,779,856,enterrado,The Chest
-204,779,1459,normal,Windmill Village
-205,781,1462,normal,Windmill Village
-206,783,1436,normal,Windmill Village
-207,784,849,enterrado,The Chest
-208,785,725,normal,Rubber Resort
-209,786,1553,normal,
-210,788,1197,normal,
-211,788,1437,normal,Windmill Village
-212,790,829,normal,The Chest
-213,791,1192,sprite,
-214,791,1559,normal,
-215,792,1555,normal,
-216,792,1562,normal,
-217,795,897,normal,The Chest
-218,797,728,normal,Rubber Resort
-219,798,1385,normal,
-220,801,1338,normal,
-221,803,1145,normal,
-222,804,1157,normal,
-223,804,1254,normal,
-224,806,679,normal,Rubber Resort
-225,807,697,normal,Rubber Resort
-226,808,625,normal,
-227,811,701,normal,Rubber Resort
-228,811,719,normal,Rubber Resort
-229,811,728,normal,Rubber Resort
-230,812,729,normal,Rubber Resort
-231,815,870,normal,The Chest
-232,816,1147,normal,
-233,817,728,normal,Rubber Resort
-234,817,1168,normal,
-235,819,718,normal,Rubber Resort
-236,820,691,normal,Rubber Resort
-237,821,693,normal,Rubber Resort
-238,822,725,normal,Rubber Resort
-239,824,1157,normal,
-240,826,609,normal,
-241,826,692,normal,Rubber Resort
-242,826,695,normal,Rubber Resort
-243,828,778,enterrado,Rubber Resort
-244,830,696,normal,Rubber Resort
-245,830,704,normal,Rubber Resort
-246,831,779,normal,Rubber Resort
-247,831,1317,normal,
-248,831,1322,normal,
-249,832,1228,normal,
-250,836,1500,normal,
-251,837,784,normal,
-252,837,1065,raro,Lantern Landing
-253,837,1321,normal,
-254,838,775,normal,Rubber Resort
-255,838,776,normal,Rubber Resort
-256,838,776,raro,Rubber Resort
-257,838,778,normal,Rubber Resort
-258,838,1067,raro,Lantern Landing
-259,838,1262,normal,
-260,838,1335,normal,
-261,839,698,normal,Rubber Resort
-262,839,776,normal,Rubber Resort
-263,839,777,raro,Rubber Resort
-264,839,778,normal,
-265,839,778,normal,
-266,840,775,normal,Rubber Resort
-267,840,1066,raro,Lantern Landing
-268,841,711,normal,Rubber Resort
-269,841,1068,raro,Lantern Landing
-270,841,1317,normal,
-271,841,1399,normal,
-272,842,778,normal,
-273,842,778,normal,
-274,842,943,normal,
-275,842,1058,normal,Lantern Landing
-276,842,1313,normal,
-277,843,775,normal,
-278,843,776,normal,
-279,843,777,normal,
-280,844,778,normal,
-281,845,942,normal,
-282,847,1398,sprite,
-283,847,1599,normal,
-284,848,942,normal,
-285,850,1324,normal,
-286,852,859,normal,
-287,852,865,normal,
-288,853,1507,normal,
-289,853,1603,normal,
-290,854,751,normal,Rubber Resort
-291,854,962,normal,
-292,855,714,normal,Rubber Resort
-293,857,1502,normal,
-294,858,712,normal,Rubber Resort
-295,859,718,normal,Rubber Resort
-296,859,1480,enterrado,
-297,860,722,normal,Rubber Resort
-298,860,959,normal,
-299,860,1479,enterrado,
-300,862,943,normal,
-301,863,719,normal,Rubber Resort
-302,863,1062,normal,Lantern Landing
-303,863,1589,normal,
-304,864,721,normal,Rubber Resort
-305,865,713,normal,Rubber Resort
-306,866,717,normal,Rubber Resort
-307,870,1539,normal,
-308,872,1073,normal,Lantern Landing
-309,872,1331,normal,
-310,873,1051,normal,Lantern Landing
-311,874,1054,normal,Lantern Landing
-312,876,1572,normal,
-313,876,1595,normal,
-314,877,1197,normal,
-315,878,1085,normal,Lantern Landing
-316,880,1064,normal,Lantern Landing
-317,880,1068,normal,Lantern Landing
-318,883,1589,normal,
-319,884,1083,normal,Lantern Landing
-320,885,1450,normal,
-321,887,1061,normal,Lantern Landing
-322,887,1065,normal,Lantern Landing
-323,887,1194,normal,
-324,889,988,normal,Lantern Landing
-325,889,1054,normal,Lantern Landing
-326,889,1070,normal,Lantern Landing
-327,889,1186,normal,
-328,890,1075,normal,Lantern Landing
-329,890,1190,normal,
-330,891,1046,normal,Lantern Landing
-331,891,1091,normal,Lantern Landing
-332,893,1062,normal,Lantern Landing
-333,893,1185,normal,
-334,895,1388,normal,
-335,897,852,sprite,
-336,898,808,normal,
-337,899,1053,normal,Lantern Landing
-338,900,848,normal,
-339,902,1317,normal,
-340,912,833,normal,
-341,912,1076,normal,Lantern Landing
-342,912,1078,normal,Lantern Landing
-343,914,1085,normal,Lantern Landing
-344,916,924,normal,
-345,917,1052,normal,Lantern Landing
-346,918,1055,normal,Lantern Landing
-347,918,1083,normal,Lantern Landing
-348,919,1048,normal,Lantern Landing
-349,922,1095,normal,Lantern Landing
-350,925,1057,normal,Lantern Landing
-351,926,1068,normal,Lantern Landing
-352,926,1090,normal,Lantern Landing
-353,927,900,normal,
-354,928,1039,normal,Lantern Landing
-355,929,1156,normal,
-356,930,1044,normal,Lantern Landing
-357,932,1082,normal,Lantern Landing
-358,932,1086,normal,Lantern Landing
-359,933,880,normal,
-360,933,1062,normal,Lantern Landing
-361,935,1068,normal,Lantern Landing
-362,936,890,normal,
-363,936,893,normal,
-364,937,1251,normal,Giant's Battlefield
-365,937,1263,normal,Giant's Battlefield
-366,938,1041,normal,Lantern Landing
-367,940,1067,normal,Lantern Landing
-368,942,893,normal,
-369,942,1058,normal,Lantern Landing
-370,942,1064,normal,Lantern Landing
-371,944,1629,normal,
-372,945,1085,normal,Lantern Landing
-373,948,1256,normal,Giant's Battlefield
-374,949,1440,normal,Loguetown
-375,950,770,normal,
-376,950,777,normal,
-377,950,1413,normal,Loguetown
-378,951,773,normal,
-379,952,1184,normal,
-380,952,1185,normal,
-381,953,1060,normal,Lantern Landing
-382,953,1403,normal,Loguetown
-383,954,1413,normal,Loguetown
-384,954,1430,normal,Loguetown
-385,955,1630,normal,
-386,956,779,normal,
-387,956,1186,normal,
-388,956,1411,normal,Loguetown
-389,957,1389,normal,Loguetown
-390,958,1397,normal,Loguetown
-391,959,1532,normal,
-392,960,1190,normal,
-393,960,1410,normal,Loguetown
-394,962,981,normal,
-395,964,1021,normal,
-396,964,1506,normal,
-397,965,989,normal,
-398,966,969,normal,
-399,969,977,normal,
-400,969,1447,normal,Loguetown
-401,970,1024,normal,
-402,973,1379,normal,Loguetown
-403,974,1026,normal,
-404,974,1320,normal,
-405,974,1400,normal,Loguetown
-406,975,1431,normal,Loguetown
-407,975,1432,normal,Loguetown
-408,975,1459,normal,Loguetown
-409,975,1516,normal,
-410,976,1535,normal,
-411,977,821,normal,Buggy's Beachhead
-412,977,1031,normal,
-413,977,1410,normal,Loguetown
-414,978,928,normal,
-415,978,1369,normal,Loguetown
-416,978,1376,normal,Loguetown
-417,980,925,normal,
-418,980,1200,normal,
-419,981,807,normal,Buggy's Beachhead
-420,983,1426,normal,Loguetown
-421,984,863,normal,Buggy's Beachhead
-422,984,1525,normal,
-423,986,1426,normal,Loguetown
-424,988,1374,normal,Loguetown
-425,989,875,normal,Buggy's Beachhead
-426,990,1084,normal,
-427,990,1192,normal,
-428,991,901,normal,Buggy's Beachhead
-429,991,1132,normal,
-430,991,1450,normal,Loguetown
-431,992,882,normal,Buggy's Beachhead
-432,992,941,normal,
-433,992,1380,normal,Loguetown
-434,993,890,normal,Buggy's Beachhead
-435,994,1448,normal,Loguetown
-436,995,1374,normal,Loguetown
-437,995,1394,normal,Loguetown
-438,997,857,normal,Buggy's Beachhead
-439,998,1154,normal,
-440,998,1455,normal,Loguetown
-441,999,1270,normal,
-442,1000,1201,normal,
-443,1001,1432,raro,Loguetown
-444,1001,1511,normal,
-445,1002,1434,raro,Loguetown
-446,1003,880,normal,Buggy's Beachhead
-447,1003,1376,normal,Loguetown
-448,1003,1644,normal,
-449,1003,1665,normal,
-450,1005,1432,raro,Loguetown
-451,1005,1434,raro,Loguetown
-452,1006,889,normal,Buggy's Beachhead
-453,1007,1423,normal,Loguetown
-454,1008,1428,normal,Loguetown
-455,1008,1634,normal,
-456,1008,1644,normal,
-457,1010,1431,normal,Loguetown
-458,1010,1565,normal,
-459,1012,1379,normal,Loguetown
-460,1012,1575,normal,
-461,1012,1645,normal,
-462,1013,1422,normal,Loguetown
-463,1015,850,normal,Buggy's Beachhead
-464,1015,1562,normal,
-465,1019,871,normal,Buggy's Beachhead
-466,1021,864,normal,Buggy's Beachhead
-467,1021,1377,normal,Loguetown
-468,1022,860,normal,Buggy's Beachhead
-469,1022,1406,normal,Loguetown
-470,1023,1399,normal,Loguetown
-471,1023,1574,normal,
-472,1025,1376,normal,Loguetown
-473,1025,1379,normal,Loguetown
-474,1026,1640,normal,
-475,1027,1427,normal,Loguetown
-476,1028,1019,sprite,
-477,1030,790,normal,Buggy's Beachhead
-478,1031,846,normal,Buggy's Beachhead
-479,1031,1133,normal,
-480,1034,835,normal,Buggy's Beachhead
-481,1034,1108,normal,
-482,1034,1653,normal,
-483,1035,883,normal,Buggy's Beachhead
-484,1035,1015,normal,
-485,1038,842,normal,Buggy's Beachhead
-486,1038,867,normal,Buggy's Beachhead
-487,1038,871,normal,Buggy's Beachhead
-488,1038,1181,normal,
-489,1039,824,normal,Buggy's Beachhead
-490,1039,836,normal,Buggy's Beachhead
-491,1039,838,normal,Buggy's Beachhead
-492,1039,862,normal,Buggy's Beachhead
-493,1039,886,normal,Buggy's Beachhead
-494,1040,827,normal,Buggy's Beachhead
-495,1040,910,normal,Buggy's Beachhead
-496,1041,893,normal,Buggy's Beachhead
-497,1042,816,normal,Buggy's Beachhead
-498,1042,843,normal,Buggy's Beachhead
-499,1042,845,normal,Buggy's Beachhead
-500,1042,867,normal,Buggy's Beachhead
-501,1042,903,normal,Buggy's Beachhead
-502,1042,917,normal,Buggy's Beachhead
-503,1043,817,normal,Buggy's Beachhead
-504,1043,834,normal,Buggy's Beachhead
-505,1044,859,normal,Buggy's Beachhead
-506,1044,1407,normal,Loguetown
-507,1045,835,normal,Buggy's Beachhead
-508,1045,850,normal,Buggy's Beachhead
-509,1045,1190,normal,
-510,1046,824,normal,Buggy's Beachhead
-511,1046,838,normal,Buggy's Beachhead
-512,1046,842,normal,Buggy's Beachhead
-513,1046,843,normal,Buggy's Beachhead
-514,1046,859,normal,Buggy's Beachhead
-515,1046,870,normal,Buggy's Beachhead
-516,1046,873,normal,Buggy's Beachhead
-517,1046,884,normal,Buggy's Beachhead
-518,1046,1180,raro,
-519,1046,1512,normal,
-520,1047,1183,raro,
-521,1048,882,normal,Buggy's Beachhead
-522,1049,1515,normal,
-523,1050,1181,normal,
-524,1050,1181,raro,
-525,1050,1183,raro,
-526,1052,968,normal,
-527,1052,973,normal,
-528,1052,1495,normal,
-529,1053,1186,normal,
-530,1054,842,normal,Buggy's Beachhead
-531,1054,1634,normal,
-532,1059,1173,normal,
-533,1065,1421,normal,
-534,1066,1104,normal,
-535,1068,1101,normal,
-536,1072,1033,normal,
-537,1074,846,normal,Buggy's Beachhead
-538,1076,1566,enterrado,
-539,1077,1566,enterrado,
-540,1079,1431,normal,
-541,1081,1057,normal,
-542,1081,1063,normal,
-543,1081,1299,normal,
-544,1081,1304,normal,
-545,1088,1183,normal,
-546,1088,1542,normal,
-547,1088,1600,normal,Plunder Port
-548,1090,911,raro,
-549,1090,914,raro,
-550,1090,1049,normal,
-551,1090,1489,normal,
-552,1092,910,raro,
-553,1092,913,raro,
-554,1094,1209,normal,
-555,1095,1041,normal,
-556,1095,1184,normal,
-557,1099,1054,normal,
-558,1101,1032,normal,
-559,1102,1032,normal,
-560,1105,1044,normal,
-561,1107,1133,normal,
-562,1108,983,enterrado,
-563,1108,984,normal,
-564,1109,892,normal,
-565,1110,978,normal,
-566,1111,898,normal,
-567,1112,1060,normal,
-568,1113,1539,normal,
-569,1114,782,normal,
-570,1114,788,normal,
-571,1114,852,normal,
-572,1114,865,normal,
-573,1116,943,normal,
-574,1118,1436,normal,
-575,1120,852,normal,
-576,1120,1451,normal,
-577,1122,1442,normal,
-578,1126,1327,normal,
-579,1127,1239,normal,
-580,1128,880,normal,
-581,1128,883,normal,
-582,1128,886,normal,
-583,1128,900,normal,
-584,1129,1526,normal,
-585,1130,861,normal,
-586,1131,1093,normal,
-587,1131,1314,normal,
-588,1135,1555,normal,
-589,1138,1550,sprite,
-590,1142,1648,normal,Plunder Port
-591,1143,1181,normal,Cursed Cavern
-592,1143,1525,normal,
-593,1146,1618,normal,Plunder Port
-594,1147,806,normal,
-595,1148,1027,normal,
-596,1149,1624,normal,Plunder Port
-597,1150,1675,normal,Plunder Port
-598,1151,1652,normal,Plunder Port
-599,1151,1672,normal,Plunder Port
-600,1153,1663,normal,Plunder Port
-601,1154,1626,normal,Plunder Port
-602,1155,1659,normal,Plunder Port
-603,1155,1665,normal,Plunder Port
-604,1156,735,normal,
-605,1156,1182,normal,Cursed Cavern
-606,1157,1675,normal,Plunder Port
-607,1158,1653,normal,Plunder Port
-608,1159,738,normal,
-609,1159,1672,normal,Plunder Port
-610,1160,1206,normal,Cursed Cavern
-611,1162,1531,normal,Henry
-612,1164,1171,normal,Cursed Cavern
-613,1164,1653,normal,Plunder Port
-614,1165,756,normal,
-615,1165,758,normal,
-616,1165,770,normal,
-617,1165,1601,normal,Plunder Port
-618,1166,744,normal,
-619,1171,1599,normal,Plunder Port
-620,1174,1166,normal,Cursed Cavern
-621,1175,1193,normal,Cursed Cavern
-622,1175,1668,normal,Plunder Port
-623,1175,1677,normal,Plunder Port
-624,1176,733,normal,
-625,1176,1658,normal,Plunder Port
-626,1176,1677,normal,Plunder Port
-627,1177,1156,normal,Cursed Cavern
-628,1177,1164,normal,Cursed Cavern
-629,1177,1169,normal,Cursed Cavern
-630,1177,1657,normal,Plunder Port
-631,1178,1004,normal,
-632,1178,1664,normal,Plunder Port
-633,1179,1625,normal,Plunder Port
-634,1179,1685,normal,Plunder Port
-635,1180,775,normal,
-636,1180,1008,normal,
-637,1180,1651,normal,Plunder Port
-638,1181,1653,normal,Plunder Port
-639,1182,751,normal,
-640,1183,1011,normal,
-641,1183,1098,normal,Cursed Cavern
-642,1183,1675,normal,Plunder Port
-643,1183,1678,normal,Plunder Port
-644,1184,1132,normal,Cursed Cavern
-645,1184,1183,normal,Cursed Cavern
-646,1186,944,normal,
-647,1188,1191,normal,Cursed Cavern
-648,1188,1646,normal,Plunder Port
-649,1190,1118,normal,Cursed Cavern
-650,1191,1200,normal,The Salty Skull
-651,1192,1013,normal,
-652,1192,1144,normal,Cursed Cavern
-653,1192,1234,normal,The Salty Skull
-654,1193,1272,sprite,The Salty Skull
-655,1194,1162,normal,Cursed Cavern
-656,1194,1516,normal,Henry
-657,1194,1627,normal,Plunder Port
-658,1195,1172,normal,Cursed Cavern
-659,1195,1439,normal,
-660,1195,1443,normal,
-661,1195,1628,normal,Plunder Port
-662,1196,1523,normal,Henry
-663,1197,1224,normal,The Salty Skull
-664,1197,1276,normal,The Salty Skull
-665,1197,1530,normal,Henry
-666,1198,1187,normal,Cursed Cavern
-667,1198,1216,normal,The Salty Skull
-668,1198,1229,normal,The Salty Skull
-669,1199,894,normal,
-670,1200,1331,normal,
-671,1201,1206,normal,The Salty Skull
-672,1201,1504,normal,Henry
-673,1202,1132,normal,Cursed Cavern
-674,1202,1155,normal,Cursed Cavern
-675,1203,1168,normal,Cursed Cavern
-676,1203,1178,normal,Cursed Cavern
-677,1204,897,normal,
-678,1205,1190,normal,Cursed Cavern
-679,1206,1215,normal,The Salty Skull
-680,1207,1212,normal,The Salty Skull
-681,1207,1523,normal,Henry
-682,1208,831,normal,
-683,1208,1157,normal,Cursed Cavern
-684,1209,1015,normal,
-685,1209,1056,enterrado,
-686,1209,1152,normal,Cursed Cavern
-687,1209,1327,normal,
-688,1210,1055,enterrado,
-689,1210,1057,enterrado,
-690,1211,1056,enterrado,
-691,1211,1234,normal,The Salty Skull
-692,1211,1324,normal,
-693,1212,975,normal,
-694,1212,1198,normal,The Salty Skull
-695,1214,1178,normal,Cursed Cavern
-696,1216,966,normal,
-697,1216,1318,normal,
-698,1218,898,normal,
-699,1218,966,normal,
-700,1218,1210,normal,The Salty Skull
-701,1218,1388,normal,
-702,1220,1172,normal,Cursed Cavern
-703,1224,836,normal,
-704,1224,1168,normal,Cursed Cavern
-705,1225,1165,normal,Cursed Cavern
-706,1227,1196,normal,Cursed Cavern
-707,1228,1163,normal,Cursed Cavern
-708,1228,1331,normal,
-709,1229,1172,normal,Cursed Cavern
-710,1230,1183,normal,Cursed Cavern
-711,1239,811,normal,
-712,1239,1004,normal,
-713,1247,910,normal,
-714,1248,870,normal,
-715,1249,1159,normal,Cursed Cavern
-716,1251,1146,normal,Cursed Cavern
-717,1252,1201,normal,
-718,1252,1620,normal,
-719,1255,1164,normal,
-720,1256,1310,normal,
-721,1258,1614,normal,
-722,1261,1217,normal,
-723,1262,1518,normal,
-724,1264,1123,normal,
-725,1265,1169,normal,
-726,1265,1508,normal,
-727,1265,1509,normal,
-728,1265,1509,normal,
-729,1267,1317,normal,
-730,1267,1508,normal,
-731,1270,1504,normal,
-732,1273,839,normal,
-733,1273,848,normal,
-734,1275,1064,normal,
-735,1275,1236,normal,
-736,1275,1237,normal,
-737,1276,829,normal,
-738,1277,1048,normal,
-739,1278,1162,normal,
-740,1278,1590,normal,
-741,1279,771,normal,
-742,1279,808,normal,
-743,1280,824,normal,
-744,1280,848,normal,
-745,1281,829,normal,
-746,1283,803,normal,
-747,1283,1407,normal,
-748,1285,1242,normal,
-749,1285,1253,normal,
-750,1286,828,normal,
-751,1286,1063,normal,
-752,1286,1090,normal,
-753,1289,1060,normal,
-754,1289,1064,normal,
-755,1289,1407,normal,
-756,1290,797,normal,
-757,1291,1055,normal,
-758,1292,802,normal,
-759,1292,817,normal,
-760,1293,1634,normal,
-761,1294,1319,normal,
-762,1295,797,normal,
-763,1295,817,normal,
-764,1295,837,normal,
-765,1299,987,normal,
-766,1300,836,normal,
-767,1301,705,normal,
-768,1301,809,normal,
-769,1301,821,normal,
-770,1302,788,normal,
-771,1302,825,normal,
-772,1305,804,normal,
-773,1305,831,raro,
-774,1306,800,normal,
-775,1306,833,raro,
-776,1306,913,normal,
-777,1307,816,normal,
-778,1307,1343,normal,
-779,1307,1598,normal,
-780,1309,832,raro,
-781,1309,833,raro,
-782,1309,1332,normal,
-783,1310,665,normal,
-784,1312,829,normal,
-785,1312,835,normal,
-786,1312,1604,normal,
-787,1313,824,normal,
-788,1313,848,normal,
-789,1313,1601,normal,
-790,1313,1607,normal,
-791,1314,835,normal,
-792,1315,831,normal,
-793,1315,1013,sprite,
-794,1316,828,normal,
-795,1316,828,normal,
-796,1316,842,normal,
-797,1317,1327,normal,
-798,1319,836,normal,
-799,1319,1015,normal,
-800,1320,806,normal,
-801,1321,842,normal,
-802,1323,820,normal,
-803,1323,829,normal,
-804,1324,683,normal,
-805,1324,813,normal,
-806,1325,1333,normal,
-807,1328,848,normal,
-808,1332,842,normal,
-809,1333,1152,normal,
-810,1333,1160,normal,
-811,1335,1255,normal,
-812,1336,853,normal,
-813,1337,846,normal,
-814,1338,862,normal,
-815,1342,838,normal,
-816,1349,1111,normal,
-817,1350,1101,normal,
-818,1352,1254,normal,The $.$. Rocky
-819,1354,1564,normal,Busy Bay
-820,1354,1568,normal,
-821,1356,1105,normal,
-822,1357,1372,normal,
-823,1358,1368,normal,
-824,1359,1296,normal,
-825,1361,1101,normal,
-826,1362,1290,normal,
-827,1365,1355,normal,
-828,1366,813,normal,
-829,1368,1123,normal,
-830,1369,681,normal,
-831,1369,684,normal,
-832,1370,667,normal,
-833,1370,687,normal,
-834,1371,643,normal,
-835,1371,1295,normal,
-836,1375,892,normal,
-837,1377,795,normal,
-838,1378,800,normal,
-839,1378,887,normal,
-840,1379,800,raro,
-841,1379,1447,normal,Busy Bay
-842,1381,888,normal,
-843,1382,1568,raro,Busy Bay
-844,1383,1459,normal,Busy Bay
-845,1383,1570,raro,Busy Bay
-846,1384,887,normal,
-847,1386,669,normal,
-848,1386,1569,raro,Busy Bay
-849,1386,1570,raro,Busy Bay
-850,1387,800,normal,
-851,1387,1417,normal,
-852,1387,1453,normal,Busy Bay
-853,1389,674,normal,
-854,1390,1476,normal,Busy Bay
-855,1396,1018,normal,
-856,1396,1532,normal,Busy Bay
-857,1400,846,normal,
-858,1401,1198,normal,The $.$. Rocky
-859,1401,1234,normal,The $.$. Rocky
-860,1401,1235,normal,The $.$. Rocky
-861,1401,1253,normal,The $.$. Rocky
-862,1401,1496,normal,Busy Bay
-863,1402,851,normal,
-864,1402,1211,normal,The $.$. Rocky
-865,1402,1240,normal,The $.$. Rocky
-866,1402,1516,normal,Busy Bay
-867,1403,1195,normal,The $.$. Rocky
-868,1404,862,normal,
-869,1404,1048,normal,
-870,1404,1195,normal,The $.$. Rocky
-871,1404,1216,normal,The $.$. Rocky
-872,1404,1245,normal,The $.$. Rocky
-873,1404,1459,normal,Baratie
-874,1404,1576,normal,
-875,1405,1195,normal,The $.$. Rocky
-876,1405,1242,raro,The $.$. Rocky
-877,1405,1246,raro,The $.$. Rocky
-878,1406,1221,normal,The $.$. Rocky
-879,1406,1222,normal,The $.$. Rocky
-880,1406,1226,normal,The $.$. Rocky
-881,1406,1247,normal,The $.$. Rocky
-882,1406,1503,normal,Baratie
-883,1406,1525,normal,Busy Bay
-884,1407,1217,normal,The $.$. Rocky
-885,1407,1242,raro,The $.$. Rocky
-886,1407,1245,raro,The $.$. Rocky
-887,1407,1570,normal,Busy Bay
-888,1408,1495,normal,Baratie
-889,1408,1584,normal,
-890,1409,1218,normal,The $.$. Rocky
-891,1409,1490,normal,Baratie
-892,1410,1193,normal,The $.$. Rocky
-893,1410,1208,normal,The $.$. Rocky
-894,1410,1237,normal,The $.$. Rocky
-895,1410,1252,normal,The $.$. Rocky
-896,1410,1516,normal,Baratie
-897,1411,1488,normal,Baratie
-898,1411,1500,normal,Baratie
-899,1411,1566,normal,Busy Bay
-900,1412,1202,normal,The $.$. Rocky
-901,1412,1216,normal,The $.$. Rocky
-902,1413,1664,normal,
-903,1414,670,normal,
-904,1414,945,normal,
-905,1416,948,normal,
-906,1417,949,normal,
-907,1419,1456,normal,Baratie
-908,1422,1464,normal,Baratie
-909,1422,1516,normal,Baratie
-910,1423,1496,normal,Baratie
-911,1424,1116,normal,
-912,1424,1466,normal,Baratie
-913,1426,1453,normal,Busy Bay
-914,1426,1453,normal,Busy Bay
-915,1426,1453,normal,Busy Bay
-916,1427,1111,normal,
-917,1427,1690,normal,
-918,1430,1112,normal,
-919,1431,1349,normal,
-920,1431,1358,normal,
-921,1431,1496,normal,Baratie
-922,1433,1110,normal,
-923,1433,1216,normal,The $.$. Rocky
-924,1434,1144,enterrado,
-925,1434,1146,enterrado,
-926,1434,1455,normal,Busy Bay
-927,1435,1453,normal,Busy Bay
-928,1435,1466,normal,Baratie
-929,1436,1219,normal,The $.$. Rocky
-930,1437,706,normal,
-931,1437,1610,normal,
-932,1438,844,normal,
-933,1438,1357,normal,
-934,1439,1229,normal,The $.$. Rocky
-935,1440,878,normal,
-936,1440,1509,normal,Baratie
-937,1441,1171,sprite,The $.$. Rocky
-938,1441,1175,normal,The $.$. Rocky
-939,1442,1195,normal,The $.$. Rocky
-940,1443,1616,normal,
-941,1447,1547,normal,Busy Bay
-942,1449,993,normal,
-943,1450,836,normal,
-944,1451,997,normal,
-945,1452,993,normal,
-946,1452,997,normal,
-947,1452,1302,normal,
-948,1455,1487,normal,Busy Bay
-949,1456,1017,normal,
-950,1456,1487,normal,Busy Bay
-951,1456,1487,normal,Busy Bay
-952,1458,988,normal,
-953,1459,1000,normal,
-954,1460,993,normal,
-955,1460,995,normal,
-956,1461,772,normal,
-957,1461,998,normal,
-958,1461,1003,normal,
-959,1464,988,normal,
-960,1466,992,normal,
-961,1468,776,normal,
-962,1468,938,normal,
-963,1470,805,normal,
-964,1470,983,normal,
-965,1472,1153,normal,
-966,1473,777,normal,
-967,1474,1306,normal,
-968,1476,788,normal,
-969,1477,997,normal,
-970,1477,1033,normal,
-971,1479,965,normal,
-972,1481,1233,normal,The $.$. Rocky
-973,1482,991,normal,
-974,1482,991,normal,
-975,1482,998,normal,
-976,1482,1267,normal,The $.$. Rocky
-977,1483,989,normal,
-978,1484,997,normal,
-979,1489,1656,normal,
-980,1491,1267,normal,
-981,1492,1371,normal,
-982,1494,1656,normal,
-983,1497,1248,normal,
-984,1498,1250,normal,
-985,1502,1448,normal,
-986,1502,1668,normal,
-987,1503,1645,normal,
-988,1504,1670,normal,
-989,1506,1418,normal,
-990,1508,789,normal,
-991,1509,1538,normal,
-992,1509,1539,normal,
-993,1512,1314,normal,
-994,1515,1409,normal,
-995,1517,1534,normal,
-996,1520,1514,normal,
-997,1522,1429,normal,
-998,1522,1513,normal,
-999,1525,1232,normal,
-1000,1525,1492,normal,
-1001,1528,1251,normal,
-1002,1528,1303,normal,
-1003,1528,1418,normal,
-1004,1528,1490,normal,
-1005,1543,1497,normal,
-1006,1551,908,normal,
-1007,1551,1502,normal,
-1008,1552,607,enterrado,
-1009,1554,620,enterrado,
-1010,1554,631,enterrado,
-1011,1554,1538,normal,
-1012,1556,646,enterrado,
-1013,1558,898,normal,
-1014,1559,606,enterrado,
-1015,1559,639,enterrado,
-1016,1559,907,normal,
-1017,1561,898,normal,
-1018,1561,902,normal,
-1019,1561,907,normal,
-1020,1562,1571,normal,
-1021,1563,1508,normal,
-1022,1564,1493,normal,
-1023,1567,650,enterrado,
-1024,1569,1498,normal,
-1025,1570,601,enterrado,
-1026,1574,1502,normal,
-1027,1574,1562,normal,
-1028,1575,598,enterrado,
-1029,1577,888,normal,
-1030,1578,1581,normal,
-1031,1580,650,enterrado,
-1032,1582,599,enterrado,
-1033,1590,601,enterrado,
-1034,1594,654,enterrado,
-1035,1595,602,enterrado,
-1036,1598,1591,enterrado,
-1037,1600,642,enterrado,
-1038,1601,1592,normal,
-1039,1602,625,enterrado,
-1040,1603,637,enterrado,
-1041,1604,610,enterrado,
-1042,1606,624,enterrado,
+1,101,1052,normal,
+2,110,1104,normal,
+3,132,1020,normal,
+4,136,839,normal,
+5,142,796,normal,
+6,144,940,normal,
+7,164,1253,normal,
+8,165,820,normal,
+9,165,829,normal,
+10,165,834,sprite,
+11,165,835,normal,
+12,165,836,raro,
+13,169,1248,normal,
+14,171,1255,normal,
+15,180,1284,normal,
+16,183,1088,sprite,
+17,184,900,normal,
+18,193,706,normal,
+19,195,880,normal,
+20,198,638,normal,
+21,202,735,normal,
+22,202,952,normal,
+23,206,653,normal,
+24,213,732,normal,
+25,216,721,normal,
+26,216,743,normal,
+27,219,713,normal,
+28,222,1303,sprite,
+29,224,539,sprite,
+30,225,1087,normal,
+31,225,1290,normal,
+32,226,541,normal,
+33,229,845,normal,
+34,230,1103,normal,Flaming Fields
+35,231,553,normal,
+36,234,1025,normal,
+37,237,1080,normal,Flaming Fields
+38,237,1081,normal,Flaming Fields
+39,237,1089,normal,Flaming Fields
+40,243,1046,normal,Flaming Fields
+41,245,1167,normal,
+42,246,1077,normal,Flaming Fields
+43,248,1075,normal,Flaming Fields
+44,256,543,normal,
+45,257,1284,normal,
+46,258,1111,normal,Flaming Fields
+47,258,1223,normal,
+48,260,579,normal,
+49,261,1119,normal,Flaming Fields
+50,262,548,normal,
+51,264,551,normal,
+52,270,583,normal,
+53,270,1104,normal,Flaming Fields
+54,270,1114,normal,Flaming Fields
+55,274,1065,normal,Flaming Fields
+56,275,1071,normal,Flaming Fields
+57,277,1068,normal,Flaming Fields
+58,279,804,normal,Ruins Reef
+59,281,925,normal,
+60,282,1072,normal,Flaming Fields
+61,282,1102,normal,Flaming Fields
+62,283,1103,normal,Flaming Fields
+63,283,1123,normal,Flaming Fields
+64,288,1254,normal,
+65,288,1347,normal,
+66,293,429,normal,
+67,293,1060,normal,Flaming Fields
+68,295,766,normal,Ruins Reef
+69,304,986,sprite,
+70,306,866,normal,
+71,309,1088,normal,Flaming Fields
+72,315,784,sprite,Ruins Reef
+73,318,784,normal,Ruins Reef
+74,318,1076,normal,Flaming Fields
+75,319,1077,normal,Flaming Fields
+76,321,768,normal,Ruins Reef
+77,321,802,normal,Ruins Reef
+78,325,809,normal,Ruins Reef
+79,325,1079,normal,Flaming Fields
+80,326,771,normal,Ruins Reef
+81,326,1390,normal,
+82,328,785,normal,Ruins Reef
+83,328,1072,normal,Flaming Fields
+84,328,1082,normal,Flaming Fields
+85,328,1403,normal,
+86,330,776,normal,Ruins Reef
+87,331,806,normal,Ruins Reef
+88,332,635,normal,
+89,332,644,normal,
+90,332,1395,normal,
+91,333,646,normal,
+92,333,665,sprite,
+93,333,1399,normal,
+94,334,1075,normal,Flaming Fields
+95,335,1397,sprite,
+96,335,1402,normal,
+97,336,642,raro,
+98,337,642,normal,
+99,337,644,normal,
+100,337,754,normal,Ruins Reef
+101,337,1110,normal,Flaming Fields
+102,339,1065,normal,Flaming Fields
+103,341,1064,normal,Flaming Fields
+104,341,1515,normal,
+105,343,543,normal,Biters Bay
+106,343,764,normal,Ruins Reef
+107,343,766,normal,Ruins Reef
+108,343,1516,normal,
+109,346,374,normal,
+110,346,536,normal,Biters Bay
+111,350,570,normal,Biters Bay
+112,350,1163,normal,
+113,352,411,normal,
+114,352,1173,normal,
+115,353,1074,normal,Flaming Fields
+116,353,1180,sprite,
+117,353,1387,normal,
+118,354,485,normal,Biters Bay
+119,354,979,normal,
+120,354,1054,normal,Flaming Fields
+121,354,1085,normal,Flaming Fields
+122,356,1059,normal,Flaming Fields
+123,357,478,normal,Biters Bay
+124,357,839,normal,Ruins Reef
+125,357,1064,sprite,Flaming Fields
+126,358,570,normal,Biters Bay
+127,359,1083,normal,Flaming Fields
+128,361,1278,normal,
+129,362,1079,normal,Flaming Fields
+130,362,1085,normal,Flaming Fields
+131,363,534,normal,Biters Bay
+132,363,535,normal,Biters Bay
+133,364,766,normal,Ruins Reef
+134,364,788,normal,Ruins Reef
+135,364,794,normal,Ruins Reef
+136,365,392,normal,
+137,368,545,normal,Biters Bay
+138,368,567,normal,Biters Bay
+139,368,790,normal,Ruins Reef
+140,368,1169,normal,
+141,369,796,normal,Ruins Reef
+142,370,1266,normal,
+143,371,758,normal,Ruins Reef
+144,373,494,normal,Biters Bay
+145,376,509,normal,Biters Bay
+146,377,1582,normal,
+147,379,546,raro,Biters Bay
+148,380,532,normal,Biters Bay
+149,380,541,sprite,Biters Bay
+150,381,546,raro,Biters Bay
+151,381,1423,normal,
+152,383,1021,normal,
+153,383,1311,normal,
+154,386,488,normal,Biters Bay
+155,387,488,normal,Biters Bay
+156,388,487,normal,Biters Bay
+157,394,540,normal,Biters Bay
+158,395,1110,normal,
+159,399,528,normal,Biters Bay
+160,399,553,normal,Biters Bay
+161,399,563,normal,Biters Bay
+162,400,1659,normal,
+163,401,966,normal,
+164,401,1590,normal,
+165,403,1009,normal,
+166,403,1238,normal,
+167,406,546,normal,Biters Bay
+168,408,859,sprite,
+169,410,1005,normal,
+170,410,1367,normal,
+171,411,865,normal,
+172,412,1462,normal,
+173,412,1627,normal,
+174,413,522,normal,Biters Bay
+175,415,1630,normal,
+176,416,824,normal,
+177,416,1540,normal,
+178,418,553,normal,Biters Bay
+179,418,1452,normal,
+180,418,1462,normal,
+181,419,333,normal,
+182,419,492,normal,Biters Bay
+183,420,1626,normal,
+184,421,323,sprite,
+185,423,1639,normal,
+186,423,1640,normal,
+187,425,1623,sprite,
+188,426,1642,normal,
+189,428,289,normal,
+190,428,301,normal,
+191,428,1615,normal,
+192,429,1222,normal,
+193,430,302,normal,
+194,430,1631,normal,
+195,431,1082,normal,
+196,431,1454,normal,
+197,432,334,normal,
+198,432,685,normal,
+199,433,1425,normal,
+200,435,1209,normal,
+201,435,1474,normal,
+202,436,327,normal,
+203,438,1425,sprite,
+204,439,1431,normal,
+205,439,1457,normal,
+206,440,1425,normal,
+207,440,1627,normal,
+208,442,1620,normal,
+209,443,1194,normal,
+210,443,1438,normal,
+211,446,1140,normal,
+212,449,1621,normal,
+213,450,1458,normal,
+214,451,263,normal,
+215,451,1535,normal,
+216,452,1228,normal,
+217,454,1525,normal,
+218,455,1515,normal,
+219,456,734,sprite,
+220,456,1458,normal,
+221,457,1458,normal,
+222,458,381,normal,
+223,458,774,normal,
+224,460,965,normal,
+225,460,1596,normal,
+226,460,1616,normal,
+227,461,910,normal,
+228,466,560,normal,
+229,468,1156,normal,
+230,468,1171,normal,
+231,468,1174,normal,
+232,468,1357,normal,
+233,469,1288,sprite,
+234,470,1286,normal,
+235,474,664,normal,
+236,474,842,normal,
+237,474,1158,normal,
+238,475,1156,normal,
+239,478,1518,normal,
+240,482,1187,sprite,
+241,486,1187,normal,
+242,487,840,normal,
+243,488,1209,normal,
+244,492,1206,normal,
+245,492,1558,normal,
+246,493,703,normal,
+247,493,1102,normal,
+248,493,1552,normal,
+249,494,1152,normal,
+250,497,301,normal,
+251,497,1593,normal,
+252,501,1389,normal,
+253,502,1127,normal,
+254,503,1508,normal,
+255,505,1558,normal,
+256,506,654,normal,
+257,507,299,normal,
+258,512,732,normal,
+259,512,1481,normal,
+260,515,375,normal,
+261,515,1269,normal,
+262,515,1491,normal,
+263,516,599,sprite,
+264,517,1239,normal,
+265,518,1387,normal,
+266,522,1609,normal,
+267,523,650,normal,
+268,524,1545,normal,
+269,527,572,normal,
+270,527,1672,normal,
+271,528,1663,normal,
+272,528,1667,normal,
+273,529,868,sprite,
+274,530,1497,normal,
+275,532,1488,normal,
+276,535,1666,normal,
+277,537,1222,normal,
+278,537,1669,normal,
+279,538,418,normal,
+280,538,1558,normal,
+281,539,508,normal,
+282,540,1273,normal,
+283,540,1563,normal,
+284,542,1498,normal,
+285,545,1428,normal,
+286,546,1268,normal,
+287,548,551,normal,
+288,551,381,normal,
+289,552,1620,normal,
+290,555,1549,normal,
+291,560,875,normal,
+292,563,1404,normal,
+293,564,1408,normal,
+294,564,1638,normal,
+295,565,818,normal,
+296,565,1721,normal,
+297,572,1077,normal,
+298,576,928,normal,
+299,579,1466,normal,
+300,579,1712,normal,
+301,582,597,normal,
+302,582,1112,sprite,
+303,586,1093,normal,
+304,586,1282,normal,
+305,587,1176,normal,
+306,588,948,normal,
+307,590,1096,normal,
+308,590,1368,normal,
+309,591,930,normal,
+310,594,1560,normal,
+311,600,954,normal,
+312,601,958,normal,
+313,603,1040,normal,
+314,605,800,normal,
+315,605,980,normal,
+316,607,942,normal,
+317,607,954,sprite,
+318,608,954,normal,
+319,608,955,normal,
+320,613,1502,normal,
+321,614,479,normal,
+322,615,479,normal,
+323,615,975,normal,
+324,616,769,normal,
+325,617,962,normal,
+326,619,891,normal,
+327,620,580,normal,
+328,620,1602,sprite,Bluebell Bluffs
+329,620,1637,normal,Bluebell Bluffs
+330,621,362,normal,Ripe Retreat
+331,621,667,normal,
+332,622,1239,normal,
+333,626,383,normal,Ripe Retreat
+334,626,728,normal,
+335,626,1193,normal,Hungry Heights
+336,626,1503,normal,
+337,627,270,normal,
+338,628,1506,normal,
+339,629,372,normal,Ripe Retreat
+340,629,742,normal,
+341,635,763,normal,
+342,635,1628,normal,Bluebell Bluffs
+343,637,1236,normal,Hungry Heights
+344,637,1289,sprite,
+345,638,1238,normal,Hungry Heights
+346,639,731,normal,
+347,639,1673,normal,
+348,643,730,normal,
+349,643,783,normal,
+350,643,1407,normal,
+351,643,1409,sprite,
+352,645,1178,normal,Hungry Heights
+353,645,1399,normal,
+354,646,373,normal,Ripe Retreat
+355,646,382,normal,Ripe Retreat
+356,646,694,normal,
+357,648,1417,normal,
+358,650,369,sprite,Ripe Retreat
+359,650,372,normal,Ripe Retreat
+360,650,765,normal,Peely's Point
+361,650,1255,normal,
+362,651,374,normal,Ripe Retreat
+363,651,769,normal,Peely's Point
+364,654,385,normal,Ripe Retreat
+365,654,1602,normal,Bluebell Bluffs
+366,654,1629,normal,Bluebell Bluffs
+367,655,381,normal,Ripe Retreat
+368,655,1628,normal,Bluebell Bluffs
+369,656,376,normal,Ripe Retreat
+370,656,1194,normal,Hungry Heights
+371,656,1235,normal,Hungry Heights
+372,657,375,normal,Ripe Retreat
+373,657,1652,normal,Bluebell Bluffs
+374,657,1665,normal,Bluebell Bluffs
+375,658,740,normal,Peely's Point
+376,658,1738,normal,
+377,660,735,normal,Peely's Point
+378,660,937,normal,
+379,660,1590,normal,Bluebell Bluffs
+380,660,1601,normal,Bluebell Bluffs
+381,660,1737,sprite,
+382,661,1586,normal,Bluebell Bluffs
+383,661,1736,normal,
+384,662,1201,normal,Hungry Heights
+385,663,1591,normal,Bluebell Bluffs
+386,663,1595,normal,Bluebell Bluffs
+387,664,369,normal,Ripe Retreat
+388,664,1159,normal,Hungry Heights
+389,664,1594,normal,Bluebell Bluffs
+390,664,1607,normal,Bluebell Bluffs
+391,665,1142,normal,Hungry Heights
+392,665,1165,normal,Hungry Heights
+393,665,1264,normal,
+394,666,1178,normal,Hungry Heights
+395,666,1180,normal,Hungry Heights
+396,666,1201,normal,Hungry Heights
+397,666,1202,normal,Hungry Heights
+398,667,1588,normal,Bluebell Bluffs
+399,668,1180,normal,Hungry Heights
+400,668,1236,normal,Hungry Heights
+401,668,1661,normal,Bluebell Bluffs
+402,670,1163,sprite,Hungry Heights
+403,671,1163,normal,Hungry Heights
+404,671,1255,normal,Hungry Heights
+405,672,1163,normal,Hungry Heights
+406,672,1198,normal,Hungry Heights
+407,672,1454,normal,
+408,672,1569,normal,Bluebell Bluffs
+409,673,820,sprite,
+410,673,1592,normal,Bluebell Bluffs
+411,674,357,normal,Ripe Retreat
+412,674,369,normal,Ripe Retreat
+413,674,798,normal,Peely's Point
+414,674,1167,normal,Hungry Heights
+415,674,1200,normal,Hungry Heights
+416,674,1596,normal,Bluebell Bluffs
+417,675,272,normal,
+418,675,1211,normal,Hungry Heights
+419,677,379,normal,Ripe Retreat
+420,677,714,normal,Peely's Point
+421,677,1147,normal,Hungry Heights
+422,677,1169,normal,Hungry Heights
+423,678,393,normal,Ripe Retreat
+424,679,793,normal,Peely's Point
+425,680,377,normal,Ripe Retreat
+426,680,394,normal,Ripe Retreat
+427,680,598,normal,
+428,681,808,normal,Peely's Point
+429,681,813,normal,Peely's Point
+430,682,778,normal,Peely's Point
+431,682,1140,normal,Hungry Heights
+432,682,1445,normal,
+433,684,1613,normal,Bluebell Bluffs
+434,684,1765,normal,
+435,685,1209,normal,Hungry Heights
+436,685,1454,normal,
+437,686,752,normal,Peely's Point
+438,687,1429,normal,
+439,688,1190,normal,Hungry Heights
+440,689,1209,normal,Hungry Heights
+441,689,1611,normal,Bluebell Bluffs
+442,690,1190,normal,Hungry Heights
+443,690,1193,normal,Hungry Heights
+444,690,1204,normal,Hungry Heights
+445,690,1223,normal,Hungry Heights
+446,690,1254,normal,Hungry Heights
+447,691,338,normal,Ripe Retreat
+448,691,1159,normal,Hungry Heights
+449,691,1184,normal,Hungry Heights
+450,691,1209,normal,Hungry Heights
+451,692,1159,normal,Hungry Heights
+452,692,1161,normal,Hungry Heights
+453,692,1208,normal,Hungry Heights
+454,693,1176,normal,Hungry Heights
+455,694,462,normal,
+456,695,578,normal,
+457,695,1184,normal,Hungry Heights
+458,695,1640,normal,Bluebell Bluffs
+459,696,674,raro,
+460,696,1218,normal,Hungry Heights
+461,696,1670,normal,Bluebell Bluffs
+462,697,360,normal,Ripe Retreat
+463,697,1193,normal,Hungry Heights
+464,697,1558,normal,Bluebell Bluffs
+465,697,1559,normal,Bluebell Bluffs
+466,698,844,normal,
+467,698,1187,normal,Hungry Heights
+468,699,815,normal,Peely's Point
+469,699,1170,normal,Hungry Heights
+470,699,1331,normal,
+471,701,1135,normal,Hungry Heights
+472,705,790,normal,Peely's Point
+473,705,1147,normal,Hungry Heights
+474,705,1167,normal,Hungry Heights
+475,706,711,normal,Peely's Point
+476,706,1642,normal,Bluebell Bluffs
+477,708,338,normal,Ripe Retreat
+478,708,530,sprite,
+479,710,539,normal,
+480,710,655,sprite,
+481,712,719,normal,Peely's Point
+482,712,819,normal,Peely's Point
+483,712,982,normal,
+484,712,1171,normal,Hungry Heights
+485,713,1170,normal,Hungry Heights
+486,713,1171,normal,Hungry Heights
+487,713,1198,normal,Hungry Heights
+488,714,1090,normal,
+489,715,621,normal,
+490,715,1508,normal,
+491,716,1202,normal,Hungry Heights
+492,716,1330,normal,
+493,717,781,normal,Peely's Point
+494,717,1204,normal,Hungry Heights
+495,717,1205,normal,Hungry Heights
+496,717,1337,normal,
+497,718,1154,normal,Hungry Heights
+498,718,1204,normal,Hungry Heights
+499,719,813,normal,Peely's Point
+500,719,1470,normal,
+501,720,805,normal,Peely's Point
+502,720,1467,normal,
+503,720,1641,normal,Bluebell Bluffs
+504,724,738,normal,Peely's Point
+505,724,1354,normal,
+506,725,1468,normal,
+507,727,820,normal,Peely's Point
+508,727,1197,normal,Hungry Heights
+509,727,1471,normal,
+510,727,1610,normal,Bluebell Bluffs
+511,727,1630,normal,Bluebell Bluffs
+512,728,533,normal,
+513,728,1586,normal,Bluebell Bluffs
+514,729,1192,normal,Hungry Heights
+515,729,1464,normal,
+516,732,1153,normal,Hungry Heights
+517,732,1169,normal,Hungry Heights
+518,733,1040,normal,
+519,733,1166,normal,Hungry Heights
+520,733,1222,normal,Hungry Heights
+521,734,1499,normal,
+522,736,1192,normal,Hungry Heights
+523,736,1238,normal,
+524,738,415,normal,
+525,739,1515,normal,
+526,740,1514,sprite,
+527,741,1514,normal,
+528,743,794,normal,Peely's Point
+529,744,1184,normal,Hungry Heights
+530,747,1706,normal,
+531,748,800,normal,Peely's Point
+532,748,903,normal,
+533,755,809,normal,Peely's Point
+534,757,1031,normal,
+535,762,281,normal,
+536,765,1404,normal,
+537,765,1407,normal,
+538,769,1518,normal,
+539,771,785,normal,Peely's Point
+540,780,631,normal,
+541,780,668,normal,
+542,780,852,normal,
+543,780,1052,normal,
+544,781,741,normal,Peely's Point
+545,783,1361,normal,
+546,784,593,normal,
+547,785,1253,normal,
+548,787,652,normal,
+549,788,355,normal,
+550,789,1154,normal,
+551,789,1161,normal,
+552,790,739,normal,Peely's Point
+553,791,1160,normal,
+554,791,1163,sprite,
+555,793,588,normal,
+556,793,952,normal,
+557,793,957,normal,
+558,793,967,normal,
+559,794,938,normal,
+560,795,716,normal,
+561,796,485,normal,
+562,796,718,normal,
+563,797,484,normal,
+564,797,942,normal,
+565,797,970,sprite,
+566,797,1158,normal,
+567,797,1171,normal,
+568,799,949,normal,
+569,799,953,normal,
+570,799,953,normal,
+571,800,384,normal,
+572,800,487,normal,
+573,800,1473,normal,
+574,802,322,normal,
+575,802,1402,normal,
+576,803,483,sprite,
+577,803,1410,normal,
+578,803,1626,normal,
+579,804,317,normal,
+580,804,1154,normal,
+581,804,1293,sprite,
+582,804,1530,normal,
+583,804,1621,normal,
+584,804,1630,normal,
+585,805,1142,normal,
+586,806,1155,normal,
+587,806,1625,sprite,
+588,807,1155,normal,
+589,808,1534,normal,
+590,809,1348,normal,
+591,810,784,sprite,
+592,810,790,normal,
+593,812,248,normal,
+594,812,256,normal,
+595,814,349,normal,
+596,814,1470,normal,
+597,814,1591,normal,
+598,815,468,normal,
+599,815,489,normal,
+600,815,508,normal,
+601,817,708,normal,
+602,817,1366,normal,
+603,824,656,normal,
+604,824,1077,normal,
+605,825,1658,normal,
+606,828,1437,normal,
+607,828,1448,normal,
+608,829,1442,normal,
+609,830,503,normal,
+610,830,1440,normal,
+611,831,449,normal,
+612,831,1446,normal,
+613,832,323,normal,
+614,832,1011,normal,
+615,834,1344,normal,
+616,834,1443,normal,
+617,834,1667,normal,
+618,835,363,normal,
+619,836,468,normal,
+620,838,731,normal,
+621,838,1436,normal,
+622,838,1442,normal,
+623,838,1575,normal,
+624,839,362,normal,
+625,840,1014,normal,
+626,841,1448,normal,
+627,843,458,normal,
+628,844,1445,normal,
+629,845,1134,normal,
+630,847,475,normal,
+631,847,722,normal,
+632,849,267,normal,
+633,852,408,normal,
+634,852,1241,normal,
+635,852,1316,normal,
+636,852,1454,sprite,
+637,853,247,normal,
+638,854,1456,normal,
+639,855,1577,normal,
+640,856,348,normal,
+641,857,298,normal,
+642,858,1076,normal,
+643,866,1054,sprite,
+644,867,1057,normal,
+645,870,913,normal,
+646,870,1143,normal,
+647,871,790,normal,
+648,873,1646,normal,
+649,877,935,normal,
+650,879,1578,normal,
+651,880,1349,normal,
+652,884,404,normal,
+653,885,773,normal,
+654,885,1511,normal,
+655,889,656,normal,
+656,892,553,normal,
+657,892,1081,normal,
+658,893,1348,normal,
+659,895,1342,normal,
+660,897,284,normal,
+661,898,321,normal,
+662,898,666,sprite,
+663,899,1202,normal,
+664,900,1094,normal,
+665,900,1219,sprite,
+666,904,248,normal,Signal Summit
+667,904,999,normal,
+668,904,1239,normal,
+669,905,519,normal,
+670,905,538,normal,
+671,905,1242,normal,
+672,908,849,normal,
+673,909,1242,normal,
+674,911,1231,normal,
+675,912,455,normal,
+676,912,1239,normal,
+677,912,1525,normal,
+678,914,1454,normal,
+679,915,1525,normal,
+680,916,310,normal,
+681,920,998,normal,
+682,922,468,normal,
+683,924,803,normal,
+684,924,811,normal,
+685,924,1623,normal,
+686,925,628,normal,
+687,926,1453,normal,
+688,927,303,normal,Signal Summit
+689,927,306,sprite,Signal Summit
+690,927,1375,normal,
+691,930,189,normal,Signal Summit
+692,930,230,normal,Signal Summit
+693,930,232,normal,Signal Summit
+694,930,308,normal,Signal Summit
+695,930,460,normal,
+696,931,460,sprite,
+697,936,233,normal,Signal Summit
+698,936,915,normal,
+699,938,846,normal,
+700,938,1635,normal,
+701,942,1348,normal,
+702,943,249,normal,Signal Summit
+703,943,263,normal,Signal Summit
+704,943,819,normal,
+705,944,837,sprite,
+706,948,418,normal,
+707,948,1414,normal,
+708,949,237,normal,Signal Summit
+709,950,1039,normal,
+710,951,394,normal,
+711,951,1328,normal,
+712,952,1017,normal,
+713,953,605,normal,
+714,954,196,normal,Signal Summit
+715,954,1482,normal,
+716,955,222,normal,Signal Summit
+717,955,229,normal,Signal Summit
+718,956,219,normal,Signal Summit
+719,957,1618,normal,
+720,959,191,normal,Signal Summit
+721,959,546,normal,
+722,960,601,normal,
+723,960,1542,normal,
+724,961,192,normal,Signal Summit
+725,961,233,normal,Signal Summit
+726,962,539,normal,
+727,963,222,normal,Signal Summit
+728,963,1202,normal,
+729,965,1409,normal,
+730,967,916,normal,
+731,967,988,normal,
+732,967,1404,normal,
+733,967,1406,sprite,
+734,971,996,normal,
+735,972,159,normal,
+736,972,212,normal,Signal Summit
+737,972,1605,normal,
+738,973,161,sprite,
+739,973,1121,normal,
+740,974,158,normal,
+741,976,696,normal,
+742,976,1070,normal,
+743,978,815,normal,
+744,978,1066,normal,
+745,979,1062,sprite,
+746,980,159,normal,
+747,980,241,normal,Signal Summit
+748,980,825,normal,
+749,980,997,normal,
+750,983,1071,normal,
+751,983,1071,normal,
+752,983,1074,normal,
+753,983,1075,normal,
+754,984,826,normal,
+755,984,1061,normal,
+756,987,1362,normal,
+757,992,567,normal,Weeping Waters
+758,996,1574,normal,
+759,998,1135,normal,
+760,999,263,normal,Signal Summit
+761,1000,760,normal,
+762,1000,1575,normal,
+763,1001,1571,normal,
+764,1002,1587,normal,
+765,1003,1578,sprite,
+766,1003,1580,normal,
+767,1004,1582,normal,
+768,1006,255,normal,Signal Summit
+769,1006,262,normal,Signal Summit
+770,1007,535,normal,Weeping Waters
+771,1008,1001,normal,
+772,1009,1579,normal,
+773,1010,704,normal,
+774,1012,1575,normal,
+775,1013,256,normal,Signal Summit
+776,1013,282,normal,Signal Summit
+777,1014,1427,normal,
+778,1015,584,normal,Weeping Waters
+779,1016,354,normal,
+780,1016,1014,normal,
+781,1017,548,normal,Weeping Waters
+782,1021,197,normal,Signal Summit
+783,1021,528,normal,Weeping Waters
+784,1021,1581,normal,
+785,1022,384,normal,
+786,1023,467,normal,
+787,1023,1121,normal,
+788,1023,1527,normal,
+789,1024,446,normal,
+790,1025,529,normal,Weeping Waters
+791,1025,681,normal,
+792,1026,588,normal,Weeping Waters
+793,1026,1225,normal,
+794,1026,1510,normal,
+795,1027,570,normal,Weeping Waters
+796,1028,506,normal,Weeping Waters
+797,1028,534,normal,Weeping Waters
+798,1028,1284,normal,
+799,1029,492,normal,Weeping Waters
+800,1029,1120,normal,
+801,1030,559,normal,Weeping Waters
+802,1031,1031,normal,
+803,1034,368,normal,
+804,1034,552,normal,Weeping Waters
+805,1035,563,sprite,Weeping Waters
+806,1035,750,raro,Crackshot's Cabin
+807,1035,762,normal,Crackshot's Cabin
+808,1036,594,normal,Weeping Waters
+809,1037,494,normal,Weeping Waters
+810,1038,533,normal,Weeping Waters
+811,1039,976,sprite,
+812,1040,583,normal,Weeping Waters
+813,1040,751,normal,Crackshot's Cabin
+814,1042,493,normal,Weeping Waters
+815,1042,1059,normal,
+816,1044,594,normal,Weeping Waters
+817,1045,421,normal,
+818,1045,574,normal,Weeping Waters
+819,1046,1008,normal,
+820,1047,289,normal,
+821,1047,363,sprite,
+822,1047,582,normal,Weeping Waters
+823,1048,575,normal,Weeping Waters
+824,1048,581,normal,Weeping Waters
+825,1048,589,normal,Weeping Waters
+826,1048,607,normal,Weeping Waters
+827,1049,226,normal,
+828,1049,1000,normal,
+829,1051,508,normal,Weeping Waters
+830,1052,553,normal,Weeping Waters
+831,1053,994,normal,
+832,1054,221,normal,
+833,1054,493,normal,Weeping Waters
+834,1054,1433,normal,
+835,1056,1342,normal,Pitcher's Pit
+836,1058,345,normal,
+837,1058,526,normal,Weeping Waters
+838,1058,533,normal,Weeping Waters
+839,1058,572,normal,Weeping Waters
+840,1059,262,normal,
+841,1059,494,normal,Weeping Waters
+842,1060,594,normal,Weeping Waters
+843,1060,734,normal,Crackshot's Cabin
+844,1060,906,normal,
+845,1060,1004,normal,
+846,1060,1329,normal,Pitcher's Pit
+847,1062,506,normal,Weeping Waters
+848,1062,1131,normal,
+849,1062,1342,normal,Pitcher's Pit
+850,1063,1342,normal,Pitcher's Pit
+851,1064,431,normal,
+852,1065,573,normal,Weeping Waters
+853,1065,712,normal,Crackshot's Cabin
+854,1066,1337,normal,Pitcher's Pit
+855,1067,1074,normal,
+856,1068,260,normal,
+857,1068,467,normal,
+858,1068,506,normal,Weeping Waters
+859,1069,499,normal,Weeping Waters
+860,1072,813,normal,
+861,1073,721,raro,Crackshot's Cabin
+862,1073,728,normal,Crackshot's Cabin
+863,1074,385,normal,
+864,1074,763,normal,Crackshot's Cabin
+865,1075,554,normal,Weeping Waters
+866,1075,720,normal,Crackshot's Cabin
+867,1075,759,normal,Crackshot's Cabin
+868,1075,1178,normal,
+869,1077,728,normal,Crackshot's Cabin
+870,1077,813,normal,
+871,1078,722,normal,Crackshot's Cabin
+872,1078,1273,normal,Pitcher's Pit
+873,1079,952,normal,
+874,1080,1460,normal,
+875,1082,583,normal,Weeping Waters
+876,1082,719,normal,Crackshot's Cabin
+877,1083,1091,normal,
+878,1084,719,normal,Crackshot's Cabin
+879,1085,1052,normal,
+880,1087,626,normal,
+881,1089,449,normal,
+882,1089,727,normal,Crackshot's Cabin
+883,1090,997,normal,
+884,1090,1095,normal,
+885,1091,1088,normal,
+886,1091,1344,normal,Pitcher's Pit
+887,1091,1345,normal,Pitcher's Pit
+888,1091,1359,normal,Pitcher's Pit
+889,1091,1360,normal,Pitcher's Pit
+890,1092,1125,normal,
+891,1093,1347,normal,Pitcher's Pit
+892,1093,1360,normal,Pitcher's Pit
+893,1094,1349,normal,Pitcher's Pit
+894,1096,1336,normal,Pitcher's Pit
+895,1098,1410,normal,
+896,1099,704,sprite,Crackshot's Cabin
+897,1099,1303,normal,Pitcher's Pit
+898,1100,466,normal,
+899,1102,721,normal,Crackshot's Cabin
+900,1102,983,normal,Rifted Relics
+901,1102,1279,normal,Pitcher's Pit
+902,1105,1344,sprite,Pitcher's Pit
+903,1106,592,normal,
+904,1107,596,normal,
+905,1107,944,normal,Rifted Relics
+906,1108,776,normal,Crackshot's Cabin
+907,1110,506,normal,Weeping Waters
+908,1111,1039,normal,
+909,1111,1258,sprite,Pitcher's Pit
+910,1112,1375,normal,Pitcher's Pit
+911,1115,545,normal,Weeping Waters
+912,1115,551,normal,Weeping Waters
+913,1115,957,normal,Rifted Relics
+914,1115,1005,normal,Rifted Relics
+915,1115,1127,normal,
+916,1116,520,normal,Weeping Waters
+917,1116,1141,normal,
+918,1116,1362,normal,Pitcher's Pit
+919,1120,1264,normal,Pitcher's Pit
+920,1120,1532,normal,
+921,1121,1365,normal,Pitcher's Pit
+922,1121,1368,normal,Pitcher's Pit
+923,1121,1370,normal,Pitcher's Pit
+924,1122,1136,sprite,
+925,1122,1363,normal,Pitcher's Pit
+926,1122,1377,normal,Pitcher's Pit
+927,1123,1369,normal,Pitcher's Pit
+928,1124,513,normal,
+929,1124,911,normal,Rifted Relics
+930,1125,904,normal,Rifted Relics
+931,1125,1022,normal,Rifted Relics
+932,1127,663,normal,Crackshot's Cabin
+933,1127,917,normal,Rifted Relics
+934,1128,922,normal,Rifted Relics
+935,1128,1133,normal,
+936,1128,1349,normal,Pitcher's Pit
+937,1128,1537,normal,
+938,1130,483,normal,
+939,1130,966,normal,Rifted Relics
+940,1132,234,normal,
+941,1133,598,normal,
+942,1133,1535,normal,
+943,1134,1316,normal,Pitcher's Pit
+944,1135,929,normal,Rifted Relics
+945,1135,965,normal,Rifted Relics
+946,1136,860,normal,
+947,1136,952,normal,Rifted Relics
+948,1136,1323,normal,Pitcher's Pit
+949,1137,966,normal,Rifted Relics
+950,1138,211,normal,
+951,1138,958,normal,Rifted Relics
+952,1139,954,normal,Rifted Relics
+953,1141,777,normal,Crackshot's Cabin
+954,1141,946,normal,Rifted Relics
+955,1141,957,raro,Rifted Relics
+956,1141,1327,normal,Pitcher's Pit
+957,1142,583,normal,
+958,1142,1545,normal,
+959,1143,1326,normal,Pitcher's Pit
+960,1143,1532,normal,
+961,1144,984,normal,Rifted Relics
+962,1144,1541,sprite,
+963,1145,765,normal,Crackshot's Cabin
+964,1146,765,normal,Crackshot's Cabin
+965,1147,542,normal,
+966,1147,633,normal,
+967,1147,1330,normal,Pitcher's Pit
+968,1148,931,normal,Rifted Relics
+969,1149,931,normal,Rifted Relics
+970,1150,502,normal,
+971,1155,753,normal,Crackshot's Cabin
+972,1155,985,normal,Rifted Relics
+973,1156,689,normal,Crackshot's Cabin
+974,1157,947,normal,Rifted Relics
+975,1160,361,normal,
+976,1160,835,normal,
+977,1160,966,normal,Rifted Relics
+978,1161,276,normal,
+979,1161,282,normal,
+980,1161,365,normal,
+981,1161,886,normal,Rifted Relics
+982,1162,222,sprite,
+983,1162,369,normal,
+984,1162,413,normal,
+985,1162,966,normal,Rifted Relics
+986,1163,833,normal,
+987,1163,1367,normal,Pitcher's Pit
+988,1164,964,normal,Rifted Relics
+989,1165,848,normal,
+990,1167,891,normal,Rifted Relics
+991,1167,944,normal,Rifted Relics
+992,1167,949,normal,Rifted Relics
+993,1168,356,normal,
+994,1168,868,normal,
+995,1168,931,normal,Rifted Relics
+996,1168,932,sprite,Rifted Relics
+997,1171,831,normal,
+998,1171,910,normal,Rifted Relics
+999,1171,958,normal,Rifted Relics
+1000,1171,1095,normal,
+1001,1172,1042,normal,
+1002,1173,206,normal,
+1003,1173,303,normal,
+1004,1173,830,normal,
+1005,1173,948,normal,Rifted Relics
+1006,1175,997,normal,Rifted Relics
+1007,1176,455,sprite,
+1008,1176,457,normal,
+1009,1176,959,normal,Rifted Relics
+1010,1177,789,sprite,
+1011,1177,1330,normal,Pitcher's Pit
+1012,1178,300,normal,
+1013,1180,1000,normal,Rifted Relics
+1014,1180,1165,normal,
+1015,1180,1214,normal,
+1016,1180,1337,normal,Pitcher's Pit
+1017,1181,982,normal,Rifted Relics
+1018,1186,1004,normal,Rifted Relics
+1019,1189,574,normal,
+1020,1189,1286,normal,
+1021,1190,720,normal,
+1022,1192,331,normal,
+1023,1198,485,normal,
+1024,1199,951,normal,Rifted Relics
+1025,1201,639,normal,
+1026,1201,640,normal,
+1027,1201,730,normal,
+1028,1208,575,normal,
+1029,1212,563,normal,
+1030,1214,522,normal,
+1031,1214,941,normal,Rifted Relics
+1032,1215,959,normal,Rifted Relics
+1033,1218,478,normal,
+1034,1218,1094,normal,
+1035,1223,1169,normal,
+1036,1224,1101,normal,
+1037,1226,472,normal,
+1038,1227,522,normal,
+1039,1228,1361,normal,
+1040,1230,519,normal,
+1041,1231,1361,normal,
+1042,1236,1378,normal,
+1043,1238,1328,normal,
+1044,1242,952,normal,
+1045,1253,846,normal,
+1046,1253,922,normal,
+1047,1253,1309,normal,
+1048,1254,366,normal,
+1049,1255,705,normal,
+1050,1255,711,normal,
+1051,1256,371,normal,
+1052,1257,907,normal,
+1053,1257,1081,normal,
+1054,1262,1406,normal,
+1055,1268,675,normal,
+1056,1269,769,normal,
+1057,1270,1064,normal,
+1058,1272,812,normal,
+1059,1272,994,sprite,
+1060,1274,1010,normal,
+1061,1275,1420,normal,
+1062,1276,1419,sprite,
+1063,1279,476,normal,Slurp Station
+1064,1279,488,normal,Slurp Station
+1065,1279,1008,normal,
+1066,1280,994,normal,
+1067,1280,1088,normal,
+1068,1282,483,normal,Slurp Station
+1069,1282,493,sprite,Slurp Station
+1070,1283,488,normal,Slurp Station
+1071,1283,498,normal,Slurp Station
+1072,1286,476,normal,Slurp Station
+1073,1288,1264,sprite,
+1074,1291,530,normal,Slurp Station
+1075,1292,491,normal,Slurp Station
+1076,1292,532,normal,Slurp Station
+1077,1292,621,normal,
+1078,1293,670,normal,
+1079,1294,677,normal,
+1080,1295,495,normal,Slurp Station
+1081,1295,508,normal,Slurp Station
+1082,1296,509,normal,Slurp Station
+1083,1296,629,normal,
+1084,1297,653,normal,
+1085,1297,678,normal,
+1086,1298,679,normal,
+1087,1298,684,normal,
+1088,1298,700,sprite,
+1089,1298,710,normal,
+1090,1298,712,normal,
+1091,1298,728,normal,
+1092,1298,1403,normal,
+1093,1299,680,normal,
+1094,1300,496,normal,Slurp Station
+1095,1300,531,normal,Slurp Station
+1096,1301,680,normal,
+1097,1301,681,normal,
+1098,1302,934,normal,
+1099,1303,677,normal,
+1100,1304,387,normal,
+1101,1304,395,normal,
+1102,1304,1392,normal,
+1103,1308,1135,normal,
+1104,1309,1328,normal,
+1105,1310,438,normal,Slurp Station
+1106,1310,501,normal,Slurp Station
+1107,1311,381,sprite,
+1108,1311,1136,normal,
+1109,1312,1135,sprite,
+1110,1312,1142,normal,
+1111,1313,938,normal,
+1112,1314,404,normal,
+1113,1315,520,normal,Slurp Station
+1114,1315,948,normal,
+1115,1323,470,normal,Slurp Station
+1116,1329,498,normal,Slurp Station
+1117,1333,488,normal,Slurp Station
+1118,1338,499,normal,Slurp Station
+1119,1339,1281,normal,Burdies
+1120,1340,521,normal,Slurp Station
+1121,1342,509,normal,Slurp Station
+1122,1342,794,normal,
+1123,1347,495,normal,Slurp Station
+1124,1348,464,normal,Slurp Station
+1125,1348,486,normal,Slurp Station
+1126,1348,499,normal,Slurp Station
+1127,1349,505,normal,Slurp Station
+1128,1350,765,normal,
+1129,1350,1254,normal,Burdies
+1130,1351,1485,normal,
+1131,1352,785,sprite,
+1132,1352,1504,normal,
+1133,1354,1212,normal,Burdies
+1134,1355,786,normal,
+1135,1355,1483,normal,
+1136,1356,359,normal,
+1137,1356,774,normal,
+1138,1357,366,normal,
+1139,1357,1216,normal,Burdies
+1140,1358,1243,normal,Burdies
+1141,1359,1447,normal,
+1142,1360,360,normal,
+1143,1361,491,normal,Slurp Station
+1144,1361,878,normal,
+1145,1362,692,normal,
+1146,1362,1218,normal,Burdies
+1147,1362,1328,normal,Burdies
+1148,1363,783,normal,
+1149,1364,795,normal,
+1150,1364,1271,normal,Burdies
+1151,1366,612,normal,
+1152,1366,1450,normal,
+1153,1367,763,normal,
+1154,1367,1442,normal,
+1155,1368,1285,normal,Burdies
+1156,1373,815,normal,
+1157,1374,703,normal,
+1158,1376,765,normal,
+1159,1377,1044,normal,
+1160,1377,1148,normal,
+1161,1377,1255,normal,Burdies
+1162,1378,932,sprite,
+1163,1379,943,normal,
+1164,1381,1237,normal,Burdies
+1165,1384,1046,normal,
+1166,1384,1240,normal,Burdies
+1167,1386,1292,normal,Burdies
+1168,1388,1260,normal,Burdies
+1169,1389,1080,normal,
+1170,1390,1119,normal,
+1171,1390,1243,normal,Burdies
+1172,1390,1256,normal,Burdies
+1173,1391,1238,normal,Burdies
+1174,1392,1130,sprite,
+1175,1392,1244,normal,Burdies
+1176,1394,1049,normal,
+1177,1394,1132,normal,
+1178,1395,1236,normal,Burdies
+1179,1395,1250,sprite,Burdies
+1180,1398,1260,normal,Burdies
+1181,1398,1262,normal,Burdies
+1182,1401,863,normal,
+1183,1402,595,normal,
+1184,1402,597,sprite,
+1185,1404,427,normal,
+1186,1404,1230,normal,Burdies
+1187,1405,1258,normal,Burdies
+1188,1410,1287,normal,Burdies
+1189,1411,1061,normal,
+1190,1411,1237,normal,Burdies
+1191,1412,794,normal,
+1192,1412,1245,normal,Burdies
+1193,1416,854,normal,
+1194,1419,645,normal,
+1195,1424,443,normal,
+1196,1424,1416,normal,
+1197,1425,1243,normal,Burdies
+1198,1432,804,normal,
+1199,1434,1232,normal,Burdies
+1200,1435,952,normal,Wallside Watch
+1201,1436,464,normal,
+1202,1436,1396,normal,
+1203,1438,702,normal,
+1204,1440,1150,normal,
+1205,1441,638,normal,
+1206,1441,801,normal,
+1207,1441,1163,normal,
+1208,1442,493,normal,
+1209,1444,955,normal,Wallside Watch
+1210,1447,856,normal,Wallside Watch
+1211,1447,1171,normal,
+1212,1450,806,normal,
+1213,1451,696,normal,
+1214,1451,720,normal,
+1215,1455,836,normal,
+1216,1457,730,normal,
+1217,1457,745,normal,
+1218,1458,711,normal,
+1219,1458,730,normal,
+1220,1458,940,normal,Wallside Watch
+1221,1459,963,normal,Wallside Watch
+1222,1460,693,normal,
+1223,1462,887,normal,Wallside Watch
+1224,1463,536,normal,
+1225,1463,694,normal,
+1226,1463,952,normal,Wallside Watch
+1227,1464,543,normal,
+1228,1464,704,normal,
+1229,1466,788,normal,
+1230,1468,876,normal,Wallside Watch
+1231,1468,954,normal,Wallside Watch
+1232,1471,667,normal,
+1233,1473,874,normal,Wallside Watch
+1234,1475,983,normal,Wallside Watch
+1235,1476,768,sprite,
+1236,1478,974,normal,Wallside Watch
+1237,1479,866,normal,Wallside Watch
+1238,1479,944,normal,Wallside Watch
+1239,1479,953,normal,Wallside Watch
+1240,1479,977,normal,Wallside Watch
+1241,1480,819,normal,
+1242,1480,983,normal,Wallside Watch
+1243,1481,721,normal,
+1244,1484,747,normal,
+1245,1484,899,normal,Wallside Watch
+1246,1484,1263,normal,
+1247,1485,952,normal,Wallside Watch
+1248,1485,956,normal,Wallside Watch
+1249,1486,850,normal,Wallside Watch
+1250,1488,801,normal,
+1251,1488,1002,normal,
+1252,1489,879,normal,Wallside Watch
+1253,1490,912,normal,Wallside Watch
+1254,1490,1060,normal,
+1255,1491,880,normal,Wallside Watch
+1256,1491,882,sprite,Wallside Watch
+1257,1491,899,normal,Wallside Watch
+1258,1493,789,normal,
+1259,1493,1003,sprite,
+1260,1493,1249,normal,
+1261,1494,877,normal,Wallside Watch
+1262,1495,890,normal,Wallside Watch
+1263,1496,853,normal,Wallside Watch
+1264,1497,941,normal,Wallside Watch
+1265,1498,641,normal,
+1266,1498,871,normal,Wallside Watch
+1267,1498,953,normal,Wallside Watch
+1268,1500,951,normal,Wallside Watch
+1269,1501,639,sprite,
+1270,1501,745,normal,
+1271,1501,949,normal,Wallside Watch
+1272,1501,956,normal,Wallside Watch
+1273,1502,892,normal,Wallside Watch
+1274,1503,866,normal,Wallside Watch
+1275,1503,985,normal,Wallside Watch
+1276,1504,1152,normal,
+1277,1505,755,normal,
+1278,1505,975,normal,Wallside Watch
+1279,1505,977,normal,Wallside Watch
+1280,1506,900,normal,Wallside Watch
+1281,1507,975,normal,Wallside Watch
+1282,1509,866,normal,Wallside Watch
+1283,1509,1117,normal,
+1284,1509,1187,normal,
+1285,1510,953,normal,Wallside Watch
+1286,1514,668,normal,
+1287,1514,736,normal,
+1288,1516,739,normal,
+1289,1516,894,normal,Wallside Watch
+1290,1520,974,normal,Wallside Watch
+1291,1523,951,normal,Wallside Watch
+1292,1523,965,normal,Wallside Watch
+1293,1525,754,normal,
+1294,1535,723,raro,
+1295,1545,742,normal,
+1296,1548,754,normal,
+1297,1548,755,normal,
+1298,1548,777,normal,
+1299,1549,853,normal,
+1300,1549,1012,normal,
+1301,1555,1032,normal,
+1302,1558,816,normal,
+1303,1562,905,normal,Wallside Watch
+1304,1562,955,normal,
+1305,1564,956,normal,
+1306,1570,934,normal,
+1307,1571,923,normal,
+1308,1571,925,normal,
+1309,1575,936,normal,
+1310,1578,934,sprite,

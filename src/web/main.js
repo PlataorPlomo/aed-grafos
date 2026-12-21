@@ -308,9 +308,18 @@ function renderRouteList() {
   `).join('');
 }
 
+function syncImageLayout(width, height) {
+  const box = imageBox(width, height);
+  elements.mapImage.style.left = `${box.offsetX}px`;
+  elements.mapImage.style.top = `${box.offsetY}px`;
+  elements.mapImage.style.width = `${box.renderWidth}px`;
+  elements.mapImage.style.height = `${box.renderHeight}px`;
+}
+
 function drawMap() {
   const rect = elements.stage.getBoundingClientRect();
   if (!rect.width || !rect.height) return;
+  syncImageLayout(rect.width, rect.height);
   const ratio = window.devicePixelRatio || 1;
   elements.canvas.width = Math.round(rect.width * ratio);
   elements.canvas.height = Math.round(rect.height * ratio);
@@ -380,7 +389,6 @@ function updateSourceSize() {
 function showLoadedImage() {
   state.imageLoaded = true;
   state.imageSize = { width: elements.mapImage.naturalWidth, height: elements.mapImage.naturalHeight };
-  elements.stage.style.setProperty('--map-aspect', `${elements.mapImage.naturalWidth} / ${elements.mapImage.naturalHeight}`);
   elements.mapImage.classList.add('visible');
   elements.mapFallback.classList.add('hidden');
   elements.mapMeta.textContent = `${elements.mapImage.naturalWidth} × ${elements.mapImage.naturalHeight} px · referencia 2048 × 2048`;
@@ -400,7 +408,6 @@ function loadDefaultImage() {
   elements.mapImage.onerror = () => {
     state.imageLoaded = false;
     state.imageSize = { ...state.source };
-    elements.stage.style.setProperty('--map-aspect', '1 / 1');
     elements.mapImage.classList.remove('visible');
     elements.mapFallback.classList.remove('hidden');
     elements.mapMeta.textContent = 'Mapa listo para cargar';

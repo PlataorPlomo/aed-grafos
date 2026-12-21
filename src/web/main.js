@@ -380,6 +380,7 @@ function updateSourceSize() {
 function showLoadedImage() {
   state.imageLoaded = true;
   state.imageSize = { width: elements.mapImage.naturalWidth, height: elements.mapImage.naturalHeight };
+  elements.stage.style.setProperty('--map-aspect', `${elements.mapImage.naturalWidth} / ${elements.mapImage.naturalHeight}`);
   elements.mapImage.classList.add('visible');
   elements.mapFallback.classList.add('hidden');
   elements.mapMeta.textContent = `${elements.mapImage.naturalWidth} × ${elements.mapImage.naturalHeight} px · referencia 2048 × 2048`;
@@ -399,6 +400,7 @@ function loadDefaultImage() {
   elements.mapImage.onerror = () => {
     state.imageLoaded = false;
     state.imageSize = { ...state.source };
+    elements.stage.style.setProperty('--map-aspect', '1 / 1');
     elements.mapImage.classList.remove('visible');
     elements.mapFallback.classList.remove('hidden');
     elements.mapMeta.textContent = 'Mapa listo para cargar';

@@ -107,10 +107,10 @@ input[type='number']:focus { border-color: var(--coral); background: rgba(255,25
 .label-one { left: 50%; top: 52%; transform: translate(-50%,-50%); }
 .label-two { left: 50%; top: calc(52% + 25px); transform: translateX(-50%); color: rgba(126,212,193,.68); font-size: 8px; }
 #route-canvas { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
-.start-marker { position: absolute; z-index: 4; width: 14px; height: 14px; transform: translate(-50%, -50%); pointer-events: none; }
+.start-marker { position: absolute; z-index: 4; width: 14px; height: 14px; transform: translate(-50%, -50%) scale(calc(1 / var(--zoom, 1))); transition: transform .18s ease; pointer-events: none; }
 .start-marker span { display: block; width: 14px; height: 14px; border: 2px solid var(--gold); border-radius: 50%; background: var(--ink-950); box-shadow: 0 0 0 5px rgba(245, 200, 107, .15), 0 0 18px rgba(245, 200, 107, .7); }
-.start-marker b { position: absolute; left: 19px; top: -5px; white-space: nowrap; color: var(--gold); font: 500 9px 'DM Mono', monospace; letter-spacing: .1em; }
-.map-crosshair { position: absolute; z-index: 3; width: 22px; height: 22px; opacity: .33; transform: translate(-50%,-50%); border: 1px dashed rgba(245,200,107,.7); border-radius: 50%; pointer-events: none; }
+.start-marker b { position: absolute; left: 19px; top: -3px; padding: 3px 6px; border-radius: 3px; background: rgba(7,24,33,.86); white-space: nowrap; color: var(--gold); font: 500 9px 'DM Mono', monospace; letter-spacing: .1em; }
+.map-crosshair { position: absolute; z-index: 3; width: 22px; height: 22px; opacity: .33; transform: translate(-50%,-50%) scale(calc(1 / var(--zoom, 1))); transition: transform .18s ease; border: 1px dashed rgba(245,200,107,.7); border-radius: 50%; pointer-events: none; }
 .map-stage.zoomed { cursor: grab; touch-action: none; user-select: none; }
 .map-stage.dragging { cursor: grabbing; }
 .map-stage.dragging .map-zoom-layer { transition: none; }

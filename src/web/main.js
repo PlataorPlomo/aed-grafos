@@ -150,6 +150,7 @@ const elements = {
   zoomLevel: document.querySelector('#zoom-level'),
   canvas: document.querySelector('#route-canvas'),
   marker: document.querySelector('#start-marker'),
+  markerLabel: document.querySelector('#start-marker b'),
   crosshair: document.querySelector('#map-crosshair'),
   run: document.querySelector('#run-algorithm'),
   saved: document.querySelector('#show-saved'),
@@ -364,7 +365,7 @@ function renderCurrentChest() {
 }
 
 function updateProgress() {
-  const visibleRoute = state.openedCount === 0 ? state.route : state.route.slice(state.openedCount + 1);
+  const visibleRoute = state.route.slice(state.openedCount);
   const total = Math.max(0, state.route.length - 1);
   elements.visited.textContent = formatNumber(state.openedCount);
   elements.routeLength.textContent = formatNumber(routeLength(visibleRoute));
@@ -390,7 +391,13 @@ function applyTransform() {
   state.pan.x = Math.max(-maxX, Math.min(maxX, state.pan.x));
   state.pan.y = Math.max(-maxY, Math.min(maxY, state.pan.y));
   elements.zoomLayer.style.transform = `translate(${state.pan.x}px, ${state.pan.y}px) scale(${state.zoom})`;
+  elements.zoomLayer.style.setProperty('--zoom', state.zoom);
   elements.stage.classList.toggle('zoomed', state.zoom > 1);
+}
+
+// Antes de abrir cofres es el inicio; después, el último cofre abierto.
+function currentLocation() {
+  return state.openedCount > 0 ? state.route[state.openedCount] : state.start;
 }
 
 function setZoom(value) {
@@ -427,7 +434,7 @@ function drawMap() {
   context.clearRect(0, 0, rect.width, rect.height);
 
   const toCanvas = (point) => projectPoint(point, rect.width, rect.height);
-  const visibleRoute = state.openedCount === 0 ? state.route : state.route.slice(state.openedCount + 1);
+  const visibleRoute = state.route.slice(state.openedCount);
   const routePoints = visibleRoute.map(toCanvas);
 
   if (routePoints.length > 1) {
@@ -435,7 +442,7 @@ function drawMap() {
     context.moveTo(routePoints[0].x, routePoints[0].y);
     routePoints.slice(1).forEach((point) => context.lineTo(point.x, point.y));
     context.strokeStyle = '#ef6c54';
-    context.lineWidth = 2.2;
+    context.lineWidth = 2.2 / state.zoom;
     context.lineJoin = 'round';
     context.lineCap = 'round';
     context.shadowColor = 'rgba(239, 108, 84, .45)';
@@ -452,16 +459,18 @@ function drawMap() {
     context.fillStyle = point.type === 'enterrado' ? '#f28c70' : point.type === 'raro' ? '#ffd166' : point.type === 'sprite' ? '#80e0d0' : 'rgba(255, 244, 214, .7)';
     context.fill();
   });
-  const startPosition = toCanvas(state.start);
+  const location = currentLocation();
+  const locationPosition = toCanvas(location);
   context.beginPath();
-  context.arc(startPosition.x, startPosition.y, 7, 0, Math.PI * 2);
+  context.arc(locationPosition.x, locationPosition.y, 7 / state.zoom, 0, Math.PI * 2);
   context.fillStyle = '#071821';
   context.fill();
-  context.lineWidth = 2;
+  context.lineWidth = 2 / state.zoom;
   context.strokeStyle = '#f5c86b';
   context.stroke();
 
-  const style = coordinateStyle(state.start);
+  elements.markerLabel.textContent = state.openedCount > 0 ? 'MI UBICACIÓN' : 'INICIO';
+  const style = coordinateStyle(location);
   elements.marker.style.left = style.left;
   elements.marker.style.top = style.top;
   elements.crosshair.style.left = style.left;

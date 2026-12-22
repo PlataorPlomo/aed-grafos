@@ -14,4 +14,4 @@ make transponer
 ./bin/transponer ruta.csv ruta_adaptada.csv ANCHO ALTO 2048 2048 datos/posiciones.csv
 ```
 
-La interfaz web recibe automáticamente `ANCHO` y `ALTO` de la imagen subida y permite descargar `ruta_adaptada.csv`.
+La interfaz web carga automáticamente `mapa_2048.png` y permite descargar `ruta_adaptada.csv` con la salida correspondiente a ese mapa.

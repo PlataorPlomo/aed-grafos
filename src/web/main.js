@@ -1,9 +1,9 @@
 import './styles.css';
 import positionsCsv from '../../datos/posiciones.csv?raw';
 import routeCsv from '../../ruta.csv?raw';
+import defaultMapUrl from '../../mapa_2048.png?url';
 
 const SOURCE_DEFAULT = { width: 2048, height: 2048 };
-const DEFAULT_MAP_URL = '/image.png';
 
 const state = {
   points: [],
@@ -12,7 +12,6 @@ const state = {
   start: { x: 864, y: 1150 },
   source: { ...SOURCE_DEFAULT },
   mode: 'saved',
-  imageUrl: '',
   imageLoaded: false,
   imageSize: { ...SOURCE_DEFAULT },
 };
@@ -67,11 +66,10 @@ ui.app.innerHTML = `
             </div>
             <span class="data-badge" id="data-status">Cargando</span>
           </div>
-          <label class="upload-box" for="map-upload">
-            <span class="upload-icon">＋</span>
-            <span><strong>Usar imagen del mapa</strong><small>PNG, JPG o WEBP</small></span>
-            <input id="map-upload" type="file" accept="image/png,image/jpeg,image/webp" />
-          </label>
+          <div class="map-source">
+            <span class="map-source-icon">◉</span>
+            <span><strong>Mapa del repositorio</strong><small>mapa_2048.png · 2048 × 2048 px</small></span>
+          </div>
           <div class="coordinate-grid scale-grid">
             <label>Ancho base <input id="source-width" type="number" min="1" step="1" value="2048" readonly /></label>
             <label>Alto base <input id="source-height" type="number" min="1" step="1" value="2048" readonly /></label>
@@ -138,7 +136,6 @@ const elements = {
   startY: document.querySelector('#start-y'),
   sourceWidth: document.querySelector('#source-width'),
   sourceHeight: document.querySelector('#source-height'),
-  upload: document.querySelector('#map-upload'),
   mapImage: document.querySelector('#map-image'),
   mapFallback: document.querySelector('#map-fallback'),
   stage: document.querySelector('#map-stage'),
@@ -420,14 +417,6 @@ function showLoadedImage() {
   drawMap();
 }
 
-function loadImage(file) {
-  if (!file) return;
-  if (state.imageUrl) URL.revokeObjectURL(state.imageUrl);
-  state.imageUrl = URL.createObjectURL(file);
-  elements.mapImage.onload = showLoadedImage;
-  elements.mapImage.src = state.imageUrl;
-}
-
 function loadDefaultImage() {
   elements.mapImage.onload = showLoadedImage;
   elements.mapImage.onerror = () => {
@@ -435,12 +424,14 @@ function loadDefaultImage() {
     state.imageSize = { ...state.source };
     elements.mapImage.classList.remove('visible');
     elements.mapFallback.classList.remove('hidden');
-    elements.mapMeta.textContent = 'Mapa listo para cargar';
+    elements.status.textContent = 'Error';
+    elements.status.classList.add('error-badge');
+    elements.mapMeta.textContent = 'No se pudo cargar mapa_2048.png';
     updateDownloadLabel();
     updateRouteSourceLabel();
     renderRouteList();
   };
-  elements.mapImage.src = DEFAULT_MAP_URL;
+  elements.mapImage.src = defaultMapUrl;
 }
 
 function csvField(value) {
@@ -490,7 +481,6 @@ async function loadData() {
 elements.run.addEventListener('click', () => setRoute('algorithm'));
 elements.saved.addEventListener('click', () => setRoute('saved'));
 elements.download.addEventListener('click', downloadAdaptedRoute);
-elements.upload.addEventListener('change', (event) => loadImage(event.target.files?.[0]));
 elements.sourceWidth.addEventListener('change', updateSourceSize);
 elements.sourceHeight.addEventListener('change', updateSourceSize);
 elements.startX.addEventListener('change', () => updateStart(elements.startX.value, state.start.y, true));
@@ -503,6 +493,5 @@ elements.stage.addEventListener('click', (event) => {
 });
 
 new ResizeObserver(drawMap).observe(elements.stage);
-window.addEventListener('beforeunload', () => state.imageUrl && URL.revokeObjectURL(state.imageUrl));
 loadDefaultImage();
 loadData();

@@ -14,6 +14,9 @@ const state = {
   mode: 'saved',
   imageLoaded: false,
   imageSize: { ...SOURCE_DEFAULT },
+  openedCount: 0,
+  openedIds: new Set(),
+  zoom: 1,
 };
 
 const ui = {
@@ -58,6 +61,18 @@ ui.app.innerHTML = `
           <button class="download-button" id="download-adapted" type="button">Generar salida de ruta</button>
         </section>
 
+        <section class="panel-section progress-section">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">02 · SIGUIENTE COFRE</p>
+              <h3 id="current-chest-title">Preparando la ruta</h3>
+            </div>
+            <span class="progress-count" id="progress-count">0 / 0</span>
+          </div>
+          <div class="current-chest-card" id="current-chest-card"><span class="loading-state">Cargando información…</span></div>
+          <button class="opened-button" id="mark-opened" type="button" disabled>ABIERTO</button>
+        </section>
+
         <section class="legend-section">
           <div class="legend-row"><span class="legend-dot normal"></span><span>Normal</span><span class="legend-dot buried"></span><span>Enterrado</span></div>
           <div class="legend-row"><span class="legend-dot rare"></span><span>Raro</span><span class="legend-dot sprite"></span><span>Sprite</span></div>
@@ -75,16 +90,24 @@ ui.app.innerHTML = `
 
         <div class="map-card">
           <div class="map-stage" id="map-stage">
-            <div class="map-fallback" id="map-fallback">
-              <div class="fallback-orbit orbit-one"></div><div class="fallback-orbit orbit-two"></div>
-              <div class="fallback-land land-one"></div><div class="fallback-land land-two"></div><div class="fallback-land land-three"></div>
-              <span class="fallback-label label-one">SUBE UNA IMAGEN DEL MAPA</span>
-              <span class="fallback-label label-two">COORDENADAS LISTAS</span>
+            <div class="map-zoom-layer" id="map-zoom-layer">
+              <div class="map-fallback" id="map-fallback">
+                <div class="fallback-orbit orbit-one"></div><div class="fallback-orbit orbit-two"></div>
+                <div class="fallback-land land-one"></div><div class="fallback-land land-two"></div><div class="fallback-land land-three"></div>
+                <span class="fallback-label label-one">MAPA NO DISPONIBLE</span>
+                <span class="fallback-label label-two">MAPA 2048 × 2048</span>
+              </div>
+              <img id="map-image" alt="Mapa utilizado para visualizar la ruta" />
+              <canvas id="route-canvas"></canvas>
+              <div class="start-marker" id="start-marker"><span></span><b>INICIO</b></div>
+              <div class="map-crosshair" id="map-crosshair"></div>
             </div>
-            <img id="map-image" alt="Mapa utilizado para visualizar la ruta" />
-            <canvas id="route-canvas"></canvas>
-            <div class="start-marker" id="start-marker"><span></span><b>INICIO</b></div>
-            <div class="map-crosshair" id="map-crosshair"></div>
+            <div class="zoom-controls" id="zoom-controls" aria-label="Controles de zoom">
+              <button id="zoom-out" type="button" aria-label="Alejar mapa">−</button>
+              <span id="zoom-level">100%</span>
+              <button id="zoom-in" type="button" aria-label="Acercar mapa">+</button>
+              <button id="zoom-reset" type="button" aria-label="Restablecer zoom">1:1</button>
+            </div>
           </div>
           <div class="map-footer">
             <div class="map-instruction"><span class="crosshair-icon">⌖</span> Haz clic en cualquier punto del mapa para mover el inicio</div>
@@ -118,13 +141,22 @@ const elements = {
   mapImage: document.querySelector('#map-image'),
   mapFallback: document.querySelector('#map-fallback'),
   stage: document.querySelector('#map-stage'),
+  zoomLayer: document.querySelector('#map-zoom-layer'),
+  zoomControls: document.querySelector('#zoom-controls'),
+  zoomOut: document.querySelector('#zoom-out'),
+  zoomIn: document.querySelector('#zoom-in'),
+  zoomReset: document.querySelector('#zoom-reset'),
+  zoomLevel: document.querySelector('#zoom-level'),
   canvas: document.querySelector('#route-canvas'),
   marker: document.querySelector('#start-marker'),
   crosshair: document.querySelector('#map-crosshair'),
   run: document.querySelector('#run-algorithm'),
   saved: document.querySelector('#show-saved'),
   download: document.querySelector('#download-adapted'),
-  status: document.querySelector('#data-status'),
+  currentChestTitle: document.querySelector('#current-chest-title'),
+  currentChestCard: document.querySelector('#current-chest-card'),
+  progressCount: document.querySelector('#progress-count'),
+  markOpened: document.querySelector('#mark-opened'),
   mapMeta: document.querySelector('#map-meta'),
   routeTitle: document.querySelector('#route-title'),
   routeTag: document.querySelector('#route-tag'),
@@ -211,9 +243,11 @@ function adaptedPoint(point) {
 }
 
 function sourceCoordinates(clientX, clientY, rect) {
+  const localX = rect.width / 2 + (clientX - rect.left - rect.width / 2) / state.zoom;
+  const localY = rect.height / 2 + (clientY - rect.top - rect.height / 2) / state.zoom;
   const box = imageBox(rect.width, rect.height);
-  const x = ((clientX - rect.left - box.offsetX) / box.renderWidth) * state.source.width;
-  const y = ((clientY - rect.top - box.offsetY) / box.renderHeight) * state.source.height;
+  const x = ((localX - box.offsetX) / box.renderWidth) * state.source.width;
+  const y = ((localY - box.offsetY) / box.renderHeight) * state.source.height;
   return {
     x: Math.max(0, Math.min(state.source.width, x)),
     y: Math.max(0, Math.min(state.source.height, y)),
@@ -276,19 +310,18 @@ function setRoute(mode) {
   state.mode = mode;
   const result = mode === 'algorithm' ? calculateRoute() : savedRouteData();
   state.route = result.route;
+  state.openedCount = 0;
+  state.openedIds.clear();
   elements.routeTitle.textContent = mode === 'algorithm' ? 'Ruta calculada' : 'Ruta guardada';
   elements.routeTag.textContent = mode === 'algorithm' ? 'PRIM + DFS' : 'RUTA CSV';
   updateRouteSourceLabel();
-  elements.visited.textContent = formatNumber(Math.max(0, result.route.length - 1));
-  elements.routeLength.textContent = formatNumber(result.routeLength);
   elements.treeTotal.textContent = result.treeTotal === null ? '—' : formatNumber(result.treeTotal);
-  elements.routeCount.textContent = `${Math.max(0, result.route.length - 1)} cofres`;
-  renderRouteList();
+  updateProgress();
   drawMap();
 }
 
 function renderRouteList() {
-  const visiblePoints = state.route.slice(1, 11);
+  const visiblePoints = state.route.slice(state.openedCount + 1, state.openedCount + 11);
   if (!visiblePoints.length) {
     elements.routeList.innerHTML = '<div class="empty-state">No hay puntos para mostrar.</div>';
     return;
@@ -304,6 +337,54 @@ function renderRouteList() {
       </div>
     `;
   }).join('');
+}
+
+function routeLength(route) {
+  return route.slice(0, -1).reduce((total, point, index) => total + distance(point, route[index + 1]), 0);
+}
+
+function renderCurrentChest() {
+  const total = Math.max(0, state.route.length - 1);
+  const current = state.route[state.openedCount + 1];
+  elements.progressCount.textContent = `${Math.min(state.openedCount, total)} / ${total}`;
+  if (!current) {
+    elements.currentChestTitle.textContent = 'Ruta completada';
+    elements.currentChestCard.innerHTML = '<strong class="completed-message">Todos los cofres están abiertos.</strong>';
+    elements.markOpened.disabled = true;
+    return;
+  }
+  const projected = adaptedPoint(current);
+  elements.currentChestTitle.textContent = `Cofre ${current.id}`;
+  elements.currentChestCard.innerHTML = `
+    <div class="current-chest-primary"><span class="route-item-dot ${current.type}"></span><strong>${current.zone || 'Zona sin nombre'}</strong></div>
+    <div class="current-chest-details"><span>ORDEN ${state.openedCount + 1}</span><span>X ${projected.x}</span><span>Y ${projected.y}</span></div>
+  `;
+  elements.markOpened.disabled = false;
+}
+
+function updateProgress() {
+  const visibleRoute = state.openedCount === 0 ? state.route : state.route.slice(state.openedCount + 1);
+  const total = Math.max(0, state.route.length - 1);
+  elements.visited.textContent = formatNumber(state.openedCount);
+  elements.routeLength.textContent = formatNumber(routeLength(visibleRoute));
+  elements.routeCount.textContent = `${Math.max(0, total - state.openedCount)} cofres`;
+  renderCurrentChest();
+  renderRouteList();
+}
+
+function markCurrentChestOpened() {
+  const current = state.route[state.openedCount + 1];
+  if (!current) return;
+  state.openedIds.add(current.id);
+  state.openedCount += 1;
+  updateProgress();
+  drawMap();
+}
+
+function setZoom(value) {
+  state.zoom = Math.max(1, Math.min(3, value));
+  elements.zoomLayer.style.transform = `scale(${state.zoom})`;
+  elements.zoomLevel.textContent = `${Math.round(state.zoom * 100)}%`;
 }
 
 function syncImageLayout(width, height) {
@@ -328,7 +409,8 @@ function drawMap() {
   context.clearRect(0, 0, rect.width, rect.height);
 
   const toCanvas = (point) => projectPoint(point, rect.width, rect.height);
-  const routePoints = state.route.map(toCanvas);
+  const visibleRoute = state.openedCount === 0 ? state.route : state.route.slice(state.openedCount + 1);
+  const routePoints = visibleRoute.map(toCanvas);
 
   if (routePoints.length > 1) {
     context.beginPath();
@@ -345,6 +427,7 @@ function drawMap() {
   }
 
   state.points.forEach((point) => {
+    if (state.openedIds.has(point.id)) return;
     const position = toCanvas(point);
     context.beginPath();
     context.arc(position.x, position.y, point.type === 'raro' ? 2.5 : 1.75, 0, Math.PI * 2);
@@ -395,8 +478,6 @@ function loadDefaultImage() {
     state.imageSize = { ...state.source };
     elements.mapImage.classList.remove('visible');
     elements.mapFallback.classList.remove('hidden');
-    elements.status.textContent = 'Error';
-    elements.status.classList.add('error-badge');
     elements.mapMeta.textContent = 'No se pudo cargar mapa_2048.png';
     updateDownloadLabel();
     updateRouteSourceLabel();
@@ -425,8 +506,6 @@ function downloadAdaptedRoute() {
 }
 
 function setLoadingError(message) {
-  elements.status.textContent = 'Error';
-  elements.status.classList.add('error-badge');
   elements.mapMeta.textContent = message;
   elements.routeList.innerHTML = `<div class="empty-state">${message}</div>`;
 }
@@ -435,7 +514,6 @@ async function loadData() {
   try {
     state.points = parseCsv(positionsCsv).map(([id, x, y, type, zone]) => ({ id: Number(id), x: Number(x), y: Number(y), type: type || 'normal', zone: zone || '' })).filter((point) => Number.isFinite(point.x) && Number.isFinite(point.y));
     state.savedRoute = parseCsv(routeCsv).map(([, id]) => Number(id)).filter(Number.isFinite);
-    elements.status.textContent = 'Listo';
     elements.mapMeta.textContent = state.imageLoaded
       ? `${state.points.length} cofres · salida transpuesta ${state.imageSize.width} × ${state.imageSize.height}`
       : `${state.points.length} cofres · ruta base 2048 × 2048`;
@@ -452,10 +530,14 @@ async function loadData() {
 elements.run.addEventListener('click', () => setRoute('algorithm'));
 elements.saved.addEventListener('click', () => setRoute('saved'));
 elements.download.addEventListener('click', downloadAdaptedRoute);
+elements.markOpened.addEventListener('click', markCurrentChestOpened);
+elements.zoomOut.addEventListener('click', () => setZoom(state.zoom - 0.25));
+elements.zoomIn.addEventListener('click', () => setZoom(state.zoom + 0.25));
+elements.zoomReset.addEventListener('click', () => setZoom(1));
 elements.startX.addEventListener('change', () => updateStart(elements.startX.value, state.start.y, true));
 elements.startY.addEventListener('change', () => updateStart(state.start.x, elements.startY.value, true));
 elements.stage.addEventListener('click', (event) => {
-  if (event.target === elements.marker) return;
+  if (event.target === elements.marker || (event.target instanceof Element && event.target.closest('.zoom-controls'))) return;
   const rect = elements.stage.getBoundingClientRect();
   const point = sourceCoordinates(event.clientX, event.clientY, rect);
   updateStart(point.x, point.y, true);

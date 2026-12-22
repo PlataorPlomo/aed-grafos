@@ -63,6 +63,15 @@ input[type='number']:focus { border-color: var(--coral); background: rgba(255,25
 .secondary-button:hover { background: rgba(255,255,255,.06); color: var(--paper); }
 .download-button { width: 100%; margin-top: 9px; padding: 10px 12px; border: 1px solid rgba(126, 212, 193, .25); border-radius: 5px; background: rgba(126, 212, 193, .05); color: var(--mint); font-size: 10px; font-weight: 700; transition: background .2s, border-color .2s; }
 .download-button:hover { border-color: rgba(126, 212, 193, .55); background: rgba(126, 212, 193, .12); }
+.progress-count { color: var(--coral-bright); font: 500 10px 'DM Mono', monospace; }
+.current-chest-card { min-height: 72px; padding: 13px; border: 1px solid rgba(245, 200, 107, .25); border-radius: 5px; background: rgba(245, 200, 107, .05); }
+.current-chest-primary { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.current-chest-primary strong { overflow: hidden; color: var(--paper); font-size: 12px; white-space: nowrap; text-overflow: ellipsis; }
+.current-chest-details { display: flex; gap: 10px; margin-top: 12px; color: var(--paper-dim); font: 9px 'DM Mono', monospace; }
+.opened-button { width: 100%; margin-top: 10px; padding: 14px; border: 0; border-radius: 5px; background: var(--gold); color: var(--ink-950); font-size: 12px; font-weight: 800; letter-spacing: .08em; transition: transform .2s, background .2s, opacity .2s; }
+.opened-button:hover:not(:disabled) { background: #ffda7f; transform: translateY(-1px); }
+.opened-button:disabled { cursor: not-allowed; opacity: .42; }
+.completed-message { color: var(--mint); font-size: 11px; }
 .data-badge { color: var(--mint); border: 1px solid rgba(126, 212, 193, .25); padding: 6px 7px; border-radius: 3px; }
 .error-badge { color: var(--danger); border-color: rgba(255, 157, 134, .35); }
 .helper-text { color: var(--paper-dim); font-size: 10px; line-height: 1.55; }
@@ -81,6 +90,7 @@ input[type='number']:focus { border-color: var(--coral); background: rgba(255,25
 .toolbar-meta { display: flex; align-items: center; gap: 10px; color: var(--paper-dim); font: 10px 'DM Mono', monospace; text-align: right; }
 .map-card { overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: #0a2930; box-shadow: 0 18px 55px rgba(0,0,0,.22); }
 .map-stage { position: relative; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; background: #0a3a48; cursor: crosshair; }
+.map-zoom-layer { position: absolute; inset: 0; transform-origin: center; transition: transform .18s ease; }
 .map-image { display: none; position: absolute; object-fit: fill; image-rendering: auto; background: #0a3a48; }
 .map-image.visible { display: block; }
 .map-fallback { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(circle at 58% 43%, rgba(34, 143, 145, .7), transparent 26%), radial-gradient(circle at 37% 67%, rgba(16, 100, 113, .8), transparent 33%), linear-gradient(135deg, #0b5766, #092e3b 56%, #071d2b); }
@@ -101,6 +111,10 @@ input[type='number']:focus { border-color: var(--coral); background: rgba(255,25
 .start-marker span { display: block; width: 14px; height: 14px; border: 2px solid var(--gold); border-radius: 50%; background: var(--ink-950); box-shadow: 0 0 0 5px rgba(245, 200, 107, .15), 0 0 18px rgba(245, 200, 107, .7); }
 .start-marker b { position: absolute; left: 19px; top: -5px; white-space: nowrap; color: var(--gold); font: 500 9px 'DM Mono', monospace; letter-spacing: .1em; }
 .map-crosshair { position: absolute; z-index: 3; width: 22px; height: 22px; opacity: .33; transform: translate(-50%,-50%); border: 1px dashed rgba(245,200,107,.7); border-radius: 50%; pointer-events: none; }
+.zoom-controls { position: absolute; z-index: 8; top: 14px; right: 14px; display: flex; align-items: center; gap: 4px; padding: 5px; border: 1px solid rgba(205,223,211,.2); border-radius: 6px; background: rgba(7,24,33,.86); box-shadow: 0 8px 20px rgba(0,0,0,.2); }
+.zoom-controls button { min-width: 28px; height: 28px; padding: 0 6px; border: 1px solid rgba(205,223,211,.16); border-radius: 4px; background: rgba(255,255,255,.06); color: var(--paper); font: 500 13px 'DM Mono', monospace; }
+.zoom-controls button:hover { border-color: var(--mint); color: var(--mint); }
+.zoom-controls span { min-width: 42px; color: var(--paper-muted); font: 9px 'DM Mono', monospace; text-align: center; }
 .map-footer { min-height: 43px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 15px; background: rgba(7,24,33,.92); }
 .map-instruction { color: var(--paper-dim); font-size: 10px; }
 .crosshair-icon { margin-right: 5px; color: var(--gold); font-size: 15px; }

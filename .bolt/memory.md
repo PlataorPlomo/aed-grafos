@@ -16,6 +16,7 @@
 - Outputs: route visualization (ordered visit sequence), point markers with adapted coordinates shown per chest, stats panel, and CSV export.
 - No map upload UI: the file selector was removed entirely; prioritize legibility with ~1k overlapping points.
 - Map rendering must preserve the full image: no cropping or distortion (fit within container, maintain aspect ratio, letterbox when aspect ratios differ).
+- Zoom: route path is re-rendered at internal canvas resolution proportional to zoom level rather than scaling a pre-rasterized bitmap, so lines stay sharp at high zoom and remain aligned with markers/map as a single layer.
 
 ## Decisions, constraints & rationale
 
@@ -37,3 +38,4 @@
 - Exported `ruta_adaptada.csv` column set inferred; confirm if more/fewer fields are needed.
 - Assumed aspect-ratio-preserving scaling (not stretching) when transposing coordinates; confirm whether the source tool stretches instead.
 - Since the map is now hard-coded, confirm behavior if `mapa_2048.png` is ever renamed or moved in the repo.
+- Zoom-scale redraw resolution factor not yet confirmed optimal (perf vs. sharpness at very high zoom).

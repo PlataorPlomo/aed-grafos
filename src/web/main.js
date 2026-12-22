@@ -385,6 +385,7 @@ function setZoom(value) {
   state.zoom = Math.max(1, Math.min(3, value));
   elements.zoomLayer.style.transform = `scale(${state.zoom})`;
   elements.zoomLevel.textContent = `${Math.round(state.zoom * 100)}%`;
+  drawMap();
 }
 
 function syncImageLayout(width, height) {
@@ -400,12 +401,13 @@ function drawMap() {
   if (!rect.width || !rect.height) return;
   syncImageLayout(rect.width, rect.height);
   const ratio = window.devicePixelRatio || 1;
-  elements.canvas.width = Math.round(rect.width * ratio);
-  elements.canvas.height = Math.round(rect.height * ratio);
+  const renderRatio = ratio * state.zoom;
+  elements.canvas.width = Math.round(rect.width * renderRatio);
+  elements.canvas.height = Math.round(rect.height * renderRatio);
   elements.canvas.style.width = `${rect.width}px`;
   elements.canvas.style.height = `${rect.height}px`;
   const context = elements.canvas.getContext('2d');
-  context.setTransform(ratio, 0, 0, ratio, 0, 0);
+  context.setTransform(renderRatio, 0, 0, renderRatio, 0, 0);
   context.clearRect(0, 0, rect.width, rect.height);
 
   const toCanvas = (point) => projectPoint(point, rect.width, rect.height);

@@ -58,25 +58,6 @@ ui.app.innerHTML = `
           <button class="download-button" id="download-adapted" type="button">Generar salida de ruta</button>
         </section>
 
-        <section class="panel-section">
-          <div class="section-heading compact">
-            <div>
-              <p class="eyebrow">02 · MAPA</p>
-              <h3>Imagen y escala</h3>
-            </div>
-            <span class="data-badge" id="data-status">Cargando</span>
-          </div>
-          <div class="map-source">
-            <span class="map-source-icon">◉</span>
-            <span><strong>Mapa del repositorio</strong><small>mapa_2048.png · 2048 × 2048 px</small></span>
-          </div>
-          <div class="coordinate-grid scale-grid">
-            <label>Ancho base <input id="source-width" type="number" min="1" step="1" value="2048" readonly /></label>
-            <label>Alto base <input id="source-height" type="number" min="1" step="1" value="2048" readonly /></label>
-          </div>
-          <p class="helper-text">La ruta parte de coordenadas 2048 × 2048. Al subir una imagen, se usan su ancho y alto reales para generar la salida adaptada.</p>
-        </section>
-
         <section class="legend-section">
           <div class="legend-row"><span class="legend-dot normal"></span><span>Normal</span><span class="legend-dot buried"></span><span>Enterrado</span></div>
           <div class="legend-row"><span class="legend-dot rare"></span><span>Raro</span><span class="legend-dot sprite"></span><span>Sprite</span></div>
@@ -134,8 +115,6 @@ ui.app.innerHTML = `
 const elements = {
   startX: document.querySelector('#start-x'),
   startY: document.querySelector('#start-y'),
-  sourceWidth: document.querySelector('#source-width'),
-  sourceHeight: document.querySelector('#source-height'),
   mapImage: document.querySelector('#map-image'),
   mapFallback: document.querySelector('#map-fallback'),
   stage: document.querySelector('#map-stage'),
@@ -397,14 +376,6 @@ function updateStart(nextX, nextY, recalculate = false) {
   else drawMap();
 }
 
-function updateSourceSize() {
-  state.source.width = Math.max(1, Number(elements.sourceWidth.value) || SOURCE_DEFAULT.width);
-  state.source.height = Math.max(1, Number(elements.sourceHeight.value) || SOURCE_DEFAULT.height);
-  if (!state.imageLoaded) state.imageSize = { ...state.source };
-  updateStart(state.start.x, state.start.y, false);
-  drawMap();
-}
-
 function showLoadedImage() {
   state.imageLoaded = true;
   state.imageSize = { width: elements.mapImage.naturalWidth, height: elements.mapImage.naturalHeight };
@@ -481,8 +452,6 @@ async function loadData() {
 elements.run.addEventListener('click', () => setRoute('algorithm'));
 elements.saved.addEventListener('click', () => setRoute('saved'));
 elements.download.addEventListener('click', downloadAdaptedRoute);
-elements.sourceWidth.addEventListener('change', updateSourceSize);
-elements.sourceHeight.addEventListener('change', updateSourceSize);
 elements.startX.addEventListener('change', () => updateStart(elements.startX.value, state.start.y, true));
 elements.startY.addEventListener('change', () => updateStart(state.start.x, elements.startY.value, true));
 elements.stage.addEventListener('click', (event) => {

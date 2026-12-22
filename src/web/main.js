@@ -17,6 +17,7 @@ const state = {
   openedCount: 0,
   openedIds: new Set(),
   zoom: 1,
+  pan: { x: 0, y: 0 },
 };
 
 const ui = {
@@ -243,8 +244,8 @@ function adaptedPoint(point) {
 }
 
 function sourceCoordinates(clientX, clientY, rect) {
-  const localX = rect.width / 2 + (clientX - rect.left - rect.width / 2) / state.zoom;
-  const localY = rect.height / 2 + (clientY - rect.top - rect.height / 2) / state.zoom;
+  const localX = rect.width / 2 + (clientX - rect.left - rect.width / 2 - state.pan.x) / state.zoom;
+  const localY = rect.height / 2 + (clientY - rect.top - rect.height / 2 - state.pan.y) / state.zoom;
   const box = imageBox(rect.width, rect.height);
   const x = ((localX - box.offsetX) / box.renderWidth) * state.source.width;
   const y = ((localY - box.offsetY) / box.renderHeight) * state.source.height;
@@ -381,9 +382,24 @@ function markCurrentChestOpened() {
   drawMap();
 }
 
+// Limita el desplazamiento para que el mapa nunca deje huecos en el visor.
+function applyTransform() {
+  const rect = elements.stage.getBoundingClientRect();
+  const maxX = (rect.width * (state.zoom - 1)) / 2;
+  const maxY = (rect.height * (state.zoom - 1)) / 2;
+  state.pan.x = Math.max(-maxX, Math.min(maxX, state.pan.x));
+  state.pan.y = Math.max(-maxY, Math.min(maxY, state.pan.y));
+  elements.zoomLayer.style.transform = `translate(${state.pan.x}px, ${state.pan.y}px) scale(${state.zoom})`;
+  elements.stage.classList.toggle('zoomed', state.zoom > 1);
+}
+
 function setZoom(value) {
+  const previousZoom = state.zoom;
   state.zoom = Math.max(1, Math.min(3, value));
-  elements.zoomLayer.style.transform = `scale(${state.zoom})`;
+  // Mantiene en el centro del visor la misma zona del mapa al cambiar el zoom.
+  state.pan.x *= state.zoom / previousZoom;
+  state.pan.y *= state.zoom / previousZoom;
+  applyTransform();
   elements.zoomLevel.textContent = `${Math.round(state.zoom * 100)}%`;
   drawMap();
 }
@@ -538,13 +554,58 @@ elements.zoomIn.addEventListener('click', () => setZoom(state.zoom + 0.25));
 elements.zoomReset.addEventListener('click', () => setZoom(1));
 elements.startX.addEventListener('change', () => updateStart(elements.startX.value, state.start.y, true));
 elements.startY.addEventListener('change', () => updateStart(state.start.x, elements.startY.value, true));
+const DRAG_THRESHOLD = 5; // píxeles: por debajo se considera un clic
+let drag = null;
+let suppressClick = false;
+
+elements.stage.addEventListener('pointerdown', (event) => {
+  suppressClick = false;
+  if (state.zoom <= 1 || !event.isPrimary || event.button !== 0) return;
+  if (event.target instanceof Element && event.target.closest('.zoom-controls')) return;
+  drag = { id: event.pointerId, x: event.clientX, y: event.clientY, panX: state.pan.x, panY: state.pan.y, moved: false };
+  // Captura el puntero para seguir el arrastre aunque salga del visor.
+  elements.stage.setPointerCapture(event.pointerId);
+});
+
+elements.stage.addEventListener('pointermove', (event) => {
+  if (!drag || event.pointerId !== drag.id) return;
+  const deltaX = event.clientX - drag.x;
+  const deltaY = event.clientY - drag.y;
+  if (!drag.moved) {
+    if (Math.hypot(deltaX, deltaY) < DRAG_THRESHOLD) return;
+    drag.moved = true;
+    elements.stage.classList.add('dragging');
+  }
+  state.pan.x = drag.panX + deltaX;
+  state.pan.y = drag.panY + deltaY;
+  applyTransform();
+});
+
+function endDrag(event) {
+  if (!drag || event.pointerId !== drag.id) return;
+  suppressClick = drag.moved;
+  drag = null;
+  elements.stage.classList.remove('dragging');
+}
+
+elements.stage.addEventListener('pointerup', endDrag);
+elements.stage.addEventListener('pointercancel', endDrag);
+elements.stage.addEventListener('dragstart', (event) => event.preventDefault());
+
 elements.stage.addEventListener('click', (event) => {
+  if (suppressClick) {
+    suppressClick = false;
+    return;
+  }
   if (event.target === elements.marker || (event.target instanceof Element && event.target.closest('.zoom-controls'))) return;
   const rect = elements.stage.getBoundingClientRect();
   const point = sourceCoordinates(event.clientX, event.clientY, rect);
   updateStart(point.x, point.y, true);
 });
 
-new ResizeObserver(drawMap).observe(elements.stage);
+new ResizeObserver(() => {
+  applyTransform();
+  drawMap();
+}).observe(elements.stage);
 loadDefaultImage();
 loadData();

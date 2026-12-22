@@ -111,6 +111,9 @@ input[type='number']:focus { border-color: var(--coral); background: rgba(255,25
 .start-marker span { display: block; width: 14px; height: 14px; border: 2px solid var(--gold); border-radius: 50%; background: var(--ink-950); box-shadow: 0 0 0 5px rgba(245, 200, 107, .15), 0 0 18px rgba(245, 200, 107, .7); }
 .start-marker b { position: absolute; left: 19px; top: -5px; white-space: nowrap; color: var(--gold); font: 500 9px 'DM Mono', monospace; letter-spacing: .1em; }
 .map-crosshair { position: absolute; z-index: 3; width: 22px; height: 22px; opacity: .33; transform: translate(-50%,-50%); border: 1px dashed rgba(245,200,107,.7); border-radius: 50%; pointer-events: none; }
+.map-stage.zoomed { cursor: grab; touch-action: none; user-select: none; }
+.map-stage.dragging { cursor: grabbing; }
+.map-stage.dragging .map-zoom-layer { transition: none; }
 .zoom-controls { position: absolute; z-index: 8; top: 14px; right: 14px; display: flex; align-items: center; gap: 4px; padding: 5px; border: 1px solid rgba(205,223,211,.2); border-radius: 6px; background: rgba(7,24,33,.86); box-shadow: 0 8px 20px rgba(0,0,0,.2); }
 .zoom-controls button { min-width: 28px; height: 28px; padding: 0 6px; border: 1px solid rgba(205,223,211,.16); border-radius: 4px; background: rgba(255,255,255,.06); color: var(--paper); font: 500 13px 'DM Mono', monospace; }
 .zoom-controls button:hover { border-color: var(--mint); color: var(--mint); }
